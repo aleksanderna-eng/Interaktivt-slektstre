@@ -1,7 +1,7 @@
 {
   "meta": {
-    "versjon": 35,
-    "dato": "2026-08-02",
+    "versjon": 38,
+    "dato": "2026-08-15",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
   "people": {
@@ -1918,7 +1918,7 @@
       "status": "documented",
       "place": "Sunelven",
       "work": "Plassmann",
-      "notes": "Far til Severin på Oksebås. Då han gifta seg med Karoline Olsdatter 7. desember 1862, vart faren hans ført som Bernt Madsen.",
+      "notes": "Far til Severin på Oksebås. Då han gifta seg med Karoline Olsdatter 7. desember 1862, vart faren hans ført som «Bernt Madsen» — ei feilføring for Bernt Monsen Øvstegård. Dåpen til Ananias i 1816 fører faren som «Bærent Monsen», ungkar frå Øvstegård.",
       "src": [
         [
           "Folketeljinga 1865: Severin med foreldra på Oksebås",
@@ -1931,6 +1931,10 @@
         [
           "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
+        ],
+        [
+          "Dåp 1816: Ananias, faren ført som «Bærent Monsen», ungkar frå Øvstegård",
+          "https://www.digitalarkivet.no/view/255/pd00000008489744"
         ]
       ]
     },
@@ -1941,7 +1945,7 @@
       "status": "documented",
       "place": "Borgund",
       "work": "",
-      "notes": "Mor til Severin. Vigsla med Ananias Berntsen i 1862 namngjev faren hennar som Ole Olsen.",
+      "notes": "Mor til Severin. Vigsla med Ananias Berntsen i 1862 namngjev faren hennar som Ole Olsen; mora er ikkje oppført i innførsla og står difor open.\n\n## Retting\nKaren Gjertsdatter Dybvik var tidlegare ført som mor her. Den innførsla som vart brukt som prov — nr. 26 i 1821, klokkarbok for Borgund — gjeld i røynda Søren Carolus, fødd 12. august 1821 på Giske, med foreldra Søren Jacobsen og Karen Ellingsdatter. Koplinga er difor teken bort.",
       "src": [
         [
           "Folketeljinga 1865: Severin med foreldra på Oksebås",
@@ -1950,6 +1954,10 @@
         [
           "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
+        ],
+        [
+          "Dåp 1821 nr. 26 (feilkopla tidlegare): Søren Carolus, foreldre Søren Jacobsen og Karen Ellingsdatter, Giske",
+          "https://www.digitalarkivet.no/view/255/pd00000001694395"
         ]
       ]
     },
@@ -2897,13 +2905,25 @@
     },
     "103": {
       "id": 103,
-      "name": "Bernt Madsen",
-      "life": "datoar ukjende",
+      "name": "Bernt Monsen Øvstegård",
+      "life": "f. 24.10.1762",
       "status": "documented",
-      "place": "Sunnmøre; nærare stad uavklart",
+      "place": "Øvstegård, Sunnylven",
       "work": "",
-      "notes": "Far til Ananias Berntsen. Vigsla mellom Ananias og Karoline Olsdatter 7. desember 1862 namngjev Bernt Madsen direkte som brudgommen sin far. Livsdata og ektefelle er enno ikkje avklara.",
+      "notes": "Far til Ananias Berntsen. Døypt 24. oktober 1762 i Sunnylven som ektefødd son av «Maans Øvstegaard». Konfirmasjonen i 1779 fører han som Berenth Monsen Øvstegaard, 16 år, og bind dåpsbarnet til patronymet og garden.\n\n## Namneretting\nHan stod tidlegare som Bernt Madsen. Den forma kjem frå vigselsregistreringa til sonen Ananias i 1862 og må vere ei feilføring eller feillesing: dåpen til Ananias i 1816 fører faren som «Bærent Monsen», ungkar frå Øvstegård.",
       "src": [
+        [
+          "Dåp 1762: Bernt, ektefødd son av «Maans Øvstegaard», døypt 24.10.1762 i Sunnylven",
+          "https://goto.digitalarkivet.no/kb20070830640543"
+        ],
+        [
+          "Konfirmasjon 1779: Berenth Monsen Øvstegaard, 16 år",
+          "https://www.digitalarkivet.no/view/279/pk00000001480318"
+        ],
+        [
+          "Dåp 1816: Ananias, faren ført som «Bærent Monsen», ungkar frå Øvstegård",
+          "https://www.digitalarkivet.no/view/255/pd00000008489744"
+        ],
         [
           "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
@@ -2930,15 +2950,27 @@
     "105": {
       "id": 105,
       "name": "Ole Gundersen Tverberg",
-      "life": "datoar ukjende",
+      "life": "f. ca. 1791",
       "status": "documented",
       "place": "Tverberg, Ulstein",
       "work": "",
-      "notes": "Far til Anne Elisabet Olsdatter Tverberg. Vigsla hennar 7. februar 1859 namngjev Ole Gundersen direkte som brura sin far og knyter familien til Tverberg.",
+      "notes": "Far til Anne Elisabet Olsdatter Tverberg. Vigsla hennar 7. februar 1859 namngjev Ole Gundersen direkte som brura sin far og knyter familien til Tverberg.\n\n## Foreldre stadfesta\nI folketeljinga 1801 for Ulstein står han som åtte år gammal son i hushaldet til gardbrukaren Gunder Amundsen (39) og Lisbeth Thorsdotter (39) på Hareyd, saman med systera Olina Gundersdotter (11). I 1865 er han føderådsmann på Tverberg, fødd kring 1791 i Ulstein, gift med Anne Olsdotter. Det avgrensa 1801-søket gav berre denne eine aktuelle Ole Gundersen i Ulstein, og aldersavviket på om lag to år ligg innanfor vanleg teljingsvariasjon.",
       "src": [
         [
           "Vigsel 1859: Rasmus Peter Olai Olsen Dimmen og Anne Eliabet Olsdatter Tverberg; fedrane Ole Pedersen og Ole Gundersen",
           "https://www.digitalarkivet.no/view/327/pv00000006806424"
+        ],
+        [
+          "Folketeljinga 1801, Ulstein: Ole Gundersen (8) hjå Gunder Amundsen og Lisbeth Thorsdotter på Hareyd",
+          "https://www.digitalarkivet.no/census/person/pf01058413001088"
+        ],
+        [
+          "Folketeljinga 1801, Hareyd — skanna original",
+          "https://media.digitalarkivet.no/ft20090806340057"
+        ],
+        [
+          "Folketeljinga 1865: Ole Gundersen, føderådsmann på Tverberg, f. kring 1791 i Ulstein, med kona Anne Olsdotter",
+          "https://www.digitalarkivet.no/census/person/pf01038280002584"
         ]
       ],
       "deep": true
@@ -3190,11 +3222,19 @@
       "status": "probable",
       "place": "Overå og Ytre Dimmen, Ulstein",
       "work": "",
-      "notes": "Ført i ei slektsoversikt som kona til Ole Pedersen og mor til Rasmus Peter Olai Olsen Dimmen, fødd 31. desember 1836 på Ytre Dimmen. Opplysninga passar sonen i dette treet, men den direkte dåpsinnførsla er enno ikkje kontrollert; plassen er difor gul.",
+      "notes": "Ført i ei slektsoversikt som kona til Ole Pedersen og mor til Rasmus Peter Olai Olsen Dimmen, fødd 31. desember 1836 på Ytre Dimmen. Opplysninga passar sonen i dette treet, men den direkte dåpsinnførsla er enno ikkje kontrollert; plassen er difor gul.\n\n## Foreldre dokumenterte\nDåpen 26. januar 1805 i Ulstein fører «Petrine Regine» med Knud Pedersen Dimmen som far og Synneve Olsd. som mor. Vigsla i 1833 støttar koplinga: brura er ført som Petrine Knudsdatter Overnæs og faren som Knud Ausnæs — same mann med skiftande bustadsnamn.\n\n## Kjeldekonflikt om fødselsåret\nAlderen 36 år ved vigsla i 1833 peikar mot ca. 1797 og lèt seg ikkje sameine med dåpen i 1805. Foreldrenamna er like fullt dokumenterte i kyrkjeboka; det er fødselsåret som står ope.",
       "src": [
         [
           "Slektsoversikt: Petrine Knutsdatter Overå (Dimmen), mor til Rasmus Peter Olai Olsen Dimmen",
           "https://www.geni.com/people/Petrine-OVer%C3%A5/6000000018328895954"
+        ],
+        [
+          "Dåp 1805: «Petrine Regine», foreldre Knud Pedersen Dimmen og Synneve Olsd.; skanna ministerialbok Ulstein 1754–1832",
+          "https://www.digitalarkivet.no/kb20050418030997"
+        ],
+        [
+          "Vigsel 1833: Ole Pedersen og Petrine Knudsdatter Overnæs; faren ført som Knud Ausnæs",
+          "https://www.digitalarkivet.no/view/327/pv00000009027152"
         ]
       ],
       "deep": true
@@ -4283,22 +4323,6 @@
       ],
       "deep": true
     },
-    "180": {
-      "id": 180,
-      "name": "Karen Gjertsdatter Dybvik",
-      "life": "datoar ukjende",
-      "status": "documented",
-      "place": "Dybvik, Borgund",
-      "work": "",
-      "notes": "Mor til Karoline Olsdatter. Namngjeven som mor i dåpsinnførsla til dottera — ført «Siri Karoline», nr. 26 i 1821 — i klokkarboka for Borgund. Slektsplassen (7. ledd, morssida, nr. 123) stod tidlegare open; kjelda bind Karoline til denne mora. Foreldra til Karen sjølv er enno ikkje kjende.",
-      "src": [
-        [
-          "Klokkarbok for Borgund 1816–1827, s. 87, innførsel nr. 26: dåpen til Siri Karoline (1821), mora Karen Gjertsdatter Dybvik",
-          "https://media.digitalarkivet.no/view/16011/46"
-        ]
-      ],
-      "deep": true
-    },
     "181": {
       "id": 181,
       "name": "Anders Hansen",
@@ -4482,6 +4506,122 @@
         ]
       ],
       "deep": true
+    },
+    "192": {
+      "id": 192,
+      "name": "Gunder Amundsen Hareid",
+      "life": "f. ca. 1762",
+      "status": "documented",
+      "place": "Hareid (Hareyd), Ulstein",
+      "work": "Bonde og gardbrukar",
+      "notes": "Far til Ole Gundersen Tverberg. I folketeljinga 1801 for Ulstein står han som gardbrukar på Hareyd, 39 år, i fyrste ekteskap med Lisbeth Thorsdotter. Borna i hushaldet er Olina Gundersdotter (11) og Ole Gundersen (8).",
+      "src": [
+        [
+          "Folketeljinga 1801, Ulstein: Ole Gundersen (8) hjå Gunder Amundsen og Lisbeth Thorsdotter på Hareyd",
+          "https://www.digitalarkivet.no/census/person/pf01058413001088"
+        ],
+        [
+          "Folketeljinga 1801, Hareyd — skanna original",
+          "https://media.digitalarkivet.no/ft20090806340057"
+        ]
+      ],
+      "deep": true
+    },
+    "193": {
+      "id": 193,
+      "name": "Lisbeth Thorsdotter Hareid",
+      "life": "f. ca. 1762",
+      "status": "documented",
+      "place": "Hareid (Hareyd), Ulstein",
+      "work": "",
+      "notes": "Mor til Ole Gundersen Tverberg. I folketeljinga 1801 for Ulstein er ho 39 år og i fyrste ekteskap med gardbrukaren Gunder Amundsen på Hareyd; sonen Ole (8) står i hushaldet saman med systera Olina (11).",
+      "src": [
+        [
+          "Folketeljinga 1801, Ulstein: Ole Gundersen (8) hjå Gunder Amundsen og Lisbeth Thorsdotter på Hareyd",
+          "https://www.digitalarkivet.no/census/person/pf01058413001088"
+        ],
+        [
+          "Folketeljinga 1801, Hareyd — skanna original",
+          "https://media.digitalarkivet.no/ft20090806340057"
+        ]
+      ],
+      "deep": true
+    },
+    "196": {
+      "id": 196,
+      "name": "Knud Pedersen Dimmen",
+      "life": "levde 1805–1833",
+      "status": "documented",
+      "place": "Dimmen, seinare Ausnes, Ulstein",
+      "work": "Gardbrukar",
+      "notes": "Far til Petrine Knutsdatter Overå. Dåpsinnførsla 26. januar 1805 fører «Petrine Regine» med Knud Pedersen Dimmen som far og Synneve Olsd. som mor.\n\n## Skiftande bustadsnamn\nHan står som Dimmen ved dåpen i 1805 og som Knud Ausnæs ved vigsla til dottera i 1833 — same mann, ulik gard.\n\n## Forkortinga «Grdbr.»\nForkortinga etter morsnamnet i kyrkjeboka tyder truleg gardbrukar og er ikkje eit gardsnamn.",
+      "src": [
+        [
+          "Dåp 1805: «Petrine Regine», foreldre Knud Pedersen Dimmen og Synneve Olsd.; skanna ministerialbok Ulstein 1754–1832",
+          "https://www.digitalarkivet.no/kb20050418030997"
+        ],
+        [
+          "Vigsel 1833: Ole Pedersen og Petrine Knudsdatter Overnæs; faren ført som Knud Ausnæs",
+          "https://www.digitalarkivet.no/view/327/pv00000009027152"
+        ]
+      ],
+      "deep": true
+    },
+    "197": {
+      "id": 197,
+      "name": "Synneve Olsdotter",
+      "life": "levde 1805",
+      "status": "documented",
+      "place": "Dimmen, Ulstein",
+      "work": "",
+      "notes": "Mor til Petrine Knutsdatter Overå. Ho står som «Synneve Olsd.» i dåpsinnførsla til dottera 26. januar 1805, saman med Knud Pedersen Dimmen.\n\nForkortinga «Grdbr.» som følgjer namnet hennar i kyrkjeboka, tyder truleg gardbrukar og er ikkje eit gardsnamn.",
+      "src": [
+        [
+          "Dåp 1805: «Petrine Regine», foreldre Knud Pedersen Dimmen og Synneve Olsd.; skanna ministerialbok Ulstein 1754–1832",
+          "https://www.digitalarkivet.no/kb20050418030997"
+        ]
+      ],
+      "deep": true
+    },
+    "194": {
+      "id": 194,
+      "name": "Mons Rasmussen Øvstegård",
+      "life": "levde 1746–1762",
+      "status": "documented",
+      "place": "Øvstegård, Sunnylven",
+      "work": "",
+      "notes": "Far til Bernt Monsen Øvstegård. Han står som «Maans Øvstegaard» i dåpsinnførsla til sonen 24. oktober 1762, og vart vigd 19. juni 1746 som «Mons Rasmussen Øfstegaarden» med Brite Siversdtr. Sælgeflaat.",
+      "src": [
+        [
+          "Dåp 1762: Bernt, ektefødd son av «Maans Øvstegaard», døypt 24.10.1762 i Sunnylven",
+          "https://goto.digitalarkivet.no/kb20070830640543"
+        ],
+        [
+          "Vigsel 1746: «Mons Rasmussen Øfstegaarden» og «Brite Siversdtr. Sælgeflaat», 19.06.1746",
+          "https://goto.digitalarkivet.no/kb20070830640415"
+        ]
+      ],
+      "deep": true
+    },
+    "195": {
+      "id": 195,
+      "name": "Brite Siversdotter Seljeflot",
+      "life": "levde 1746",
+      "status": "documented",
+      "place": "Seljeflot; Øvstegård, Sunnylven",
+      "work": "",
+      "notes": "Mor til Bernt Monsen Øvstegård. Ho vart vigd 19. juni 1746 med Mons Rasmussen Øvstegård, ført som «Brite Siversdtr. Sælgeflaat». Ho er ikkje namngjeven i dåpsinnførsla til sonen i 1762; koplinga byggjer på foreldrevigsla og at sonen er ført som ektefødd.",
+      "src": [
+        [
+          "Vigsel 1746: «Mons Rasmussen Øfstegaarden» og «Brite Siversdtr. Sælgeflaat», 19.06.1746",
+          "https://goto.digitalarkivet.no/kb20070830640415"
+        ],
+        [
+          "Dåp 1762: Bernt, ektefødd son av «Maans Øvstegaard», døypt 24.10.1762 i Sunnylven",
+          "https://goto.digitalarkivet.no/kb20070830640543"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -4657,8 +4797,7 @@
     },
     "61": {
       "parents": [
-        110,
-        180
+        110
       ]
     },
     "62": {
@@ -4878,7 +5017,11 @@
       ]
     },
     "103": {
-      "child": 60
+      "child": 60,
+      "parents": [
+        194,
+        195
+      ]
     },
     "104": {
       "child": 62,
@@ -4888,7 +5031,11 @@
       ]
     },
     "105": {
-      "child": 63
+      "child": 63,
+      "parents": [
+        192,
+        193
+      ]
     },
     "106": {
       "child": 44
@@ -4938,7 +5085,11 @@
       "child": 56
     },
     "118": {
-      "child": 62
+      "child": 62,
+      "parents": [
+        196,
+        197
+      ]
     },
     "119": {
       "child": 63,
@@ -5124,9 +5275,6 @@
     "173": {
       "child": 86
     },
-    "180": {
-      "child": 61
-    },
     "181": {
       "child": 156
     },
@@ -5159,6 +5307,24 @@
     },
     "191": {
       "child": 151
+    },
+    "192": {
+      "child": 105
+    },
+    "193": {
+      "child": 105
+    },
+    "196": {
+      "child": 118
+    },
+    "197": {
+      "child": 118
+    },
+    "194": {
+      "child": 103
+    },
+    "195": {
+      "child": 103
     }
   },
   "generation7": {
@@ -5222,8 +5388,7 @@
     "124": 104,
     "125": 118,
     "126": 105,
-    "127": 119,
-    "123": 180
+    "127": 119
   },
   "deepGroups": [
     {
@@ -5288,8 +5453,7 @@
         118,
         105,
         119,
-        172,
-        180
+        172
       ]
     },
     {
@@ -5388,7 +5552,13 @@
         188,
         189,
         190,
-        191
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
       ]
     }
   ],
