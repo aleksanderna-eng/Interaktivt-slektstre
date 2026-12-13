@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 40,
+    "versjon": 41,
     "dato": "2026-12-13",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },

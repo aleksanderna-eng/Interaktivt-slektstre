@@ -1,10 +1,12 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <div class="slekt-app" id="slekt-app">
   <style>
     .slekt-app{--ink:var(--color-text-primary,#17211b);--muted:var(--color-text-secondary,#657069);--panel:var(--color-background-secondary,#f4f0e7);--card:var(--color-background-primary,#fffdf8);--line:var(--color-border-secondary,#d7d2c8);--pine:#204d3b;--moss:#557259;--gold:#c58a38;--rose:#9a5d55;--violet:#725987;--open:#8a8d8b;--accent:#39413c;color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:100%;overflow-x:clip;overflow-y:visible;background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 82%,var(--card)),var(--card));border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 45px color-mix(in srgb,var(--ink) 10%,transparent)}
     .slekt-app *{box-sizing:border-box}.slekt-shell{padding:24px}.slekt-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:start;padding:6px 2px 20px;border-bottom:1px solid var(--line)}
     .slekt-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);font-weight:800}.slekt-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,4.2vw,42px);line-height:.98;margin:7px 0 10px;font-weight:700;letter-spacing:-.035em}.slekt-sub{color:var(--muted);line-height:1.55;max-width:650px;margin:0;font-size:14px}.slekt-mark{width:90px;height:90px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--gold) 46%,var(--card)),color-mix(in srgb,var(--pine) 88%,black));color:white;font-family:Georgia,serif;font-size:29px;border:4px solid color-mix(in srgb,var(--gold) 60%,var(--card));box-shadow:0 8px 22px color-mix(in srgb,var(--ink) 16%,transparent)}
     .slekt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:18px 0}.slekt-stat{background:color-mix(in srgb,var(--card) 90%,var(--panel));border:1px solid var(--line);border-radius:14px;padding:12px}.slekt-stat strong{display:block;font-family:Georgia,serif;font-size:25px;color:var(--accent)}.slekt-stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.status-bar{display:flex;height:6px;border-radius:999px;overflow:hidden;margin:-8px 0 4px;border:1px solid var(--line)}.status-bar i{display:block;height:100%}.status-bar .sb-doc{background:var(--pine)}.status-bar .sb-fam{background:var(--violet)}.status-bar .sb-prob{background:var(--gold)}.status-bar .sb-open{background:color-mix(in srgb,var(--open) 38%,var(--card))}
-    .fan-wrap{margin:14px 0 2px;border:1px solid var(--line);border-radius:15px;background:color-mix(in srgb,var(--card) 94%,var(--panel));overflow:hidden}.fan-wrap summary{cursor:pointer;padding:11px 14px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);list-style:none;display:flex;align-items:center;gap:8px}.fan-wrap summary::before{content:"";width:0;height:0;border-left:5px solid var(--moss);border-top:4px solid transparent;border-bottom:4px solid transparent;transition:transform .15s}.fan-wrap[open] summary::before{transform:rotate(90deg)}.fan-wrap summary::-webkit-details-marker{display:none}.fan-holder{padding:2px 10px 0}.fan-holder svg{display:block;width:100%;height:auto;max-height:330px;margin:0 auto}.fan-caption{margin:6px 14px 12px;font-size:11px;color:var(--muted);line-height:1.4}.fan-seg.named{stroke:#fff;stroke-width:2.4;filter:brightness(1.16) saturate(1.12) drop-shadow(0 0 3px color-mix(in srgb,var(--ink) 55%,transparent))}.name-active .fan-seg:not(.named){opacity:.55;transition:opacity .2s ease}.name-active .fan-seg.named{opacity:1}.namecloud{display:flex;flex-wrap:wrap;gap:7px 9px;align-items:center;justify-content:center;padding:8px 14px 12px}.name-pill{display:inline-flex;align-items:baseline;gap:5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;line-height:1.1;font-family:Georgia,serif;font-weight:700;transition:border-color .15s,background .15s,color .15s}.name-pill:hover{border-color:var(--moss)}.name-pill.active{background:var(--pine);color:#fff;border-color:var(--pine)}.name-pill-n{font-family:system-ui,sans-serif;font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.02em}.name-pill.active .name-pill-n{color:color-mix(in srgb,#fff 82%,transparent)}.namecloud-results{padding:0 14px 14px}.namecloud-results[hidden]{display:none}.namecloud-head{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:2px 0 8px}.namecloud-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+    .fan-wrap{margin:14px 0 2px;border:1px solid var(--line);border-radius:15px;background:color-mix(in srgb,var(--card) 94%,var(--panel));overflow:hidden}.fan-wrap summary{cursor:pointer;padding:11px 14px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);list-style:none;display:flex;align-items:center;gap:8px}.fan-wrap summary::before{content:"";width:0;height:0;border-left:5px solid var(--moss);border-top:4px solid transparent;border-bottom:4px solid transparent;transition:transform .15s}.fan-wrap[open] summary::before{transform:rotate(90deg)}.fan-wrap summary::-webkit-details-marker{display:none}.fan-holder{padding:2px 10px 0}.fan-holder svg{display:block;width:100%;height:auto;max-height:390px;margin:0 auto}.fan-caption{margin:6px 14px 12px;font-size:11px;color:var(--muted);line-height:1.4}.fan-seg.named{stroke:#fff;stroke-width:2.4;filter:brightness(1.16) saturate(1.12) drop-shadow(0 0 3px color-mix(in srgb,var(--ink) 55%,transparent))}.name-active .fan-seg:not(.named){opacity:.55;transition:opacity .2s ease}.name-active .fan-seg.named{opacity:1}.namecloud{display:flex;flex-wrap:wrap;gap:7px 9px;align-items:center;justify-content:center;padding:8px 14px 12px}.name-pill{display:inline-flex;align-items:baseline;gap:5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;line-height:1.1;font-family:Georgia,serif;font-weight:700;transition:border-color .15s,background .15s,color .15s}.name-pill:hover{border-color:var(--moss)}.name-pill.active{background:var(--pine);color:#fff;border-color:var(--pine)}.name-pill-n{font-family:system-ui,sans-serif;font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.02em}.name-pill.active .name-pill-n{color:color-mix(in srgb,#fff 82%,transparent)}.namecloud-results{padding:0 14px 14px}.namecloud-results[hidden]{display:none}.namecloud-head{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:2px 0 8px}.namecloud-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
     .fan-seg{stroke:var(--card);stroke-width:1.4;cursor:pointer;transition:filter .18s ease,fill .28s ease,stroke-width .18s ease}.fan-seg:hover{filter:brightness(1.1)}.fan-seg.documented{fill:var(--pine)}.fan-seg.family{fill:var(--violet)}.fan-seg.probable{fill:var(--gold)}.fan-seg.open{fill:color-mix(in srgb,var(--open) 26%,var(--card))}.fan-seg.fan-future{cursor:default}.fan-seg.fan-future:hover{filter:none}.fan-seg.selected{stroke:var(--ink);stroke-width:2.6;filter:brightness(1.2) drop-shadow(0 2px 5px color-mix(in srgb,var(--ink) 38%,transparent))}.kinship-line{fill:none;stroke:#e6d7b6;stroke-width:3;stroke-linecap:round;opacity:1;pointer-events:none;filter:drop-shadow(0 0 2.5px color-mix(in srgb,var(--ink) 62%,transparent)) drop-shadow(0 1px 1.5px color-mix(in srgb,var(--ink) 35%,transparent))}.fan-center-label{font-family:Georgia,serif;font-size:15px;font-weight:700;fill:white;text-anchor:middle;pointer-events:none}
     @keyframes detail-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
     #detail-panel.detail-anim{animation:detail-in .24s ease}
@@ -27,14 +29,26 @@
 .uncertain{color:var(--muted);font-style:italic}
 .gard-link{display:inline-flex;align-items:center;gap:6px;margin-top:4px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));background:var(--card);color:var(--accent);border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:700;text-decoration:none}
 .gard-link:hover{background:var(--accent);color:#fff}
+    .fan-seg.outer{stroke-width:.9}
+    .fan-seg.outer.selected{stroke-width:1.7}
+    .fan-seg.also-selected{stroke:var(--gold);stroke-width:2}
+    .ring-index{border-top:1px solid var(--line);background:var(--panel)}
+    .ring-index summary{color:var(--pine);min-height:44px;box-sizing:border-box}
+    .ring-index:not([open]) summary::before{transform:none}
+    .ring-people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:6px;padding:0 14px 14px}
+    .ring-person{display:flex;align-items:center;gap:9px;text-align:left;border:1px solid var(--line);border-radius:9px;padding:7px 10px;min-height:44px;font:inherit;font-size:13px;background:var(--card);color:var(--ink);cursor:pointer}
+    .ring-person strong{font-size:11px;color:var(--pine);letter-spacing:.03em}
+    .ring-person:hover,.ring-person[aria-pressed=true]{border-color:var(--pine);background:color-mix(in srgb,var(--pine) 10%,var(--card))}
+    .slekt-detail,.slekt-tree,.person-card{min-width:0;overflow-wrap:anywhere}
+    @media(max-width:700px){.slekt-view-title{flex-wrap:wrap}.slekt-search{box-sizing:border-box}.slekt-toolbar label{min-width:0}}
   </style>
 
   <div class="slekt-shell">
     <header class="slekt-hero">
       <div>
-        <div class="slekt-kicker">Åtte ledd i oversynsvifta</div>
+        <div class="slekt-kicker">Ni ledd i oversynsvifta</div>
         <h1 class="slekt-title">Slektstreet til Aleksander Nygaard Åsnes</h1>
-        <p class="slekt-sub">Eit kjeldekritisk slektstre frå Fjaler, Kinn, Askøy, Bergen, Tromsø og Sunnmøre. Oversynsvifta viser åtte ledd; dei sju første har personkort, medan åttande ring viser kva som er fylt inn og kva som står ope for vidare gransking.</p>
+        <p class="slekt-sub">Eit kjeldekritisk slektstre frå Fjaler, Kinn, Askøy, Bergen, Tromsø og Sunnmøre. Trykk på ein farga plass for å sjå personkortet og følgje slektslina. Grå felt viser kvar me framleis manglar namn.</p>
         <a href="kart.html" style="display:inline-block;margin-top:11px;border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--card);color:var(--accent);border-radius:999px;padding:9px 14px;font-size:12px;font-weight:800;text-decoration:none">Sjå slekta på kartet over Dalsfjorden →</a>
       </div>
     </header>
@@ -43,15 +57,19 @@
       <div class="slekt-stat"><strong id="stat-named">0</strong><span>personar i treet</span></div>
       <div class="slekt-stat"><strong id="stat-doc">0</strong><span>kjeldedokumenterte</span></div>
       <div class="slekt-stat"><strong id="stat-open">0</strong><span>opne plassar i 7. ledd</span></div>
-      <div class="slekt-stat"><strong id="stat-deep">0</strong><span>ulike anar i 7. og 8. ledd</span></div>
+      <div class="slekt-stat"><strong id="stat-deep">0</strong><span>ulike anar i 7.–9. ledd</span></div>
     </section>
     <div class="status-bar" id="status-bar" role="img" aria-label="Fordeling av kjeldestatus for alle personane i treet"></div>
 
     <details class="fan-wrap" open>
-      <summary>Oversynsvifte · 255 plassar gjennom åtte ledd</summary>
+      <summary>Oversynsvifte · 511 plassar gjennom ni ledd</summary>
       <div class="fan-holder" id="fan-holder"></div>
       <div class="fan-actions"><button class="clear-focus" id="clear-focus" type="button" hidden>✕ Vis heile vifta att</button></div>
       <p class="fan-caption">Farssida til venstre, morssida til høgre. <span id="fan-counts"></span> Nokre anar har fleire plassar fordi dei høyrer til i fleire slektsgreiner.</p>
+      <details class="ring-index">
+        <summary id="ring-index-title">Namn i niande ring</summary>
+        <div class="ring-people" id="ring-people"></div>
+      </details>
     </details>
 
     <details class="fan-wrap namecloud-wrap" open>
@@ -86,8 +104,8 @@
           <span class="legend-item"><i class="legend-prob"></i>Sannsynleg / sekundærspor</span>
           <span class="legend-item"><i class="legend-open"></i>Ukjend / open</span>
         </div>
-        <p class="slekt-note">Dei seks detaljerte ledda er: deg, foreldre, besteforeldre, oldeforeldre, tippoldeforeldre og tipptippoldeforeldre. Oversynsvifta har i tillegg ein sjuande og ein åttande ring, som blir fylt inn etter kvart som anane blir dokumenterte. Namneformer er normaliserte i overskriftene; historisk skrivemåte står i detaljane.</p>
-    <footer class="slekt-footer">Versjon 40 · sist oppdatert 13. desember 2026</footer>
+        <p class="slekt-note">Vifta viser ni ledd frå deg og bakover. Under «Rett line bakover» finn du òg eldre anar. Namna er normaliserte i overskriftene. I detaljane finn du historiske skrivemåtar.</p>
+    <footer class="slekt-footer">Versjon 41 · sist oppdatert 13. desember 2026</footer>
       </section>
 
       <aside class="slekt-detail" id="detail-panel" aria-label="Persondetaljar"></aside>
@@ -130,9 +148,11 @@
     const genNames=["Deg","Foreldre","Besteforeldre","Oldeforeldre","Tippoldeforeldre","Tipptippoldeforeldre","Tipptipptippoldeforeldre"];
     let currentBranch="all", selectedId=1;
     let activeName=null, topNames=[];
-    const FAN={cx:420, cy:420, r0:42, ring:53};
+    const FAN={cx:473, cy:473, r0:42, ring:53};
+    const ringNames={7:"sjuande",8:"åttande",9:"niande"};
+    let selectedSlot=1;
     function centroidFromAh(ah){
-      if(ah<=1) return [FAN.cx, FAN.cy+FAN.r0*0.35];
+      if(ah<=1) return [FAN.cx, FAN.cy-FAN.r0*0.35];
       const g=Math.floor(Math.log2(ah)), i=ah-2**g;
       const span=Math.PI/(2**g), a=Math.PI+i*span+span/2;
       const r=FAN.r0+(g-0.5)*FAN.ring;
@@ -166,7 +186,7 @@
       btn.hidden = !((selectedId!=null && selectedId!==1) || activeName);
     }
     function clearSelection(){
-      selectedId=null; mediaIndex=0; activeName=null;
+      selectedId=null; selectedSlot=null; mediaIndex=0; activeName=null;
       renderNameCloud(); applyNameHighlight(); renderNameResults();
       renderTree(); renderDetail(); updateFanSelection();
     }
@@ -232,30 +252,30 @@
       $("tree-bands").innerHTML=groups.map(group=>`<section class="gen-band ${currentBranch==='deep'?'deep-band':''}"><div class="gen-head"><span class="gen-num">${group.num}</span><span class="gen-name">${group.label}</span></div><div class="gen-grid">${group.ids.filter(id=>people[id]).map(id=>card(people[id])).join("")}</div></section>`).join("");
       applyListFocus();
     }
-    // Eksplisitte slektsband for djuplina (der ahnentafel-matematikken ikkje gjeld).
-    // Ahnentafel-plass i sjuande ledd -> person-ID i datasettet.
-    // Dei eldre direkte anane har eigne ID-ar for å unngå kollisjon med djuplina.
-    // Åttande ledd: bygd automatisk av foreldra til dei kjende personane i sjuande ring.
-    // Slot 2n og 2n+1 er far og mor til personen i slot n.
-    let generation8={}, fanSlots={}, deepLedd={};
-    function computeDerived(){
-    generation8=(()=>{
-      const map={};
-      for(const slot of Object.keys(generation7)){
-        const parents=(deepLinks[generation7[slot]]||{}).parents;
-        if(!parents) continue;
-        parents.forEach((pid,i)=>{ if(people[pid]) map[Number(slot)*2+i]=pid; });
+    // Kvar plass n har far på 2n og mor på 2n+1. Same person kan ha fleire plassar.
+    let rings={}, fanSlots={}, deepLedd={};
+    function parentRing(previous){
+      const ring={};
+      for(const [slot,id] of Object.entries(previous)){
+        (deepLinks[id]?.parents||[]).forEach((parent,i)=>{
+          if(people[parent]) ring[2*Number(slot)+i]=parent;
+        });
       }
-      return map;
-    })();
-    // Slå opp kva viftteplass ein person har, slik at detaljpanelet kan seie
-    // kva ledd og kva side han høyrer til i staden for berre "rett line bakover".
-    fanSlots=(()=>{
-      const m={};
-      for(const [slot,id] of Object.entries(generation7)) if(m[id]===undefined) m[id]={slot:Number(slot),ledd:7};
-      for(const [slot,id] of Object.entries(generation8)) if(m[id]===undefined) m[id]={slot:Number(slot),ledd:8};
-      return m;
-    })();
+      return ring;
+    }
+    function slotPerson(slot){
+      if(!slot) return null;
+      return slot<64 ? slot : rings[1+Math.floor(Math.log2(slot))]?.[slot];
+    }
+    function computeDerived(){
+      rings={7:generation7};
+      for(const n of [8,9]) rings[n]=parentRing(rings[n-1]);
+      fanSlots={};
+      for(const ring of Object.values(rings)){
+        for(const [slot,id] of Object.entries(ring)){
+          (fanSlots[id]??=[]).push(Number(slot));
+        }
+      }
     // Personar i djupfana som ikkje er anar, men sysken i lina.
     deepLedd=(()=>{
       const m={};
@@ -280,18 +300,20 @@
       }
       return {parents,child};
     }
-    function relChip(id,role){
+    function relChip(id,role,slot){
       const p=people[id];
-      return `<button class="rel-chip ${p.status}" data-person="${id}"><i></i><span>${role}: ${p.name}</span></button>`;
+      return `<button class="rel-chip ${p.status}" data-person="${id}" data-slot="${slot||0}"><i></i><span>${role}: ${p.name}</span></button>`;
     }
     function personEyebrow(id){
       const p=people[id];
       if(p.deep){
-        const f=fanSlots[id];
-        if(f){
-          const halv=2**(f.ledd-1);
-          const side=f.slot < halv*1.5 ? "farssida" : "morssida";
-          return `${f.ledd}. ledd · ${side} · nr. ${f.slot}`;
+        if(fanSlots[id]){
+          const places=[...fanSlots[id]].sort((a,b)=>Number(b===selectedSlot)-Number(a===selectedSlot));
+          return places.map(slot=>{
+            const ledd=1+Math.floor(Math.log2(slot));
+            const side=slot<1.5*2**(ledd-1)?"farssida":"morssida";
+            return ledd+". ledd · "+side+" · nr. "+slot;
+          }).join("<br>");
         }
         if(deepAside[id]) return deepAside[id];
         const n=deepLedd[id];
@@ -362,7 +384,13 @@
         return;
       }
       const {parents,child}=relations(selectedId);
-      const relItems=[...(child?[relChip(child,"Barn")]:[]),...parents.map((id,i)=>relChip(id,i===0?"Far":"Mor"))];
+      const childSlot=Math.floor(selectedSlot/2);
+      const inLine=slotPerson(childSlot)||child;
+      const relItems=inLine?[relChip(inLine,"Barn",childSlot)]:[];
+      parents.forEach((id,i)=>{
+        const slot=selectedSlot*2+i;
+        relItems.push(relChip(id,i===0?"Far":"Mor",slotPerson(slot)===id?slot:null));
+      });
       const relHtml=relItems.length?`<div class="detail-row"><dt>Gå til</dt><dd><div class="rel-list">${relItems.join("")}</div></dd></div>`:"";
       const src=p.src.length?`<div class="source-list">${p.src.map(([label,url])=>`<a class="source-link" href="${url}" target="_blank" rel="noopener">${label} ↗</a>`).join("")}</div>`:"Ingen direkte nettkjelde knytt til denne plassen.";
       $("detail-panel").innerHTML=`<div class="detail-eyebrow">${personEyebrow(selectedId)}</div><h2 class="detail-name">${p.name}</h2><div class="detail-life">${fmtLife(p.life)}</div><div class="detail-status ${p.status}"><i style="background:${p.status==='documented'?'var(--pine)':p.status==='family'?'var(--violet)':p.status==='probable'?'var(--gold)':'var(--open)'}"></i>${statusLabel(p.status)}</div>${galleryHtml(selectedId)}<dl class="detail-list"><div class="detail-row"><dt>Stad</dt><dd>${p.place||"Ikkje oppgjeve"}${(()=>{const g=gardForPerson(selectedId);return g?`<br><a class="gard-link" href="kart.html?gard=${encodeURIComponent(g.namn)}">${g.namn} på kartet →</a>`:"";})()}</dd></div>${p.work?`<div class="detail-row"><dt>Yrke / rolle</dt><dd>${p.work}</dd></div>`:""}<div class="detail-row"><dt>Merknad</dt><dd>${notesHtml(p.notes)}</dd></div><div class="detail-row"><dt>Kjelder</dt><dd>${src}</dd></div>${relHtml}</dl>`;
@@ -374,8 +402,12 @@
       let n=id; while(n>7) n=Math.floor(n/2);
       return {4:"aasnes",5:"ellingsund",6:"nygaard",7:"mortensen"}[n]||"all";
     }
-    function selectPerson(id){
+    function setSelection(id,slot){
       selectedId=id;
+      selectedSlot=slotPerson(slot)===id?slot:(id<=63?id:fanSlots[id]?.[0]||null);
+    }
+    function selectPerson(id,slot){
+      setSelection(id,slot);
       mediaIndex=0;
       const want=branchFor(id);
       const visible=currentBranch==="deep"?deepGroups.some(g=>g.ids.includes(id)):idsForBranch(branches.find(b=>b.id===currentBranch).root).some(g=>g.includes(id));
@@ -389,7 +421,7 @@
       $("branch-chips").innerHTML=branches.map(b=>`<button class="slekt-chip ${b.id==='deep'?'chip-deep':''} ${b.id===currentBranch?'active':''}" data-branch="${b.id}">${b.label}</button>`).join("");
     }
     function renderFan(){
-      const cx=420, cy=420, r0=42, ring=53;
+      const {cx,cy,r0,ring}=FAN;
       const pt=(r,a)=>[cx+r*Math.cos(a), cy+r*Math.sin(a)];
       function seg(r1,r2,a1,a2){
         const [x1,y1]=pt(r2,a1),[x2,y2]=pt(r2,a2),[x3,y3]=pt(r1,a2),[x4,y4]=pt(r1,a1);
@@ -401,18 +433,18 @@
       const [sx1,sy1]=pt(r0,Math.PI),[sx2,sy2]=pt(r0,2*Math.PI);
       parts.push(`<path class="fan-seg ${people[1].status}" data-person="1" data-ah="1" d="M${sx1.toFixed(1)} ${sy1.toFixed(1)} A${r0} ${r0} 0 0 1 ${sx2.toFixed(1)} ${sy2.toFixed(1)} Z"><title>${people[1].name} · ${people[1].life}</title></path>`);
       parts.push(`<text class="fan-center-label" x="${cx}" y="${cy-13}">Deg</text>`);
-      for(let g=1;g<=7;g++){
+      for(let g=1;g<=8;g++){
         const count=2**g, span=Math.PI/count, r1=r0+(g-1)*ring, r2=r0+g*ring;
         for(let i=0;i<count;i++){
           const a1=Math.PI+i*span, a2=a1+span;
           if(g>=6){
-            const gen=g===6?generation7:generation8;
-            const label=g===6?"sjuande ledd":"åttande ledd";
+            const gen=rings[g+1];
+            const label=ringNames[g+1]+" ledd";
             const slot=count+i, personId=gen[slot], p=personId?people[personId]:null;
             if(p){
-              parts.push(`<path class="fan-seg ${p.status}" data-person="${personId}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>${p.name} · ${label}, nr. ${slot}</title></path>`);
+              parts.push(`<path class="fan-seg ${p.status}${g===8?" outer":""}" data-person="${personId}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>${p.name} · ${label}, nr. ${slot}</title></path>`);
             }else{
-              parts.push(`<path class="fan-seg open fan-future" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>Open plass i ${label} · nr. ${slot}</title></path>`);
+              parts.push(`<path class="fan-seg open fan-future${g===8?" outer":""}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>Open plass i ${label} · nr. ${slot}</title></path>`);
             }
           }else{
             const id=count+i, p=people[id];
@@ -421,15 +453,19 @@
           }
         }
       }
-      $("fan-holder").innerHTML=`<svg viewBox="0 0 840 430" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Anevifte med åtte ledd og kjeldestatus">${parts.join("")}<path class="kinship-line" id="kinship-line" d=""></path></svg>`;
+      $("fan-holder").innerHTML=`<svg viewBox="0 0 ${cx*2} ${cy+10}" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Anevifte med ni ledd og kjeldestatus">${parts.join("")}<path class="kinship-line" id="kinship-line" d=""></path></svg>`;
       updateFanSelection();
     }
     function updateFanSelection(){
-      let selAh=null;
+      const selAh=selectedSlot;
       document.querySelectorAll(".fan-seg").forEach(el=>{
-        const sel=Number(el.dataset.person)===selectedId;
+        const same=Number(el.dataset.person)===selectedId;
+        const sel=Number(el.dataset.ah)===selAh;
         el.classList.toggle("selected",sel);
-        if(sel) selAh=Number(el.dataset.ah);
+        el.classList.toggle("also-selected",same&&!sel);
+      });
+      document.querySelectorAll(".ring-person").forEach(el=>{
+        el.setAttribute("aria-pressed",String(Number(el.dataset.slot)===selAh));
       });
       const kin=selAh?kinSlots(selAh):new Set();
       document.querySelectorAll(".fan-seg").forEach(el=>el.classList.toggle("kin",kin.has(Number(el.dataset.ah))));
@@ -461,14 +497,23 @@
     }
     function renderStats(){
       const all=Object.values(people);
-      const ring7=Object.values(generation7).filter(id=>people[id]);
-      const ring8=Object.values(generation8).filter(id=>people[id]);
-      const count=(ring,status)=>ring.filter(id=>people[id].status===status).length;
+      const ringIds=Object.values(rings).flatMap(r=>Object.values(r)).filter(id=>people[id]);
       $("stat-named").textContent=all.length;
       $("stat-doc").textContent=all.filter(p=>p.status==="documented").length;
-      $("stat-open").textContent=64-ring7.length;
-      $("stat-deep").textContent=new Set([...ring7,...ring8]).size;
-      $("fan-counts").innerHTML=`I sjuande ring har <strong>${ring7.length} av 64 plassar</strong> namn. ${count(ring7,"documented")} er grøne og ${count(ring7,"probable")} ${count(ring7,"probable")===1?"gul":"gule"}. I åttande ring har <strong>${ring8.length} av 128 plassar</strong> namn. ${count(ring8,"documented")} er grøne og ${count(ring8,"probable")} gule.`;
+      $("stat-open").textContent=64-Object.values(rings[7]).filter(id=>people[id]).length;
+      $("stat-deep").textContent=new Set(ringIds).size;
+      $("fan-counts").innerHTML=[7,8,9].map(n=>{
+        const ids=Object.values(rings[n]).filter(id=>people[id]);
+        const green=ids.filter(id=>people[id].status==="documented").length;
+        const yellow=ids.filter(id=>people[id].status==="probable").length;
+        const colours=[green&&green+(green===1?" grøn":" grøne"),yellow&&yellow+(yellow===1?" gul":" gule")].filter(Boolean);
+        return "I "+ringNames[n]+" ring har <strong>"+ids.length+" av "+2**(n-1)+" plassar</strong> namn."+(colours.length?" "+colours.join(" og ").replace(/^(\d+)/,"$1 er")+".":"");
+      }).join(" ");
+      const outer=Object.entries(rings[9]);
+      $("ring-index-title").textContent="Niande ring · "+outer.length+" med namn, "+(256-outer.length)+" opne plassar";
+      $("ring-people").innerHTML=outer.map(([slot,id])=>
+        `<button type="button" class="ring-person" data-slot="${slot}" data-person="${id}"><strong>${slot}</strong> ${people[id].name}</button>`
+      ).join("");
       const n=s=>all.filter(p=>p.status===s).length;
       const total=all.length||1;
       $("status-bar").innerHTML=[["sb-doc",n("documented"),"dokumentert"],["sb-fam",n("family"),"familieopplyst"],["sb-prob",n("probable"),"sannsynleg"],["sb-open",n("open"),"open"]]
@@ -520,15 +565,14 @@
       const branchEl=e.target.closest("[data-branch]");
       if(branchEl){
         currentBranch=branchEl.dataset.branch;
-        selectedId=currentBranch==="deep"?33:(branches.find(b=>b.id===currentBranch).root||1);
+        setSelection(currentBranch==="deep"?33:(branches.find(b=>b.id===currentBranch).root||1));
+        updateFanSelection();
         renderChips();renderTree();renderDetail();
         return;
       }
       const hitEl=e.target.closest("[data-hit]");
       if(hitEl){
-        selectedId=Number(hitEl.dataset.hit);
-        mediaIndex=0;
-        renderDetail();
+        selectPerson(Number(hitEl.dataset.hit));
         document.querySelector(".slekt-detail").scrollIntoView({behavior:"smooth",block:"start"});
         return;
       }
@@ -536,7 +580,8 @@
       if(nameEl){ selectName(nameEl.dataset.name); return; }
       const personEl=e.target.closest("[data-person]");
       if(personEl){
-        selectPerson(Number(personEl.dataset.person));
+        selectPerson(Number(personEl.dataset.person),Number(personEl.dataset.ah||personEl.dataset.slot));
+        if(personEl.closest(".ring-index")) $("detail-panel").scrollIntoView({behavior:"smooth",block:"start"});
         return;
       }
     });
@@ -556,11 +601,11 @@
       computeDerived();
       computeTopNames();
       const q=new URLSearchParams(location.search).get("person");
-      if(q && people[q]){ selectedId=Number(q); currentBranch=branchFor(selectedId); }
+      if(q && people[q]){ setSelection(Number(q)); currentBranch=branchFor(selectedId); }
       renderStats();renderFan();renderChips();renderNameCloud();renderTree();renderDetail();
       if(q && people[q]) setTimeout(()=>{ const el=document.getElementById("detail-panel"); if(el&&el.scrollIntoView) el.scrollIntoView({behavior:"smooth",block:"center"}); },120);
     }
-    fetch("slektstre-data.json?v=40", {cache:"no-cache"})
+    fetch("slektstre-data.json?v=41", {cache:"no-cache"})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
       .then(d=>{ people=d.people; deepLinks=d.deepLinks; generation7=d.generation7; deepGroups=d.deepGroups; deepAside=d.deepAside; media=d.media||{}; gardar=d.gardar||[]; boot(); })
       .catch(err=>{ const el=document.getElementById("fan-holder")||document.body; el.innerHTML='<p style="padding:2rem;color:#a33">Klarte ikkje laste slektstre-data.json ('+err+'). Sida må opnast frå ein tenar (t.d. GitHub Pages), ikkje rett frå fila.</p>'; });
