@@ -43,7 +43,7 @@
       <div class="slekt-stat"><strong id="stat-named">0</strong><span>personar i treet</span></div>
       <div class="slekt-stat"><strong id="stat-doc">0</strong><span>kjeldedokumenterte</span></div>
       <div class="slekt-stat"><strong id="stat-open">0</strong><span>opne plassar i 7. ledd</span></div>
-      <div class="slekt-stat"><strong id="stat-deep">0</strong><span>anar i 7. og 8. ledd</span></div>
+      <div class="slekt-stat"><strong id="stat-deep">0</strong><span>ulike anar i 7. og 8. ledd</span></div>
     </section>
     <div class="status-bar" id="status-bar" role="img" aria-label="Fordeling av kjeldestatus for alle personane i treet"></div>
 
@@ -51,7 +51,7 @@
       <summary>Oversynsvifte · 255 plassar gjennom åtte ledd</summary>
       <div class="fan-holder" id="fan-holder"></div>
       <div class="fan-actions"><button class="clear-focus" id="clear-focus" type="button" hidden>✕ Vis heile vifta att</button></div>
-      <p class="fan-caption">Farssida til venstre, morssida til høgre. Sjuande ring: <strong>48 grøne segment</strong>, 13 gule og 3 heilt opne plassar. Dei 47 grøne segmenta svarar til 43 ulike dokumenterte personar, sidan nokre anar står to gonger ved ahnenverlust. Åttande ring har <strong>47 fylte plassar</strong> av 128, 33 grøne og 14 gule. Fjorten av dei kom frå folketeljinga 1801: foreldrepara på Hus og Veiteberg i Jølster, på Vagstad og Rivedal i Ytre Holmedal, på Stranden i Askøy og på Volle i Ulstein. Iver Clemetsen på Brattelie er stadfesta grøn gjennom Fjaler-bygdeboka. Dei sju gule er Anne Johannesdatter på Brattelie, Klemet Andersson Hauge på Hauge, Agothe Eliasdatter på Hus, foreldreparet Ole Simonsen og Nille Amundsdatter på Volle, og Simon Torgeirson og Anne Eriksdatter på Hegrenes.</p>
+      <p class="fan-caption">Farssida til venstre, morssida til høgre. <span id="fan-counts"></span> Nokre anar har fleire plassar fordi dei høyrer til i fleire slektsgreiner.</p>
     </details>
 
     <details class="fan-wrap namecloud-wrap" open>
@@ -87,7 +87,7 @@
           <span class="legend-item"><i class="legend-open"></i>Ukjend / open</span>
         </div>
         <p class="slekt-note">Dei seks detaljerte ledda er: deg, foreldre, besteforeldre, oldeforeldre, tippoldeforeldre og tipptippoldeforeldre. Oversynsvifta har i tillegg ein sjuande og ein åttande ring, som blir fylt inn etter kvart som anane blir dokumenterte. Namneformer er normaliserte i overskriftene; historisk skrivemåte står i detaljane.</p>
-    <footer class="slekt-footer">Versjon 38 · sist oppdatert 28. juli 2026 · 47 fylte plassar i åttande ring</footer>
+    <footer class="slekt-footer">Versjon 39 · sist oppdatert 13. desember 2026</footer>
       </section>
 
       <aside class="slekt-detail" id="detail-panel" aria-label="Persondetaljar"></aside>
@@ -461,12 +461,14 @@
     }
     function renderStats(){
       const all=Object.values(people);
-      const deep=all.filter(p=>p.deep);
+      const ring7=Object.values(generation7).filter(id=>people[id]);
+      const ring8=Object.values(generation8).filter(id=>people[id]);
+      const count=(ring,status)=>ring.filter(id=>people[id].status===status).length;
       $("stat-named").textContent=all.length;
       $("stat-doc").textContent=all.filter(p=>p.status==="documented").length;
-      let open7=0; for(let s=64;s<=127;s++){ if(!generation7[s]||!people[generation7[s]]) open7++; }
-      $("stat-open").textContent=open7;
-      $("stat-deep").textContent=deep.length;
+      $("stat-open").textContent=64-ring7.length;
+      $("stat-deep").textContent=new Set([...ring7,...ring8]).size;
+      $("fan-counts").innerHTML=`I sjuande ring har <strong>${ring7.length} av 64 plassar</strong> namn. ${count(ring7,"documented")} er grøne og ${count(ring7,"probable")} gule. I åttande ring har <strong>${ring8.length} av 128 plassar</strong> namn. ${count(ring8,"documented")} er grøne og ${count(ring8,"probable")} gule.`;
       const n=s=>all.filter(p=>p.status===s).length;
       const total=all.length||1;
       $("status-bar").innerHTML=[["sb-doc",n("documented"),"dokumentert"],["sb-fam",n("family"),"familieopplyst"],["sb-prob",n("probable"),"sannsynleg"],["sb-open",n("open"),"open"]]

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "versjon": 38,
-    "dato": "2026-08-15",
+    "versjon": 39,
+    "dato": "2026-12-13",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
   "people": {
@@ -1741,13 +1741,21 @@
     },
     "52": {
       "id": 52,
-      "name": "Erik Sjursen",
-      "life": "f. ca. 1808–1809",
+      "name": "Erik Martinus Sjursen",
+      "life": "01.01.1809–24.02.1895",
       "status": "documented",
       "place": "Fødd i Bergen; Slesdal og Store-Sleire i Masfjorden",
       "work": "Gardbrukar, bøkkar og kårmann",
-      "notes": "Far til Ole Eriksen. Ole si dåpsinnførsel har ei særskild retting som namngjev faren som Erik Sjursen. Erik gifta seg med Johanne Olsdotter 25. juni 1830. Paret fekk fleire born på Sleire, mellom dei Sophie i 1835. I 1875 budde Erik og Johanne som kårfolk på same bruk som Ole og familien hans.\n\n## Fødestad\nFolketeljinga 1875 fører fødestaden hans som «Bergen», med fødselsår 1809. Det er den einaste kjelda som seier noko om kvar han kom frå. Ved vigsla i 1830 var bustaden «Slesdal», men vigselsinnførsla har ikkje utfylt fødestadfelt — Slesdal er altså bustad, ikkje dokumentert fødestad. Kona Johanne er ført med fødestad «Sandnæs S. Lindaas Pr.» og fødselsår 1811.\n\n## Kjeldekritikk\nFødselsåret varierer: om lag 1808 i vigsla, 1809 i teljinga. «Bergen» kan tyde sjølve byen, eller ei vidare bergensk tilknyting slik teljaren oppfatta henne — ei einsleg teljingsopplysning er eitt vitnemål, ikkje eit prov. Dåpen er ikkje funnen. Eit målretta søk etter Erik/Erich Sjursen 1807–1810 med Bergen som fødestad gav inga relevant innførsel.\n\nDenne opplysninga forklarar kvifor gjentekne søk etter dåpen hans i Lindås og Masfjorden har gitt null treff: han vart truleg ikkje døypt der.",
+      "notes": "Far til Ole Eriksen. Ole si dåpsinnførsel har ei særskild retting som namngjev faren som Erik Sjursen. Erik gifta seg med Johanne Olsdotter 25. juni 1830. Paret fekk fleire born på Sleire, mellom dei Sophie i 1835. I 1875 budde Erik og Johanne som kårfolk på same bruk som Ole og familien hans.\n\n## Frå Bergen til Store Sleire\nI Korskyrkja i Bergen vart Erich Martinus døypt 8. januar 1809. Då han vart konfirmert i Lindås i 1824, skreiv presten opp den same dåpsdatoen, Bergen og begge foreldra, Sjur Larsen og Dorte Eriksdotter. Ved vigsla i 1830 budde Erik på «Slesdal».\n\nI 1891 budde han framleis hjå sonen Ole på Store Sleire. Teljinga kallar han Erik Martin Sjursen og oppgjev «Bergens by, Sandvik sogn» som fødestad. Fødselsåret er sett til 1808 der. Dåpsinnførsla og gravferdsinnførsla gjev 1809.",
       "src": [
+        [
+          "Dåpen til Erich Martinus i Korskyrkja i Bergen, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Konfirmasjonen til Erich i Lindås i 1824, side 194, nr. 24",
+          "https://nye.digitalarkivet.no/source/11578/parish/090e935a-fa48-42af-9df0-150a198872ee"
+        ],
         [
           "Dåpen til Ole, fødd 19. september 1838 – innførsel 70 med retting av farsnamnet",
           "https://nye.digitalarkivet.no/api/media-file/image/af079d99-f827-44b0-a9b1-7d9e0f1543cf/full/max/0/default.jpg"
@@ -1763,6 +1771,14 @@
         [
           "Folketeljinga 1875: Ole og Gurine på Store Sleire; Erik Sjursen og Johanne Olsdatter som kårfolk på same bruk",
           "https://www.digitalarkivet.no/census/person/pf01052292002151"
+        ],
+        [
+          "Folketeljinga 1891 for Masfjorden, Erik Martin Sjursen på Store Sleire",
+          "https://www.digitalarkivet.no/census/person/pf01052992000493"
+        ],
+        [
+          "Gravferda til Erik Martin Sjursen i Sandnes sokn, 5. mars 1895",
+          "https://www.digitalarkivet.no/view/267/pg00000000787291"
         ]
       ]
     },
@@ -1914,12 +1930,32 @@
     "60": {
       "id": 60,
       "name": "Ananias Berntsen",
-      "life": "f. ca. 1815",
+      "life": "døypt 03.02.1816",
       "status": "documented",
-      "place": "Sunelven",
+      "place": "Øvstegård i Sunnylven, seinare Farstad i Haram og Oksebås i Borgund",
       "work": "Plassmann",
-      "notes": "Far til Severin på Oksebås. Då han gifta seg med Karoline Olsdatter 7. desember 1862, vart faren hans ført som «Bernt Madsen» — ei feilføring for Bernt Monsen Øvstegård. Dåpen til Ananias i 1816 fører faren som «Bærent Monsen», ungkar frå Øvstegård.",
+      "notes": "Ananias vart fødd på Øvstegård. Då han vart konfirmert i Haram i 1832, budde han på Farstad. Både dåpen og konfirmasjonen nemner foreldra Bernt Monsen og Pernille Andersdotter.\n\nHan gifta seg med enkja Karoline Olsdotter 7. september 1862 i Borgund. I 1865 budde dei på Oksebås med sonen Severin.\n\n## Vigselsdato og farsnamn\nAvskrifta av klokkarboka oppgjev 7. desember og «Bernt Madsen». I ministerialboka står vigsla som nr. 40 den 7. september. Farsnamnet «Bærent Mons.» samsvarar med dåpen og konfirmasjonen.",
       "src": [
+        [
+          "Dåpen til Annanias i Norddal, 3. februar 1816, side 151",
+          "https://www.digitalarkivet.no/view/255/pd00000008489744"
+        ],
+        [
+          "Konfirmasjonen til Ananias i Haram, 30. september 1832, side 250, nr. 153",
+          "https://www.digitalarkivet.no/view/279/pk00000001196512"
+        ],
+        [
+          "Vigsla i Borgund 7. september 1862, ministerialboka, side 149, nr. 40",
+          "https://nye.digitalarkivet.no/source/6378/parish/92444ba1-9035-4b8a-bad5-0c09fff61abe"
+        ],
+        [
+          "Ananias Bærents. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051070"
+        ],
+        [
+          "Avvikande avskrift av klokkarboka for Borgund, side 161, nr. 40",
+          "https://www.digitalarkivet.no/view/327/pv00000007413694"
+        ],
         [
           "Folketeljinga 1865: Severin med foreldra på Oksebås",
           "https://www.digitalarkivet.no/census/person/pf01038289007025"
@@ -1927,32 +1963,56 @@
         [
           "Vigsel 1888: Severin Oksebås og Petra Dimmen",
           "https://www.digitalarkivet.no/view/327/pv00000005918770"
-        ],
-        [
-          "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
-          "https://www.digitalarkivet.no/view/327/pv00000007413694"
-        ],
-        [
-          "Dåp 1816: Ananias, faren ført som «Bærent Monsen», ungkar frå Øvstegård",
-          "https://www.digitalarkivet.no/view/255/pd00000008489744"
         ]
       ]
     },
     "61": {
       "id": 61,
-      "name": "Karoline Olsdatter",
-      "life": "f. ca. 1821",
+      "name": "Karoline Olsdotter Oksebås",
+      "life": "26.04.1822–21.10.1888",
       "status": "documented",
-      "place": "Borgund",
+      "place": "Oksebås, Borgund",
       "work": "",
-      "notes": "Mor til Severin. Vigsla med Ananias Berntsen i 1862 namngjev faren hennar som Ole Olsen; mora er ikkje oppført i innførsla og står difor open.\n\n## Retting\nKaren Gjertsdatter Dybvik var tidlegare ført som mor her. Den innførsla som vart brukt som prov — nr. 26 i 1821, klokkarbok for Borgund — gjeld i røynda Søren Carolus, fødd 12. august 1821 på Giske, med foreldra Søren Jacobsen og Karen Ellingsdatter. Koplinga er difor teken bort.",
+      "notes": "Karoline var dotter til plassmannen Ole Sørensen og Ragnhild Jetmundsdotter på Oksebås. Både dåpen og konfirmasjonen nemner foreldra. Som 16-åring fekk ho attesten «Meget god af kundskab, flid og opførsel».\n\nHo gifta seg med Stephen Johannes Johannessen i 1856. Han døydde i 1860. Den 7. september 1862 gifta ho seg med Ananias Berntsen. Dei fekk mellom andre sonen Severin. I 1875 var Karoline enkje og livnærte seg av jordbruk og fisketørking på Oksebås.\n\n## Retting av foreldra\nAvskrifta av klokkarboka for den andre vigsla oppgjev «Ole Olsen» og 7. desember. Ministerialboka oppgjev «Ole Sørens.» og 7. september. Farsnamnet stemmer med dåpen, konfirmasjonen og den fyrste vigsla. Dåpsinnførsla som tidlegare vart brukt for å knyte Karen Gjertsdatter Dybvik til Karoline, gjeld guten Søren Carolus på Giske.",
       "src": [
+        [
+          "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Konfirmasjonen til Karoline i Borgund, 14. oktober 1838, side 138, nr. 6",
+          "https://www.digitalarkivet.no/view/279/pk00000002448888"
+        ],
+        [
+          "Vigsla med Stephen Johannes Johannessen, 3. august 1856",
+          "https://www.digitalarkivet.no/view/327/pv00000001300583"
+        ],
+        [
+          "Gravferda til Steffen Johannessen på Oksebås, 19. oktober 1860",
+          "https://www.digitalarkivet.no/view/267/pg00000000295204"
+        ],
+        [
+          "Vigsla i Borgund 7. september 1862, ministerialboka, side 149, nr. 40",
+          "https://nye.digitalarkivet.no/source/6378/parish/92444ba1-9035-4b8a-bad5-0c09fff61abe"
+        ],
+        [
+          "Caroline Olsd. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051071"
+        ],
         [
           "Folketeljinga 1865: Severin med foreldra på Oksebås",
           "https://www.digitalarkivet.no/census/person/pf01038289007025"
         ],
         [
-          "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
+          "Folketeljinga 1875 for Borgund, Karoline og dottera Oline på Oksebås",
+          "https://www.digitalarkivet.no/census/person/pf01052338007357"
+        ],
+        [
+          "Gravferda til Karoline på Oksebås, 26. oktober 1888",
+          "https://www.digitalarkivet.no/view/267/pg00000000218711"
+        ],
+        [
+          "Avvikande avskrift av klokkarboka for Borgund, side 161, nr. 40",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
         ],
         [
@@ -2629,13 +2689,21 @@
     },
     "90": {
       "id": 90,
-      "name": "Sjur Larsen",
-      "life": "datoar ukjende",
+      "name": "Sjur Larsen Kalhovde",
+      "life": "levde i 1809",
       "status": "documented",
-      "place": "Ukjend; sonen budde på Slesdal i 1830",
-      "work": "",
-      "notes": "Far til Erik Sjursen. Han er namngjeven direkte som brudgommens far då Erich Sjurssøn gifta seg med Johanne Olsdotter 25. juni 1830. Namnet og farskapen er dokumenterte, men bustad, ektefelle og livsdata er ikkje avklara.\n\n## Kjeldekritikk\nStadfestinga «truleg Slesdal/Lindås» kviler berre på at sonen budde på Slesdal ved vigsla i 1830. Folketeljinga 1875 fører derimot Erik sin fødestad som Bergen, så familien kan ha høyrt heime der kring 1808–09. Søk etter Sjur Larsen i folketeljinga 1801 for Lindås har gitt null treff, og eit breitt søk gav 1086 treff utan nokon kandidat knytt til Slesdal, Sleire, Lindås eller Masfjorden. Mora til Erik (plass 105) står framleis open.",
+      "place": "Bergen ved dåpen til sonen",
+      "work": "Grenader",
+      "notes": "Far til Erik Martinus Sjursen. Ved dåpen i Korskyrkja er han ført som «Sjur Larsen Kalhovde» og mora som «Dorte Erichsdtr». Konfirmasjonen til Erik i Lindås nemner begge foreldra. Ved vigsla i 1830 er faren ført som «Sjur Lars.»",
       "src": [
+        [
+          "Dåpen til Erich Martinus i Korskyrkja i Bergen, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Konfirmasjonen til Erich i Lindås i 1824, side 194, nr. 24",
+          "https://nye.digitalarkivet.no/source/11578/parish/090e935a-fa48-42af-9df0-150a198872ee"
+        ],
         [
           "Vigsla til Erich Sjurssøn og Johanne Olsdotter, 25. juni 1830",
           "https://www.digitalarkivet.no/view/327/pv00000001262330"
@@ -2910,7 +2978,7 @@
       "status": "documented",
       "place": "Øvstegård, Sunnylven",
       "work": "",
-      "notes": "Far til Ananias Berntsen. Døypt 24. oktober 1762 i Sunnylven som ektefødd son av «Maans Øvstegaard». Konfirmasjonen i 1779 fører han som Berenth Monsen Øvstegaard, 16 år, og bind dåpsbarnet til patronymet og garden.\n\n## Namneretting\nHan stod tidlegare som Bernt Madsen. Den forma kjem frå vigselsregistreringa til sonen Ananias i 1862 og må vere ei feilføring eller feillesing: dåpen til Ananias i 1816 fører faren som «Bærent Monsen», ungkar frå Øvstegård.",
+      "notes": "Far til Ananias Berntsen. Døypt 24. oktober 1762 i Sunnylven som ektefødd son av «Maans Øvstegaard». Konfirmasjonen i 1779 fører han som Berenth Monsen Øvstegaard, 16 år, og bind dåpsbarnet til patronymet og garden.\n\n## Namneretting\nI avskrifta av klokkarboka for vigsla til Ananias i 1862 står det «Bernt Madsen». Ministerialboka fører faren som «Bærent Mons.». Det samsvarar med dåpen og konfirmasjonen til Ananias, der Pernille Andersdotter står som mor.",
       "src": [
         [
           "Dåp 1762: Bernt, ektefødd son av «Maans Øvstegaard», døypt 24.10.1762 i Sunnylven",
@@ -2921,11 +2989,23 @@
           "https://www.digitalarkivet.no/view/279/pk00000001480318"
         ],
         [
-          "Dåp 1816: Ananias, faren ført som «Bærent Monsen», ungkar frå Øvstegård",
+          "Dåpen til Annanias i Norddal, 3. februar 1816, side 151",
           "https://www.digitalarkivet.no/view/255/pd00000008489744"
         ],
         [
-          "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
+          "Konfirmasjonen til Ananias i Haram, 30. september 1832, side 250, nr. 153",
+          "https://www.digitalarkivet.no/view/279/pk00000001196512"
+        ],
+        [
+          "Vigsla i Borgund 7. september 1862, ministerialboka, side 149, nr. 40",
+          "https://nye.digitalarkivet.no/source/6378/parish/92444ba1-9035-4b8a-bad5-0c09fff61abe"
+        ],
+        [
+          "Ananias Bærents. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051070"
+        ],
+        [
+          "Avvikande avskrift av klokkarboka for Borgund, side 161, nr. 40",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
         ]
       ],
@@ -3041,15 +3121,35 @@
     },
     "110": {
       "id": 110,
-      "name": "Ole Olsen",
-      "life": "datoar ukjende",
+      "name": "Ole Sørensen Oksebås",
+      "life": "levde i 1822",
       "status": "documented",
-      "place": "Borgund; nærare stad uavklart",
-      "work": "",
-      "notes": "Far til Karoline Olsdatter. Vigsla hennar med Ananias Berntsen 7. desember 1862 namngjev Ole Olsen direkte som brura sin far.",
+      "place": "Oksebås, Borgund",
+      "work": "Plassmann",
+      "notes": "Far til Karoline Olsdotter. Ved dåpen hennar i 1822 er han ført som «Ole Sørens.» på «Oxebaas». Konfirmasjonen i 1838 gjev det fulle namnet Ole Sørensen og nemner kona Ragnhild Jetmundsdotter. Begge vigslene til Karoline i ministerialbøkene stadfestar farsnamnet.\n\n## Retting\nNamnet Ole Olsen i den tidlegare versjonen av treet kom frå avskrifta av klokkarboka for vigsla i 1862.",
       "src": [
         [
-          "Vigsel 1862: Ananias Berntsen og Karoline Olsdatter; far til brudgommen Bernt Madsen",
+          "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Konfirmasjonen til Karoline i Borgund, 14. oktober 1838, side 138, nr. 6",
+          "https://www.digitalarkivet.no/view/279/pk00000002448888"
+        ],
+        [
+          "Vigsla med Stephen Johannes Johannessen, 3. august 1856",
+          "https://www.digitalarkivet.no/view/327/pv00000001300583"
+        ],
+        [
+          "Vigsla i Borgund 7. september 1862, ministerialboka, side 149, nr. 40",
+          "https://nye.digitalarkivet.no/source/6378/parish/92444ba1-9035-4b8a-bad5-0c09fff61abe"
+        ],
+        [
+          "Caroline Olsd. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051071"
+        ],
+        [
+          "Avvikande avskrift av klokkarboka for Borgund, side 161, nr. 40",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
         ]
       ],
@@ -4622,6 +4722,82 @@
         ]
       ],
       "deep": true
+    },
+    "198": {
+      "id": 198,
+      "name": "Dorte Eriksdotter",
+      "life": "levde i 1809",
+      "status": "documented",
+      "place": "Bergen ved dåpen til sonen",
+      "work": "",
+      "notes": "Mor til Erik Martinus Sjursen. I dåpsinnførsla i Korskyrkja står ho som «Dorte Erichsdtr» saman med Sjur Larsen Kalhovde. Ved konfirmasjonen i Lindås i 1824 er begge foreldra nemnde med same dåpsdato for sonen, 8. januar 1809.",
+      "src": [
+        [
+          "Dåpen til Erich Martinus i Korskyrkja i Bergen, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Konfirmasjonen til Erich i Lindås i 1824, side 194, nr. 24",
+          "https://nye.digitalarkivet.no/source/11578/parish/090e935a-fa48-42af-9df0-150a198872ee"
+        ],
+        [
+          "Folketeljinga 1891 for Masfjorden, Erik Martin Sjursen på Store Sleire",
+          "https://www.digitalarkivet.no/census/person/pf01052992000493"
+        ],
+        [
+          "Gravferda til Erik Martin Sjursen i Sandnes sokn, 5. mars 1895",
+          "https://www.digitalarkivet.no/view/267/pg00000000787291"
+        ]
+      ],
+      "deep": true
+    },
+    "199": {
+      "id": 199,
+      "name": "Pernille Andersdotter",
+      "life": "levde i 1816",
+      "status": "documented",
+      "place": "Haue (Houge), Sunnylven",
+      "work": "",
+      "notes": "Mor til Ananias Berntsen. Ved dåpen i 1816 er ho ført som «Pernille Andersd.» på «Haue». Ho og Bernt Monsen frå Øvstegård var ugifte då sonen vart døypt. Ved konfirmasjonen i Haram i 1832 er bustaden hennar skriven «Houge». Både foreldrenamna og dåpsdatoen stemmer med kyrkjeboka for Norddal.",
+      "src": [
+        [
+          "Dåpen til Annanias i Norddal, 3. februar 1816, side 151",
+          "https://www.digitalarkivet.no/view/255/pd00000008489744"
+        ],
+        [
+          "Konfirmasjonen til Ananias i Haram, 30. september 1832, side 250, nr. 153",
+          "https://www.digitalarkivet.no/view/279/pk00000001196512"
+        ],
+        [
+          "Ananias Bærents. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051070"
+        ]
+      ],
+      "deep": true
+    },
+    "200": {
+      "id": 200,
+      "name": "Ragnhild Jetmundsdotter",
+      "life": "levde i 1822",
+      "status": "documented",
+      "place": "Oksebås, Borgund",
+      "work": "",
+      "notes": "Mor til Karoline Olsdotter. I klokkarboka for Borgund står ho som «Rangnild Jetmundsd.» ved dåpen til Caroline i 1822. Ved konfirmasjonen i 1838 er ho ført som «Ragnhild Jetmundsdtr.» saman med Ole Sørensen. Dottera er då 16 år og fødd på «Oxebaas».",
+      "src": [
+        [
+          "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Konfirmasjonen til Karoline i Borgund, 14. oktober 1838, side 138, nr. 6",
+          "https://www.digitalarkivet.no/view/279/pk00000002448888"
+        ],
+        [
+          "Caroline Olsd. i ministerialboka for Borgund, 1862",
+          "https://www.digitalarkivet.no/view/327/pv00000001051071"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -4745,7 +4921,8 @@
     },
     "52": {
       "parents": [
-        90
+        90,
+        198
       ]
     },
     "53": {
@@ -4792,12 +4969,14 @@
     },
     "60": {
       "parents": [
-        103
+        103,
+        199
       ]
     },
     "61": {
       "parents": [
-        110
+        110,
+        200
       ]
     },
     "62": {
@@ -5325,6 +5504,15 @@
     },
     "195": {
       "child": 103
+    },
+    "198": {
+      "child": 52
+    },
+    "199": {
+      "child": 60
+    },
+    "200": {
+      "child": 61
     }
   },
   "generation7": {
@@ -5369,6 +5557,7 @@
     "102": 128,
     "103": 129,
     "104": 90,
+    "105": 198,
     "106": 91,
     "107": 155,
     "108": 151,
@@ -5384,7 +5573,9 @@
     "118": 158,
     "119": 159,
     "120": 103,
+    "121": 199,
     "122": 110,
+    "123": 200,
     "124": 104,
     "125": 118,
     "126": 105,
@@ -5442,13 +5633,16 @@
         128,
         129,
         90,
+        198,
         91,
         116,
         117,
         108,
         109,
         103,
+        199,
         110,
+        200,
         104,
         118,
         105,
