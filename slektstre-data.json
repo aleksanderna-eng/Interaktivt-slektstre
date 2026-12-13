@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 39,
+    "versjon": 40,
     "dato": "2026-12-13",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -1109,6 +1109,10 @@
       "notes": "Far til Tomas i Andalsvik. Fødd 1819 i Fagervik. Vigsla med Johanne Catharine i 1847 namngjev faren som Jens Iversen og fødestaden som Fagervik; då var han 28 år og budde på Lieset.\n\n## Drifta på Andalsvik\nI 1865 er han registrert som «gaardbruger, leilænding» på Andalsvik: han dreiv garden, men eigde ikkje jorda og måtte betale landskyld til ein jordeigar. Ein leiglending stod likevel langt tryggare enn ein jordlaus husmann, slik faren hans var.\n\nPå Andalsvik, løpenummer 67, hadde bruket i 1865 1 hest, 8 kyr, 15 sauer, 7 geiter og 1 gris; utsæden var 3½ tønner havre og 3 tønner poteter. I 1875 hadde det 2 føl, 1 okse, 4 kyr, 3 kalvar, 14 sauer og 1 gris; utsæden var 3 tønner havre og 4 tønner poteter.\n\n## Eigedomsforhold\nMatrikkelen 1886 fører Andalsvik som gnr. 30, då delt mellom Bertel Klemmetsen på bnr. 1 og Henrik Sørensen på bnr. 2. Bertel er truleg sonen Bartold, men dette er ikkje endeleg kontrollert. Teljingane bruker løpenummer 67, medan matrikkelen bruker 68; nummeravviket står ope.\n\n## Opphav og familie\nSon av husmann Jens Ivarson Fagervik og Larine Klemetsdotter; sjå fana «Rett line bakover». I 1875 var han framleis leiglending på Andalsvik, med seks born i og kring hushaldet.\n\n## Kjeldekritikk\nNy kontroll av dåpsrekkja snevrar inn overtakinga av Andalsvik. Johan Peder vart døypt frå Lieset i 1848, Thomas Wilhelm frå «Larsol» i 1852, Johan og Peter frå Lisat/Lisæt i 1855 og Anne Elisabeth frå Lisæt 10. november 1861. Familien budde altså framleis på Liset då. Folketeljinga 31. desember 1865 er det første direkte belegget som er funne for Klemet som leiglending på Andalsvik, løpenummer 67. Overtakinga skjedde dermed etter 10. november 1861 og seinast 31. desember 1865. Wilhelmine Sophie vart døypt frå Andalsvig i 1866. Det er ikkje funne noko mellomliggjande manntal eller eit bygselbrev i dei namnesøka som vart gjorde.\n\nLøpenummer 67 var eitt av to jamstore hovudbruk på Andalsvik i 1865. Naboen Søren Larssen på løpenummer 68 hadde òg 1 hest, 8 kyr, 15 sauer og 1 gris; Klemet hadde noko fleire geiter og litt meir potet, medan Søren sådde litt meir havre. I 1875 hadde Klemet 2 føl, 1 okse, 4 kyr, 3 kalvar, 14 sauer og 1 gris, med 3 tønner havre og 4 tønner poteter. Samanlikna med 1865 var talet på vaksne kyr halvert og geitene borte, men ungdyr, okse og føl viser ei omlegging av buskapen, ikkje berre ei enkel nedbygging. Potetsetjinga auka frå 3 til 4 tønner, medan havren gjekk frå 3½ til 3. At dei vaksne borna arbeidde på garden i 1875 talar mot at endringa utan vidare kan forklarast med sviktande arbeidskraft; årsaka er ikkje dokumentert.\n\nMatrikkelen 1838 fører Hans Rasmusen som eigar av løpenummer 67, men dette provar korkje at han dreiv bruket rett før Klemet eller at han overlet det til Klemet. Skylda var 1 dalar 3 ort 2 skilling, identisk med løpenummer 68. Matrikkelen 1886 fører to nær jamverdige bruk under gnr. 30, begge med gammal skyld 1 dalar 3 ort 2 skilling og ny skyld 2 mark 17 øre og 2 mark 22 øre. Bertel Klemmetsen eigde bnr. 1; at dette er sonen Bartold er svært sannsynleg, men ikkje direkte kontrollert her. Kvifor 1886-dataa knyter begge bruka til gammalt løpenummer 68, medan teljingane skilde mellom 67 og 68, står framleis ope.",
       "src": [
         [
+          "Konfirmasjonen til Klemet Jenssen, Fjaler 1833, s. 79",
+          "https://nye.digitalarkivet.no/source/8831/parish/b205ba13-1994-4574-9b6c-2d4e474fdfd6"
+        ],
+        [
           "Folketeljinga 1865: Tomas og foreldra i Andalsvik",
           "https://www.digitalarkivet.no/census/person/pf01038264000913"
         ],
@@ -1485,12 +1489,20 @@
     "41": {
       "id": 41,
       "name": "Andrea Jørgensdatter",
-      "life": "f. ca. 1826",
+      "life": "f. ca. 1817",
       "status": "documented",
       "place": "Ellingsund, Kinn",
       "work": "Husmannskone",
-      "notes": "Fødd ca. 1826 i Svanø Sogn, Kinn prestegjeld. Gift med Daniel Halvorsen. Namngjeven som mor til Bernt Johannes i dåpen 1851. I folketeljinga 1875 ført som «Andrine Jørgensdatter», kona til Daniel. Mor i fire dåpar på Ellingsund mellom 1845 og 1854.\n\nSom husmannskone på Lilleøen/Lillø hadde Andrea ein sentral, men dårleg yrkesregistrert rolle i eit hushald med 3 kyr og store flokkar av sau og geit. Arbeidet omfatta truleg mjølking, foredling av mjølk, fjøsstell, matstell, ullarbeid, potetarbeid og slått saman med familien. Dyretala og utsæden er registrerte på mannen Daniel som formell brukar, ikkje fordi Andrea mangla del i produksjonen.\n\nStadnamnet Ellingsund kan mest sannsynleg delast i Ellings-, genitiv av mannsnamnet Elling, og -sund, eit smalt sjøstykke mellom land: altså «sundet til Elling» eller «sundet der Elling heldt til». Ingen kontrollert kjelde identifiserer enno denne Elling, så tydinga er sannsynleg, ikkje endeleg prova. Garden, gnr. 80 bnr. 1, ligg på Litle Helgøyna i den vestlege delen av Eikefjorden i dagens Kinn kommune, om lag 12 km vest–nordvest for Eikefjord, nord for Stakaneset og ved ei vik med tilgang til Eikefjorden, Solheimsfjorden og Litleøysundet. Lilleøen, Lillø og Helgøen var eldre eller parallelle namn på øya/staden.",
+      "notes": "Ved konfirmasjonen i 1832 og vigsla med Daniel Halvorsen i 1841 er Andrea frå Helgøen ført med ein alder som svarar til fødsel kring 1817. Dei to tidlege kjeldene veg tyngre enn fødselsåret 1826 i teljinga frå 1875. Konfirmasjonen namngjev foreldra Jørgen Andersen og Ane Larsdotter. Namngjeven som mor til Bernt Johannes i dåpen 1851. I folketeljinga 1875 ført som «Andrine Jørgensdatter», kona til Daniel. Mor i fire dåpar på Ellingsund mellom 1845 og 1854.\n\nSom husmannskone på Lilleøen/Lillø hadde Andrea ein sentral, men dårleg yrkesregistrert rolle i eit hushald med 3 kyr og store flokkar av sau og geit. Arbeidet omfatta truleg mjølking, foredling av mjølk, fjøsstell, matstell, ullarbeid, potetarbeid og slått saman med familien. Dyretala og utsæden er registrerte på mannen Daniel som formell brukar, ikkje fordi Andrea mangla del i produksjonen.\n\nStadnamnet Ellingsund kan mest sannsynleg delast i Ellings-, genitiv av mannsnamnet Elling, og -sund, eit smalt sjøstykke mellom land: altså «sundet til Elling» eller «sundet der Elling heldt til». Ingen kontrollert kjelde identifiserer enno denne Elling, så tydinga er sannsynleg, ikkje endeleg prova. Garden, gnr. 80 bnr. 1, ligg på Litle Helgøyna i den vestlege delen av Eikefjorden i dagens Kinn kommune, om lag 12 km vest–nordvest for Eikefjord, nord for Stakaneset og ved ei vik med tilgang til Eikefjorden, Solheimsfjorden og Litleøysundet. Lilleøen, Lillø og Helgøen var eldre eller parallelle namn på øya/staden.",
       "src": [
+        [
+          "Andrea på Helgøen, konfirmasjon i Kinn 4. november 1832, s. 46 nr. 37",
+          "https://www.digitalarkivet.no/view/279/pk00000000009989"
+        ],
+        [
+          "Andrea og Daniel, vigsel i Kinn 21. mars 1841, nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000009993779"
+        ],
         [
           "Dåp 1851: Bernt Johannes, son av husmann Daniel Halvorsen og Andrea Jørgensdtr. på Ellingsund",
           "https://www.digitalarkivet.no/view/255/pd00000040173470"
@@ -1551,8 +1563,28 @@
       "status": "documented",
       "place": "Tonneim/Tonheim, Kinn",
       "work": "Husmannskone",
-      "notes": "Namngjeven direkte som mor til Engela Marie Henrikke i dåpsinnførsla frå 1857. Forkortinga «H.» viser at ho var kona til husmannen Elias Halvorsen; dottera er ført som ektefødd. Ho gifta seg med Elias i 1854, og vigsla namngjev faren hennar som Anders Nilsen Ekefjord.\n\n## Fødselsår\nAlderen ved vigsla i 1854 gir fødselsår kring 1814. Tilknytinga til Ekefjord bind faren til både garden og dottera, så namnesamanfall er lite sannsynleg.\n\n## Kjeldekritikk\nAt ho var *fødd* i Ekefjord er ikkje sikkert dokumentert — Ekefjord er den kjende tilknytinga til farshushaldet, og bustad må ikkje forvekslast med fødestad. Mora hennar (plass 87) er framleis ukjend. Folketeljinga 1865 gav null treff på Anders Nilsen på Eikefjord/Ekefjord i alle skrivemåtar som er prøvde; han var truleg død før 1865, eller ført med ei anna stadform. Neste steg er dåpen hennar kring 1814 i ministerialboka for Kinn, som vil namngje mora direkte.",
+      "notes": "Namngjeven direkte som mor til Engela Marie Henrikke i dåpsinnførsla frå 1857. Forkortinga «H.» viser at ho var kona til husmannen Elias Halvorsen; dottera er ført som ektefødd. Ho gifta seg med Elias i 1854, og vigsla namngjev faren hennar som Anders Nilsen Ekefjord.\n\n## Kven var mora?\nVigsla i 1854 oppgjev Ekefjord og ein alder på 40 år. I 1865 og 1875 budde ho saman med Elias og dottera Engela på Tonheim. Begge teljingane oppgjev Førde som fødestad og peikar mot fødsel kring 1812–1813. Ei Anne frå Sundhordvig vart konfirmert i Kinn i 1832 med Anders Nilsen og Eli Hansdotter som foreldre. Det er uvisst om ho var den seinare kona til Elias.",
       "src": [
+        [
+          "Anne frå Sundhordvig, konfirmasjon i Kinn 4. november 1832, s. 46 nr. 40",
+          "https://www.digitalarkivet.no/view/279/pk00000000009998"
+        ],
+        [
+          "Anne Andersdatter og Elias Halvorsen, vigsel i Kinn 12. mai 1854, s. 9 nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000007269325"
+        ],
+        [
+          "Anne og Elias på Tonnem i 1865, med Førde som fødestad for Anne",
+          "https://www.digitalarkivet.no/census/person/pf01038268002168"
+        ],
+        [
+          "Anne, Elias, Salamon og Engela på Bjerget under Toneim i 1875",
+          "https://www.digitalarkivet.no/census/person/pf01052315004179"
+        ],
+        [
+          "Niels, son til Anders Nielsen og Eli Hansdotter, konfirmasjon i Kinn i 1834",
+          "https://www.digitalarkivet.no/view/279/pk00000000010518"
+        ],
         [
           "Dåp 1857: Engela Marie Henrikke, dotter av husmann Elias Halvorsen og Anne Andersdatter på Tonneim",
           "https://www.digitalarkivet.no/view/255/pd00000040176248"
@@ -1589,12 +1621,16 @@
     "45": {
       "id": 45,
       "name": "Susanne Carlsdatter Torfanger",
-      "life": "f. ca. 1826",
+      "life": "f. 13.08.1825",
       "status": "documented",
       "place": "Ytre Grotle, Bremanger (frå Torfanger)",
       "work": "Gardkone",
-      "notes": "Fødd ca. 1826 på Torfanger i Bremanger prestegjeld. Vigsla i 1849 som «Susanne Carlsdatter Torfanger» og namngjev faren hennar som gardmann Carl Henriksen. I 1865 ført som «Susanne Karlsdatter», kona til Rasmus, 42 år. Dåpen til sonen Jørgen Hans Elias i 1853 namngjev henne som mor.",
+      "notes": "Fødd 13. august 1825 og døypt 21. august i Kinn. Foreldra var Carl Henriksen og Anne Andersdatter på Torvanger. I vigsla frå 1849 er gardsnamnet skrive Torfanger og faren nemnd med fullt namn. I 1865 ført som «Susanne Karlsdatter», kona til Rasmus, 42 år. Dåpen til sonen Jørgen Hans Elias i 1853 namngjev henne som mor.",
       "src": [
+        [
+          "Susanne, dåp i Kinn 21. august 1825, s. 37 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000014928386"
+        ],
         [
           "Vigsel 1849: Rasmus Mathias Andersen Grotle og Susanne Carlsdatter Torfanger",
           "https://www.digitalarkivet.no/view/327/pv00000009994850"
@@ -1612,12 +1648,32 @@
     "46": {
       "id": 46,
       "name": "Noe Anderssen",
-      "life": "f. ca. 1825",
+      "life": "f. 1828, d. før 1875",
       "status": "documented",
       "place": "Eldevik, Davik (frå Selje)",
       "work": "Gardbrukar",
-      "notes": "Far til Oline. Fødd ca. 1825 i Selje prestegjeld; gardbrukar på Eldevik i Davik. I 1865 ført som «Simon Noesens Svigersøn», gift med Oline Simonsdatter. Død før 1875, då kona står som enkje. Borna ber patronymet Noesen/Noesdatter.",
+      "notes": "Far til Oline. Døypt 10. februar 1828 i Selje. Ved konfirmasjonen i 1844 står han som son av Anders Noesen og Sara Olsdotter på Saltkjelen. Ved vigsla i Davik i 1855 var han 27 år. Desse kjeldene veg tyngre enn alderen i 1865. Han var gardbrukar på Eldevik i Davik. I 1865 ført som «Simon Noesens Svigersøn», gift med Oline Simonsdatter. Død før 1875, då kona står som enkje. Borna ber patronymet Noesen/Noesdatter.",
       "src": [
+        [
+          "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
+          "https://nye.digitalarkivet.no/source/11650/parish/1598afe3-5641-4a06-ab36-aa280f3f88b0"
+        ],
+        [
+          "Dåp 10. februar 1828, Selje ministerialbok, s. 165 nr. 3, høgre side",
+          "https://nye.digitalarkivet.no/source/11649/parish/a98535e0-e7b5-4bcd-9273-564a2f613071"
+        ],
+        [
+          "Same dåp i klokkarboka for Selje, s. 183 nr. 3",
+          "https://nye.digitalarkivet.no/source/8411/parish/266e7bd7-cf2d-4a69-a72f-8b2d48d62fcf"
+        ],
+        [
+          "Noe Andersen frå Saltkjel og Oline Simonsdatter, vigsel i Davik 15. juli 1855",
+          "https://www.digitalarkivet.no/view/327/pv00000002864994"
+        ],
+        [
+          "Oline frå Saltkjeld, konfirmasjon i Rugsund i 1832",
+          "https://www.digitalarkivet.no/view/279/pk00000002053507"
+        ],
         [
           "Folketeljinga 1865: Noe Anderssen og Oline Simonsdatter med borna på Eldevik i Davik",
           "https://www.digitalarkivet.no/census/person/pf01038271003972"
@@ -1785,15 +1841,27 @@
     "53": {
       "id": 53,
       "name": "Johanne Olsdotter",
-      "life": "f. ca. 1806–1811",
+      "life": "døypt 04.03.1810",
       "status": "documented",
       "place": "Store-Sleire i Masfjorden",
       "work": "Kårkone",
-      "notes": "Mor til Ole Eriksen. Ho gifta seg med Erik Sjursen 25. juni 1830 og er dokumentert saman med han som mor til fleire born på Sleire. I 1875 budde ekteparet som kårfolk på same bruk som Ole. Fødselsåret varierer: vigsla peikar mot ca. 1806, medan 1875-teljinga oppgir ca. 1811.",
+      "notes": "Mor til Ole Eriksen. Johanna vart døypt 4. mars 1810 som dotter til Ole Nielsen og Christi Danielsdatter på Store Sleire. Masfjordsoga knyter henne til bruk 9 og til ektemannen Erik Sjursen på bruk 11. Dei gifta seg 25. juni 1830. Vigselsalderen peikar mot 1806 og teljinga frå 1875 mot 1811. Dåpsinnførsla veg tyngst. I 1875 var dei kårfolk på same bruk som Ole.",
       "src": [
+        [
+          "Johanna frå Store Sleire, dåp i Lindås 4. mars 1810",
+          "https://www.digitalarkivet.no/view/255/pd00000007212094"
+        ],
         [
           "Vigsla til Erich Sjurssøn og Johanne Olsdotter, 25. juni 1830",
           "https://www.digitalarkivet.no/view/327/pv00000001262330"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 9",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-9/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 11",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-11/"
         ],
         [
           "Dåpen til Sophie i 1835: Erik Sjursen og Johanne Olsdotter på Sleire som foreldre",
@@ -1808,12 +1876,28 @@
     "54": {
       "id": 54,
       "name": "Nils Johnsen Korsøen",
-      "life": "ca. 1805–08.10.1841",
+      "life": "1804–08.10.1841",
       "status": "documented",
       "place": "Korsøen i Austrheim",
       "work": "Gardbrukar",
-      "notes": "Far til Gurine, namngjeven direkte i dåpen hennar i 1840 og i vigsla hennar i 1865. Han døydde 8. oktober 1841, 36 år gammal, vart gravlagd 12. oktober og jordfesta 7. november.",
+      "notes": "Far til Gurine, namngjeven direkte i dåpen hennar i 1840 og i vigsla hennar i 1865. Han døydde 8. oktober 1841, 36 år gammal, vart gravlagd 12. oktober og jordfesta 7. november.\n\nDøypt på Store Sleire 16. september 1804 med Jon Olsen og Gunnilda Hansdatter som foreldre. Ved vigsla med Brita frå Frøyset i 1834 står han som Niels Jonsson Store Sleire, 30 år. Masfjordsoga knyter sonen på bruk 7 til denne vigsla.",
       "src": [
+        [
+          "Dåp 1804: Niels, son av Jon Olsen og Gunnilda Hansdatter på Store Sleire",
+          "https://www.digitalarkivet.no/view/255/pd00000007210126"
+        ],
+        [
+          "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
+          "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
         [
           "Dåpen til Gurine, 29. mars 1840: Nils Johnsen og Brita Nilsdotter på Korsøen",
           "https://www.digitalarkivet.no/view/255/pd00000003904553"
@@ -1831,12 +1915,32 @@
     "55": {
       "id": 55,
       "name": "Brita Nilsdotter Korsøen",
-      "life": "datoar ukjende",
+      "life": "f. 1800",
       "status": "documented",
       "place": "Korsøen i Austrheim",
       "work": "Gardkone",
-      "notes": "Mor til Gurine, namngjeven direkte saman med Nils Johnsen i Gurine si dåpsinnførsel 29. mars 1840.",
+      "notes": "Brita står som eitt år gammal dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset i 1801. Masfjordsoga knyter henne til Nils Jonson frå Store Sleire, som ho gifta seg med i 1834. Alderen i vigsla peikar mot eit seinare fødselsår. Den tidlege teljinga og opplysningane frå begge gardane veg tyngst. Dei er nemnde som foreldra til Gurine på Korsøen i 1840.",
       "src": [
+        [
+          "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002497"
+        ],
+        [
+          "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
+          "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Britha på Frøset, dåp 7. september 1800, med avvikande morsnamn",
+          "https://www.digitalarkivet.no/view/255/pd00000002920029"
+        ],
         [
           "Dåpen til Gurine, 29. mars 1840: Nils Johnsen og Brita Nilsdotter på Korsøen",
           "https://www.digitalarkivet.no/view/255/pd00000003904553"
@@ -1846,12 +1950,28 @@
     "56": {
       "id": 56,
       "name": "Morten Olai Andreasen",
-      "life": "d. før 1875",
+      "life": "30.05.1836–før 1875",
       "status": "documented",
-      "place": "Lyngen",
+      "place": "Vågnes i Tromsø og Uren i Lyngen",
       "work": "",
-      "notes": "Dåpsinnførsla til sonen Jørgen Lauritz i 1863 namngjev faren som Morten Olai Andreasen (Ind.) og mora som Oldine Jørgine Jørgensdatter i Uren, Lyngen. Mora var enkje i 1875.",
+      "notes": "Fødd 30. mai 1836 og døypt 17. juli i Tromsø. Foreldra var Andreas Jacobsen og Johanne Margrethe Haagensdatter på Vågnes. Han gifta seg med Oldine 5. desember 1858.\n\nDåpsinnførsla til sonen Jørgen Lauritz i 1863 namngjev faren som Morten Olai Andreasen (Ind.) og mora som Oldine Jørgine Jørgensdatter i Uren, Lyngen. Mora var enkje i 1875.",
       "src": [
+        [
+          "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
+          "https://nye.digitalarkivet.no/source/9703/parish/d5d23753-f6b5-4a66-a6c6-32d907edf31c"
+        ],
+        [
+          "Morten Olai, Tromsø klokkarbok 1836, s. 6 nr. 57",
+          "https://nye.digitalarkivet.no/source/9707/parish/7cb6c840-422a-4d81-bb02-5e1907853e96"
+        ],
+        [
+          "Vigsla til Morten og Oldine 5. desember 1858",
+          "https://www.digitalarkivet.no/view/327/pv00000008147128"
+        ],
+        [
+          "Vigsel 1830: Andreas Jacobsen Vågnes og Johanna Maria Haagensdatter, Tromsø klokkarbok",
+          "https://www.digitalarkivet.no/view/327/pv00000008869081"
+        ],
         [
           "Folketeljinga 1875: Jørgen Laurits hos mora Oldine i Lyngen",
           "https://www.digitalarkivet.no/census/person/pf01052455004440"
@@ -2024,15 +2144,27 @@
     "62": {
       "id": 62,
       "name": "Rasmus Peter Olai Olsen Dimmen",
-      "life": "f. ca. 1837; levde 1888",
+      "life": "f. 31.12.1836, levde 1888",
       "status": "documented",
       "place": "Ytre Dimmen, Ulstein",
       "work": "",
-      "notes": "Far til Petra. Vigsla med Anne i 1859 gir det fulle namnet hans og namngjev faren som Ole Pedersen Ytre Dimmen. Han er òg namngjeven i dåpen til Petra Oluffa Andrina i 1861 og i vigsla hennar i 1888.",
+      "notes": "Far til Petra. Vigsla med Anne i 1859 gir det fulle namnet hans og namngjev faren som Ole Pedersen Ytre Dimmen. Han er òg namngjeven i dåpen til Petra Oluffa Andrina i 1861 og i vigsla hennar i 1888.\n\nDåpen 15. januar 1837 og konfirmasjonen i 1852 oppgjev Ole Pedersen og Petrine Knudsdatter som foreldra hans. I dåpsavskrifta står det «Johanes». Her er namnet lese i originalen og samanhalde med konfirmasjonen.",
       "src": [
+        [
+          "Rasmus Peter Olai, dåp i Ulstein 15. januar 1837, s. 30 nr. 7",
+          "https://nye.digitalarkivet.no/source/2241/parish/602034c1-e5ae-403a-b74d-c9a0b6747122"
+        ],
+        [
+          "Rasmus Peter Olai Olsen Dimmen, konfirmasjon i Ulstein 1852, s. 109 nr. 8",
+          "https://nye.digitalarkivet.no/source/6460/parish/96475118-c09f-4f0c-9407-bcfef76eea50"
+        ],
         [
           "Vigsel 1859: Rasmus Peter Olai Olsen Dimmen og Anne Eliabet Olsdatter Tverberg; fedrane Ole Pedersen og Ole Gundersen",
           "https://www.digitalarkivet.no/view/327/pv00000006806424"
+        ],
+        [
+          "Avskrifta av dåpen med førenamnet «Johanes»",
+          "https://www.digitalarkivet.no/view/255/pd00000039912770"
         ],
         [
           "Vigsel 1888: Severin Oksebås og Petra Dimmen",
@@ -2577,6 +2709,10 @@
       "notes": "Far til Klemet. «Fjaler: gards- og ættesoge» (bind III) fører han som son av Iver Clemetsen og Anne Johannesdatter på Brattelie, fødd 1784 — dette avklarar aldersavviket: folketeljinga 1801 (Jens Iversen, 17 år, «Hans børn» hos Iver) peikar på 1784, medan dødsregisteret rundar oppover til «97 år» i 1874. Han var husmann på Fagervik, seinare på Steien, og gifta seg i 1811 med Larine Klemetsdatter.\n\nVigsla til sonen Klemet i 1847 namngjev han som Jens Iversen frå Fagervik; dødsregisteret stadfestar at han døydde 10. april 1874 og vart gravlagd 15. april.",
       "src": [
         [
+          "Konfirmasjonen til Klemet Jenssen, Fjaler 1833, s. 79",
+          "https://nye.digitalarkivet.no/source/8831/parish/b205ba13-1994-4574-9b6c-2d4e474fdfd6"
+        ],
+        [
           "Vigsel 1847: Johanne Catharine Furstenberg og Clemet Jenssen",
           "https://www.digitalarkivet.no/view/327/pv00000009507720"
         ],
@@ -2603,11 +2739,27 @@
       "id": 86,
       "name": "Larine Klemetsdotter",
       "life": "ca. 1790–1849",
-      "status": "probable",
+      "status": "documented",
       "place": "Fagervik, Ytre Holmedal",
       "work": "",
-      "notes": "Mor til Klemet, og kona til Jens Iversen. Folketeljinga 1801 fører henne som Larine Clemetsdatter, 11 år, på Biergene, som barn av Clemet Andersen og Ingeborg Madsdatter — det gir fødselsår kring 1790. Ho gifta seg med Jens Iversen frå Brattelie 7. juli 1811; i vigsla er ho ført som «Lavine Clemetsdtr», pige, med bustad Biergene.\n\n«Fjaler: gards- og ættesoge» (bind III) fører henne som død i 1849, 64 år gammal, noko som ville gitt fødselsår kring 1785. Teljinga 1801 peikar mot 1790. Avviket står uavklart.\n\nSonen Klemet (f. 1819) fekk truleg namnet etter morfaren Klemet Andersson.",
+      "notes": "I konfirmasjonslista frå 1833 står Klemet Jenssen frå Fagervik med foreldra Jens Iversen og Lavine Clemetsdatter. Vigsla hans i 1847 oppgjev same far og fødestad. Foreldreparet er òg ført ved dåpen til Hans på Fagervik i 1827 og Andreas på Liset i 1834.\n\nFolketeljinga 1801 fører henne som Larine Clemetsdatter, 11 år, på Biergene, som barn av Clemet Andersen og Ingeborg Madsdatter — det gir fødselsår kring 1790. Ho gifta seg med Jens Iversen frå Brattelie 7. juli 1811; i vigsla er ho ført som «Lavine Clemetsdtr», pige, med bustad Biergene.\n\n«Fjaler: gards- og ættesoge» (bind III) fører henne som død i 1849, 64 år gammal, noko som ville gitt fødselsår kring 1785. Teljinga 1801 peikar mot 1790. Avviket står uavklart.\n\nSonen Klemet (f. 1819) fekk truleg namnet etter morfaren Klemet Andersson.",
       "src": [
+        [
+          "Konfirmasjonen til Klemet Jenssen, Fjaler 1833, s. 79",
+          "https://nye.digitalarkivet.no/source/8831/parish/b205ba13-1994-4574-9b6c-2d4e474fdfd6"
+        ],
+        [
+          "Hans på Fagervik, dåp 11. oktober 1827",
+          "https://www.digitalarkivet.no/view/255/pd00000039652144"
+        ],
+        [
+          "Andreas på Liset, dåp 30. november 1834",
+          "https://www.digitalarkivet.no/view/255/pd00000039654046"
+        ],
+        [
+          "Vigsel 1847: Johanne Catharine Furstenberg og Clemet Jenssen",
+          "https://www.digitalarkivet.no/view/327/pv00000009507720"
+        ],
         [
           "Fjaler: gards- og ættesoge, bind 1 – Fagervik",
           "https://www.nb.no/items/f49f1a3e264aa7ff3cd7df4196f13984"
@@ -2716,13 +2868,25 @@
       "name": "Ole Nielsen",
       "life": "datoar ukjende",
       "status": "documented",
-      "place": "truleg Store-Sleire/Lindås prestegjeld",
+      "place": "Store Sleire, Lindås prestegjeld",
       "work": "",
-      "notes": "Far til Johanne Olsdotter. Han er namngjeven direkte som brura sin far i vigsla mellom Johanne og Erich Sjurssøn 25. juni 1830. Namnet og farskapen er dokumenterte, men bustad, ektefelle og livsdata er ikkje enno avklara.",
+      "notes": "Far til Johanne Olsdotter. Dåpen hennar i 1810 namngjev Ole Nielsen og Christi Danielsdatter på Store Sleire. Vigsla med Erik Sjursen i 1830 stadfestar farsnamnet.",
       "src": [
+        [
+          "Johanna frå Store Sleire, dåp i Lindås 4. mars 1810",
+          "https://www.digitalarkivet.no/view/255/pd00000007212094"
+        ],
         [
           "Vigsla til Erich Sjurssøn og Johanne Olsdotter, 25. juni 1830",
           "https://www.digitalarkivet.no/view/327/pv00000001262330"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 9",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-9/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 11",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-11/"
         ]
       ],
       "deep": true
@@ -2962,8 +3126,12 @@
       "status": "documented",
       "place": "Torfanger, Bremanger",
       "work": "Gardmann",
-      "notes": "Far til Susanne Carlsdatter Torfanger. Vigsla hennar 15. april 1849 namngjev Carl Henriksen direkte som brura sin far. Livsdata og ektefelle er enno ikkje avklara.",
+      "notes": "Far til Susanne Carlsdatter Torfanger. Vigsla hennar 15. april 1849 namngjev Carl Henriksen direkte som brura sin far. Dåpen til Susanne i 1825 fører han som Carl H. på Torvanger og namngjev Anne Andersdatter som mor.",
       "src": [
+        [
+          "Susanne, dåp i Kinn 21. august 1825, s. 37 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000014928386"
+        ],
         [
           "Vigsel 1849: Rasmus Mathias Andersen Grotle og Susanne Carlsdatter Torfanger",
           "https://www.digitalarkivet.no/view/327/pv00000009994850"
@@ -3021,8 +3189,20 @@
       "notes": "Far til Rasmus Peter Olai Olsen Dimmen. Vigsla til sonen 7. februar 1859 namngjev Ole Pedersen direkte som brudgommen sin far og knyter familien til Ytre Dimmen.",
       "src": [
         [
+          "Rasmus Peter Olai, dåp i Ulstein 15. januar 1837, s. 30 nr. 7",
+          "https://nye.digitalarkivet.no/source/2241/parish/602034c1-e5ae-403a-b74d-c9a0b6747122"
+        ],
+        [
+          "Rasmus Peter Olai Olsen Dimmen, konfirmasjon i Ulstein 1852, s. 109 nr. 8",
+          "https://nye.digitalarkivet.no/source/6460/parish/96475118-c09f-4f0c-9407-bcfef76eea50"
+        ],
+        [
           "Vigsel 1859: Rasmus Peter Olai Olsen Dimmen og Anne Eliabet Olsdatter Tverberg; fedrane Ole Pedersen og Ole Gundersen",
           "https://www.digitalarkivet.no/view/327/pv00000006806424"
+        ],
+        [
+          "Avskrifta av dåpen med førenamnet «Johanes»",
+          "https://www.digitalarkivet.no/view/255/pd00000039912770"
         ]
       ],
       "deep": true
@@ -3165,6 +3345,10 @@
       "notes": "Far til Andrea Jørgensdatter. I 1801 var han 14 år og stod som son av Anders Olsen og Helga Simonsdatter på Grøneng. Andrea si vigsle i 1841 namngjev Jørgen Andersen på Helgøen som far hennar. I 1823 var han innerst på Helgøen då dottera Birthe vart døypt; mora var Anna Larsdatter. Då Jørgen gifta seg att i 1845, var han enkjemann på Ellingsund, fødd på Grøneng, og faren vart oppgjeven som Anders Olsen. Han døydde som kårmann på Ellingsund 15. august 1855. Aldersoppgåvene sprikjer: 1801 peikar mot fødsel ca. 1787, vigsla 1845 mot ca. 1792 og dødsalderen mot ca. 1795; 1801-oppgåva er den tidlegaste.\n\nEigedomskontrollen viser at Jørgen ikkje kjøpte matrikkelgarden. I 1838 var Lars Eriksen eigar av Ellingsund, matr.nr. 111, løpenr. 276. Realpanteregisteret fører deretter Bernt Jørgensen inn som eigar etter Lars Eriksen ved eit skøyte i 1849, med tilvising til pantebok folio 73. Matrikkelen 1886 viser framleis Bernt som eigar av gnr. 80 bnr. 1. Det mest sannsynlege er derfor at Bernt tok over i 1849 og at Jørgen sitt kår i 1855 hang saman med denne overføringa. Patronymet, bustaden og eit kyrkjebokregister for Bernt Helge Jørgensen Ellingsund peikar sterkt mot familieband, men far–son-sambandet og den konkrete kåravtalen er ikkje enno stadfesta i original kyrkjebok eller skifte.",
       "src": [
         [
+          "Andrea på Helgøen, konfirmasjon i Kinn 4. november 1832, s. 46 nr. 37",
+          "https://www.digitalarkivet.no/view/279/pk00000000009989"
+        ],
+        [
           "Vigsel 1841: Daniel Halvorsen Tonneim (ungkarl) og Andrea Jørgensdtr. Helgøen; brudgommens far Halvor Bertelsen, Tonneim",
           "https://www.digitalarkivet.no/view/327/pv00000009993778"
         ],
@@ -3228,13 +3412,29 @@
       "name": "Anders Noesen",
       "life": "datoar ukjende",
       "status": "documented",
-      "place": "Nordfjord",
+      "place": "Saltkjelen, Vågsøy i Selje prestegjeld",
       "work": "",
-      "notes": "Far til Noe Andersen. Vigsla mellom Noe og Oline namngjev Anders Noesen direkte som brudgommens far.",
+      "notes": "Anders Noesen og Sara Olsdotter er namngjevne som foreldre til Noe frå Saltkjelen ved konfirmasjonen i 1844. Vigsla til Noe og Oline i 1855 stadfestar farsnamnet og garden.",
       "src": [
         [
-          "Vigsel: Noe Andersen frå Saltkjel og Oline Simonsdatter frå Eldevik; brudgommens far Anders Noesen",
+          "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
+          "https://nye.digitalarkivet.no/source/11650/parish/1598afe3-5641-4a06-ab36-aa280f3f88b0"
+        ],
+        [
+          "Dåp 10. februar 1828, Selje ministerialbok, s. 165 nr. 3, høgre side",
+          "https://nye.digitalarkivet.no/source/11649/parish/a98535e0-e7b5-4bcd-9273-564a2f613071"
+        ],
+        [
+          "Same dåp i klokkarboka for Selje, s. 183 nr. 3",
+          "https://nye.digitalarkivet.no/source/8411/parish/266e7bd7-cf2d-4a69-a72f-8b2d48d62fcf"
+        ],
+        [
+          "Noe Andersen frå Saltkjel og Oline Simonsdatter, vigsel i Davik 15. juli 1855",
           "https://www.digitalarkivet.no/view/327/pv00000002864994"
+        ],
+        [
+          "Oline frå Saltkjeld, konfirmasjon i Rugsund i 1832",
+          "https://www.digitalarkivet.no/view/279/pk00000002053507"
         ]
       ],
       "deep": true
@@ -3242,12 +3442,20 @@
     "114": {
       "id": 114,
       "name": "Anne Andersdatter",
-      "life": "levde 1829",
-      "status": "probable",
+      "life": "levde 1825–1829",
+      "status": "documented",
       "place": "Torfanger/Bremanger",
       "work": "",
-      "notes": "Dokumentert som kona til Carl Henrichsen og mor til Christian i ein dåp frå 1829. Ho kan vere mora til Susanne Carlsdatter, men Susanne si eiga dåpsinnførsel er ikkje funnen; plassen er difor gul.",
+      "notes": "Susanne vart fødd 13. august 1825 og døypt 21. august. I dåpsinnførsla står Anne Andersdatter som mor og gardmannen Carl H. på Torvanger som far. Då Susanne gifta seg i 1849, vart garden skriven Torfanger og faren sitt fulle namn oppgjeve som Carl Henriksen. Foreldreparet står òg ved dåpen til Christian i 1829.",
       "src": [
+        [
+          "Susanne, dåp i Kinn 21. august 1825, s. 37 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000014928386"
+        ],
+        [
+          "Vigsel 1849: Rasmus Mathias Andersen Grotle og Susanne Carlsdatter Torfanger",
+          "https://www.digitalarkivet.no/view/327/pv00000009994850"
+        ],
         [
           "Dåp 1829: Christian, barn av Carl Henrichsen og Anne Andersdatter",
           "https://www.digitalarkivet.no/view/255/pd00000014929431"
@@ -3257,20 +3465,40 @@
     },
     "115": {
       "id": 115,
-      "name": "Marthe Andersdatter Møchlebust",
-      "life": "levde 1814",
-      "status": "probable",
-      "place": "Møchlebust, Rugsund",
+      "name": "Sara Olsdotter",
+      "life": "levde 1828",
+      "status": "documented",
+      "place": "Saltkjelen, Vågsøy i Selje prestegjeld",
       "work": "",
-      "notes": "Gift med Anders Noesen frå Oremsbakke 3. juli 1814. Ho er ein plausibel mor til Noe Andersen, men dåpen hans er ikkje funnen og identiteten til faren må bindast sikrare til dette ekteparet; plassen er difor gul.",
+      "notes": "Konfirmasjonslista for Selje i 1844 fører Noe Anderssen frå Saltkjeld med foreldra Anders Noesen og Sara Olsdotter. Ved vigsla i Davik i 1855 oppgav Noe Saltkjel som fødestad, Anders Noesen som far og alderen 27 år. Det høver med dåpen i februar 1828. Dei søkbare avskriftene av dåpen spriker på fleire namn. Sjå originalane og særleg konfirmasjonen, nr. 18.\n\n## To familiar i Nordfjord\nAnders Noesen og Marthe Andersdatter på Oreimsbakke hadde òg ein son som heitte Noe. Han vart døypt i Eid i 1817. Den tidlegare koplinga til Marthe bygde på dette namnesamanfallet.",
       "src": [
+        [
+          "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
+          "https://nye.digitalarkivet.no/source/11650/parish/1598afe3-5641-4a06-ab36-aa280f3f88b0"
+        ],
+        [
+          "Dåp 10. februar 1828, Selje ministerialbok, s. 165 nr. 3, høgre side",
+          "https://nye.digitalarkivet.no/source/11649/parish/a98535e0-e7b5-4bcd-9273-564a2f613071"
+        ],
+        [
+          "Same dåp i klokkarboka for Selje, s. 183 nr. 3",
+          "https://nye.digitalarkivet.no/source/8411/parish/266e7bd7-cf2d-4a69-a72f-8b2d48d62fcf"
+        ],
+        [
+          "Noe Andersen frå Saltkjel og Oline Simonsdatter, vigsel i Davik 15. juli 1855",
+          "https://www.digitalarkivet.no/view/327/pv00000002864994"
+        ],
+        [
+          "Oline frå Saltkjeld, konfirmasjon i Rugsund i 1832",
+          "https://www.digitalarkivet.no/view/279/pk00000002053507"
+        ],
+        [
+          "Namnebroren Noe på Oreimsbakke, dåp i Eid i 1817",
+          "https://www.digitalarkivet.no/view/255/pd00000000829066"
+        ],
         [
           "Vigsel 3. juli 1814: Anders Noesen Oremsbakke og Marthe Andersdatter Møchlebust",
           "https://www.digitalarkivet.no/view/327/pv00000001375502"
-        ],
-        [
-          "Vigsel: Noe Andersen frå Saltkjel og Oline Simonsdatter frå Eldevik; brudgommens far Anders Noesen",
-          "https://www.digitalarkivet.no/view/327/pv00000002864994"
         ]
       ],
       "deep": true
@@ -3282,8 +3510,20 @@
       "status": "documented",
       "place": "Vågnes, Tromsø",
       "work": "",
-      "notes": "Far til Morten Olai Andreasen (fødd 30. mai 1836 på Vågnes), saman med Johanne Maria Haagensdatter. Gifta seg 17. oktober 1830 med Johanna Maria Haagensdatter; vigselsinnførsla i klokkarboka for Tromsø oppgjev fødselsår omkring 1798.\n\n## Foreldre stadfesta\nI folketeljinga 1801 på Waagnæss står den to år gamle Andreas Jacobsen uttrykkeleg som «deres søn» til husmannen Jacob Damsen (Adamsen), 35 år, og Giertrud Larsdatter, 24 år. Aldersopplysningane gjev Andreas eit fødselsår omkring 1799, medan vigselsregisteret reknar omkring 1798 — små avvik som er vanlege. Foreldreskapet er direkte stadfesta i primærkjelda.",
+      "notes": "Far til Morten Olai, fødd 30. mai 1836 på Vågnes. I begge dåpsbøkene heiter mora Johanne Margrethe Haagensdatter. Vigselsregisteret frå 17. oktober 1830 fører Andreas Jacobsen på Vågnes med ei brur kalla Johanna Maria Haagensdatter. Namneavviket står ope. Alderen ved vigsla peikar mot fødsel kring 1798.\n\n## Foreldre stadfesta\nI folketeljinga 1801 på Waagnæss står den to år gamle Andreas Jacobsen uttrykkeleg som «deres søn» til husmannen Jacob Damsen (Adamsen), 35 år, og Giertrud Larsdatter, 24 år. Aldersopplysningane gjev Andreas eit fødselsår omkring 1799, medan vigselsregisteret reknar omkring 1798 — små avvik som er vanlege. Foreldreskapet er direkte stadfesta i primærkjelda.",
       "src": [
+        [
+          "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
+          "https://nye.digitalarkivet.no/source/9703/parish/d5d23753-f6b5-4a66-a6c6-32d907edf31c"
+        ],
+        [
+          "Morten Olai, Tromsø klokkarbok 1836, s. 6 nr. 57",
+          "https://nye.digitalarkivet.no/source/9707/parish/7cb6c840-422a-4d81-bb02-5e1907853e96"
+        ],
+        [
+          "Vigsla til Morten og Oldine 5. desember 1858",
+          "https://www.digitalarkivet.no/view/327/pv00000008147128"
+        ],
         [
           "Vigsel 1830: Andreas Jacobsen Vågnes og Johanna Maria Haagensdatter, Tromsø klokkarbok",
           "https://www.digitalarkivet.no/view/327/pv00000008869081"
@@ -3301,13 +3541,29 @@
     },
     "117": {
       "id": 117,
-      "name": "Johanne Maria Haagensdatter",
-      "life": "datoar ukjende",
-      "status": "probable",
+      "name": "Johanne Margrethe Haagensdatter",
+      "life": "levde 1836",
+      "status": "documented",
       "place": "Vågnes, Tromsø",
       "work": "",
-      "notes": "Ført i ei slektsoversikt som mor til Morten Olai Andreasen, fødd 30. mai 1836 på Vågnes, saman med Andreas Jacobsen. Sambandet er svært plausibelt, men må stadfestast direkte i dåpsinnførsla før statusen kan bli grøn.",
+      "notes": "Ved dåpen til Morten Olai 17. juli 1836 står Andreas Jacobsen og Johanne Margrethe Haagensdatter på Vågnes som foreldre. Både ministerialboka og klokkarboka har Margrethe. Vigsla til Morten i 1858 stadfestar tilknytinga til Vågnes og namnet på faren.\n\nI vigselsregisteret frå 1830 og i ei seinare slektsoversikt står mellomnamnet Maria. Her følgjer me dei to innførslene ved dåpen til sonen. Årsaka til namneskilnaden er uviss.",
       "src": [
+        [
+          "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
+          "https://nye.digitalarkivet.no/source/9703/parish/d5d23753-f6b5-4a66-a6c6-32d907edf31c"
+        ],
+        [
+          "Morten Olai, Tromsø klokkarbok 1836, s. 6 nr. 57",
+          "https://nye.digitalarkivet.no/source/9707/parish/7cb6c840-422a-4d81-bb02-5e1907853e96"
+        ],
+        [
+          "Vigsla til Morten og Oldine 5. desember 1858",
+          "https://www.digitalarkivet.no/view/327/pv00000008147128"
+        ],
+        [
+          "Vigsel 1830: Andreas Jacobsen Vågnes og Johanna Maria Haagensdatter, Tromsø klokkarbok",
+          "https://www.digitalarkivet.no/view/327/pv00000008869081"
+        ],
         [
           "Familieoversikt: Andreas Jacobsen og Johanne Maria Haagensdatter med sonen Morten Olai, fødd 30. mai 1836 på Vågnes",
           "https://hahne.no/tng/familygroup.php?familyID=F9380&tree=ah1"
@@ -3318,12 +3574,28 @@
     "118": {
       "id": 118,
       "name": "Petrine Knutsdatter Overå",
-      "life": "1805–1878",
-      "status": "probable",
+      "life": "fødselsår uvisst, d. 1878",
+      "status": "documented",
       "place": "Overå og Ytre Dimmen, Ulstein",
       "work": "",
-      "notes": "Ført i ei slektsoversikt som kona til Ole Pedersen og mor til Rasmus Peter Olai Olsen Dimmen, fødd 31. desember 1836 på Ytre Dimmen. Opplysninga passar sonen i dette treet, men den direkte dåpsinnførsla er enno ikkje kontrollert; plassen er difor gul.\n\n## Foreldre dokumenterte\nDåpen 26. januar 1805 i Ulstein fører «Petrine Regine» med Knud Pedersen Dimmen som far og Synneve Olsd. som mor. Vigsla i 1833 støttar koplinga: brura er ført som Petrine Knudsdatter Overnæs og faren som Knud Ausnæs — same mann med skiftande bustadsnamn.\n\n## Kjeldekonflikt om fødselsåret\nAlderen 36 år ved vigsla i 1833 peikar mot ca. 1797 og lèt seg ikkje sameine med dåpen i 1805. Foreldrenamna er like fullt dokumenterte i kyrkjeboka; det er fødselsåret som står ope.",
+      "notes": "I den handskrivne dåpslista for Ulstein står Rasmus Peter Olai, fødd 31. desember 1836, med foreldra Ole Pedersen og Petrine Knudsdatter på Ytre Dimmen. Den søkbare avskrifta har «Johanes» som fyrste namn. Ved konfirmasjonen i 1852 finn me Rasmus Peter Olai Olsen Dimmen med dei same foreldra.\n\n## Fødselsåret til Petrine\nAlderen 36 år ved vigsla i 1833 peikar mot fødsel kring 1797. Dåpen til Petrine Regine i 1805 kan difor ikkje utan vidare leggjast til grunn for hennar eige opphav. Grøn status her gjeld sambandet til Rasmus.",
       "src": [
+        [
+          "Rasmus Peter Olai, dåp i Ulstein 15. januar 1837, s. 30 nr. 7",
+          "https://nye.digitalarkivet.no/source/2241/parish/602034c1-e5ae-403a-b74d-c9a0b6747122"
+        ],
+        [
+          "Rasmus Peter Olai Olsen Dimmen, konfirmasjon i Ulstein 1852, s. 109 nr. 8",
+          "https://nye.digitalarkivet.no/source/6460/parish/96475118-c09f-4f0c-9407-bcfef76eea50"
+        ],
+        [
+          "Vigsel 1859: Rasmus Peter Olai Olsen Dimmen og Anne Eliabet Olsdatter Tverberg; fedrane Ole Pedersen og Ole Gundersen",
+          "https://www.digitalarkivet.no/view/327/pv00000006806424"
+        ],
+        [
+          "Avskrifta av dåpen med førenamnet «Johanes»",
+          "https://www.digitalarkivet.no/view/255/pd00000039912770"
+        ],
         [
           "Slektsoversikt: Petrine Knutsdatter Overå (Dimmen), mor til Rasmus Peter Olai Olsen Dimmen",
           "https://www.geni.com/people/Petrine-OVer%C3%A5/6000000018328895954"
@@ -3619,11 +3891,19 @@
       "id": 134,
       "name": "Anna Larsdatter",
       "life": "levde 1823",
-      "status": "probable",
+      "status": "documented",
       "place": "Helgøen, Kinn",
       "work": "",
-      "notes": "Mor til Andrea Jørgensdatter. Ho er namngjeven i dåpen til dottera Birthe i 1823, der Jørgen Andersen står som innerst på Helgøen.\n\nAndrea vart fødd kring 1826, tre år seinare og i same hushald, så det er svært sannsynleg at Anna òg var mor hennar. Då Jørgen gifta seg att i 1845, var han enkjemann; Anna må då ha vore død. Sambandet til Andrea kviler på nærleik i tid og stad, ikkje på ei innførsel som namngjev mor og dotter saman, og plassen er difor gul.",
+      "notes": "Ved konfirmasjonen 4. november 1832 er Andrea frå Helgøen ført med foreldra Jørgen Andersen og Ane Larsdotter. Då Andrea gifta seg med Daniel Halvorsen i 1841, oppgav ho same gard og far. Alderen ved begge høva peikar mot fødsel kring 1817. Ved dåpen til Birthe på Helgøen i 1823 er morsnamnet skrive Anna Larsdatter.",
       "src": [
+        [
+          "Andrea på Helgøen, konfirmasjon i Kinn 4. november 1832, s. 46 nr. 37",
+          "https://www.digitalarkivet.no/view/279/pk00000000009989"
+        ],
+        [
+          "Andrea og Daniel, vigsel i Kinn 21. mars 1841, nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000009993779"
+        ],
         [
           "Dåp 1823: Birthe, dotter av innerst Jørgen Andersen og Anna Larsdatter på Helgøen",
           "https://www.digitalarkivet.no/view/255/pd00000014927516"
@@ -3913,6 +4193,22 @@
       "notes": "Fødd omkring 1766; dødsinnførsla 1. august 1838 på Store Sleire oppgjev alderen 72 år. Gifta seg 5. juli 1794 med Gunnilde Hansdotter frå Sleire.\n\n## Foreldre\nDåpen 15. mai 1766 fører guten Joen med soldat Ole Olsen «Baches (Slejre)» som far. Mora var Lisbeth Joensdotter Risnes, som gifta seg med Ole Olsen Bache 5. juli 1761; ho står ikkje i dåpsinnførsla, så morslekkja byggjer på foreldrevigsla og dåpen fem år seinare.\n\n## Barn\nFar til Nils Johnsen Korsøen. Dåpen frå 1804 namngjev Jon Olsen og Gunnilda Hansdatter som foreldre til Niels på Store Sleire; vigsla i 1834 fører Niels Jonsson, 30 år, frå same gard.",
       "src": [
         [
+          "Dåp 1804: Niels, son av Jon Olsen og Gunnilda Hansdatter på Store Sleire",
+          "https://www.digitalarkivet.no/view/255/pd00000007210126"
+        ],
+        [
+          "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
+          "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
           "Død 1838: Jon Olsen Store Sleire, 72 år",
           "https://www.digitalarkivet.no/view/267/pg00000000216081"
         ],
@@ -3923,14 +4219,6 @@
         [
           "Dåp 1766: Joen, far soldat Ole Olsen «Baches (Slejre)»",
           "https://www.digitalarkivet.no/view/255/pd00000004283032"
-        ],
-        [
-          "Dåp 1804: Niels, son av Jon Olsen og Gunnilda Hansdatter på Store Sleire",
-          "https://www.digitalarkivet.no/view/255/pd00000007210126"
-        ],
-        [
-          "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
-          "https://www.digitalarkivet.no/view/327/pv00000001262880"
         ]
       ],
       "deep": true
@@ -3938,12 +4226,16 @@
     "152": {
       "id": 152,
       "name": "Gunnilda Hansdatter Store Sleire",
-      "life": "levde 1804",
-      "status": "probable",
+      "life": "levde 1794–1804",
+      "status": "documented",
       "place": "Store Sleire, Lindås",
       "work": "",
-      "notes": "Sannsynleg mor til Nils Johnsen Korsøen. Ho er namngjeven som mor til Niels på Store Sleire i dåpen frå 1804; namn, alder og gard samsvarer med brudgommen i 1834.",
+      "notes": "Ved dåpen på Store Sleire 16. september 1804 er Gunnilda Hansdatter og Jon Olsen førte som foreldre til Niels. I 1834 gifta Niels Jonsson frå Store Sleire, 30 år, seg med Brithe Nielsdr frå Frøisæt. Masfjordsoga knyter sonen på bruk 7 til nett denne vigsla og stadfestar sambandet frå begge gardane.\n\nI avskrifta av vigsla står «Niels Sleire» i farsfeltet til brudgommen. Dåpen, patronymet Jonsson og opplysningane på begge gardane talar samla for Jon Olsen.",
       "src": [
+        [
+          "Vigsel 1794: Jon Olsen Store Sleire og Gunnilde Hansdotter",
+          "https://www.digitalarkivet.no/view/327/pv00000000610724"
+        ],
         [
           "Dåp 1804: Niels, son av Jon Olsen og Gunnilda Hansdatter på Store Sleire",
           "https://www.digitalarkivet.no/view/255/pd00000007210126"
@@ -3951,6 +4243,14 @@
         [
           "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
           "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
         ]
       ],
       "deep": true
@@ -3959,14 +4259,30 @@
       "id": 153,
       "name": "Nils Hansen Frøset",
       "life": "f. ca. 1751",
-      "status": "probable",
+      "status": "documented",
       "place": "Frøset, Lindås",
       "work": "Bygselmann",
-      "notes": "Sannsynleg far til Brita Nilsdotter Korsøen. Vigsla hennar i 1834 namngjev faren som Niels Frøisæt. Folketeljinga 1801 fører Nils Hansen som bygselmann på Frøset saman med kona Sygni Iversdatter; Brita vart fødd etter teljinga, så identifikasjonen er ikkje eit direkte dåpsprov.",
+      "notes": "Folketeljinga i 1801 fører Brita Nilsdatter, eitt år, som dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Då ho gifta seg i 1834, vart faren ført som Niels Frøisæt. Masfjordsoga fører Brita som dotter deira, fødd 1800, og oppgjev Nils Jonson frå Store Sleire som ektemann.",
       "src": [
+        [
+          "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002497"
+        ],
         [
           "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
           "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Britha på Frøset, dåp 7. september 1800, med avvikande morsnamn",
+          "https://www.digitalarkivet.no/view/255/pd00000002920029"
         ],
         [
           "Folketeljinga 1801: Nils Hansen og Sygni Iversdatter på Frøset",
@@ -3979,14 +4295,30 @@
       "id": 154,
       "name": "Sygni Iversdatter Frøset",
       "life": "f. ca. 1761",
-      "status": "probable",
+      "status": "documented",
       "place": "Frøset, Lindås",
       "work": "",
-      "notes": "Sannsynleg mor til Brita Nilsdotter Korsøen. I 1801 var ho kona til Nils Hansen på Frøset; vigsla til Brita i 1834 namngjev Niels Frøisæt som far, men Brita si dåpsinnførsel er ikkje funnen.",
+      "notes": "I 1801 står Brita Nilsdatter som eitt år gammal dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Masfjordsoga namngjev foreldra og knyter Brita til ektemannen Nils Jonson på Store Sleire.\n\nVed dåpen til Britha på Frøset i september 1800 er morsnamnet skrive av som Siri Iversdatter. Her er Sygni valt ut frå teljinga og familieoversikta for Frøyset. I bygdeboka heiter ho Sygni Ivarsdotter frå Litle Sleire.",
       "src": [
+        [
+          "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002497"
+        ],
         [
           "Vigsel 1834: Niels Jonsson Store Sleire og Brithe Nielsdr Frøisæt",
           "https://www.digitalarkivet.no/view/327/pv00000001262880"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ],
+        [
+          "Britha på Frøset, dåp 7. september 1800, med avvikande morsnamn",
+          "https://www.digitalarkivet.no/view/255/pd00000002920029"
         ],
         [
           "Folketeljinga 1801: Nils Hansen og Sygni Iversdatter på Frøset",
@@ -3998,15 +4330,27 @@
     "155": {
       "id": 155,
       "name": "Christi Danielsdatter Store Sleire",
-      "life": "levde 1804–1807",
-      "status": "probable",
+      "life": "levde 1804–1810",
+      "status": "documented",
       "place": "Store Sleire, Lindås",
       "work": "",
-      "notes": "Sannsynleg mor til Johanne Olsdotter. Vigsla til Johanne namngjev faren Ole Nielsen, og to dåpsinnførsler frå 1804 og 1807 viser Ole Nielsen og Christi Danielsdatter som foreldrepar på Store Sleire. Johanne si eiga dåpsinnførsel er ikkje funnen, så sambandet står gult.",
+      "notes": "Ved dåpen 4. mars 1810 står Johanna frå Store Sleire med foreldra Ole Nielsen og Christj Danielsdatter. Same foreldrepar står ved dåpane til Mons i 1804 og Gunnilde i 1807. Ved vigsla til Johanne i 1830 er faren oppgjeven som Ole Nielsen.\n\n## Ulikt farsnamn i kjeldene\nMasfjordsoga fører Johanna, fødd 1810, under bruk 9 og knyter henne til Erik Sjurson på bruk 11. Boka nemner dei same syskena, men kallar mora Kristi Nilsdotter Hope. Dei tre samtidige dåpsinnførslene veg tyngst for namnet hennar.",
       "src": [
+        [
+          "Johanna frå Store Sleire, dåp i Lindås 4. mars 1810",
+          "https://www.digitalarkivet.no/view/255/pd00000007212094"
+        ],
         [
           "Vigsla til Erich Sjurssøn og Johanne Olsdotter, 25. juni 1830",
           "https://www.digitalarkivet.no/view/327/pv00000001262330"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 9",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-9/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 11",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-11/"
         ],
         [
           "Dåp 1804: Mons, son av Ole Nielsen og Christi Danielsdatter på Store Sleire",
@@ -4317,8 +4661,29 @@
       "status": "probable",
       "place": "Kinn",
       "work": "",
-      "notes": "Truleg mor til Anne Andersdatter og kona til Anders Nilsen Ekefjord. Ei konfirmasjonsinnførsel i Kinn fører ei Anne, berekna fødd 1815, som barn av Anders Nielsen — ført med «I.», truleg for inderst, same yrkesstatus som i vigsla 1854 — og Eli Hansdotter. Ein bror i same kjelde stadfestar foreldreparet Anders Nielsen og Eli Hansdotter.\n\n## Kjeldekritikk\nStatusen er sannsynleg, ikkje dokumentert. Konfirmasjonsinnførsla kallar dottera berre «Anne», utan patronym eller bustad, så koplinga til den seinare Anne Andersdotter på Ekefjord er ei slutning — om enn ei sterk ei. Det som støttar henne: rett førenamn, faren heiter Anders Nilsen som i 1854-vigsla, same yrkesstatus, same prestegjeld som Ekefjord, og berre eitt års avvik i fødselsår (1815 mot 1814). For grøn status trengst dåpen hennar kring 1814, som vil namngje mora direkte.",
-      "src": [],
+      "notes": "Eli Hansdotter og Anders Nilsen står som foreldre til Anne frå Sundhordvig, 17 år, konfirmert i Kinn i 1832. Då Anne Andersdatter frå Ekefjord gifta seg med Elias Halvorsen i 1854, var ho 40 år. Faren heitte Anders Nilsen. Namna og alderen høver godt.\n\n## Er det same Anne?\nBåde i 1865 og 1875 budde Anne med Elias og dottera Engela på Tonheim. Begge teljingane oppgjev Førde som fødestad for Anne. I 1875 står det uttrykkeleg «Førde Sogn og Pr.». Dette spriker med Sundhordvig ved konfirmasjonen og Ekefjord ved vigsla. Me manglar ei kjelde som knyter dottera til Eli sikkert til familien på Tonheim.",
+      "src": [
+        [
+          "Anne frå Sundhordvig, konfirmasjon i Kinn 4. november 1832, s. 46 nr. 40",
+          "https://www.digitalarkivet.no/view/279/pk00000000009998"
+        ],
+        [
+          "Anne Andersdatter og Elias Halvorsen, vigsel i Kinn 12. mai 1854, s. 9 nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000007269325"
+        ],
+        [
+          "Anne og Elias på Tonnem i 1865, med Førde som fødestad for Anne",
+          "https://www.digitalarkivet.no/census/person/pf01038268002168"
+        ],
+        [
+          "Anne, Elias, Salamon og Engela på Bjerget under Toneim i 1875",
+          "https://www.digitalarkivet.no/census/person/pf01052315004179"
+        ],
+        [
+          "Niels, son til Anders Nielsen og Eli Hansdotter, konfirmasjon i Kinn i 1834",
+          "https://www.digitalarkivet.no/view/279/pk00000000010518"
+        ]
+      ],
       "deep": true
     },
     "173": {
@@ -4654,7 +5019,7 @@
       "status": "documented",
       "place": "Dimmen, seinare Ausnes, Ulstein",
       "work": "Gardbrukar",
-      "notes": "Far til Petrine Knutsdatter Overå. Dåpsinnførsla 26. januar 1805 fører «Petrine Regine» med Knud Pedersen Dimmen som far og Synneve Olsd. som mor.\n\n## Skiftande bustadsnamn\nHan står som Dimmen ved dåpen i 1805 og som Knud Ausnæs ved vigsla til dottera i 1833 — same mann, ulik gard.\n\n## Forkortinga «Grdbr.»\nForkortinga etter morsnamnet i kyrkjeboka tyder truleg gardbrukar og er ikkje eit gardsnamn.",
+      "notes": "Koplinga til mora til Rasmus føreset at ho er den Petrine Regine som vart døypt i 1805. Alderen ved vigsla i 1833 peikar mot 1797. Dette må avklarast.\n\nDåpsinnførsla 26. januar 1805 fører «Petrine Regine» med Knud Pedersen Dimmen som far og Synneve Olsd. som mor.",
       "src": [
         [
           "Dåp 1805: «Petrine Regine», foreldre Knud Pedersen Dimmen og Synneve Olsd.; skanna ministerialbok Ulstein 1754–1832",
@@ -4674,7 +5039,7 @@
       "status": "documented",
       "place": "Dimmen, Ulstein",
       "work": "",
-      "notes": "Mor til Petrine Knutsdatter Overå. Ho står som «Synneve Olsd.» i dåpsinnførsla til dottera 26. januar 1805, saman med Knud Pedersen Dimmen.\n\nForkortinga «Grdbr.» som følgjer namnet hennar i kyrkjeboka, tyder truleg gardbrukar og er ikkje eit gardsnamn.",
+      "notes": "Koplinga til mora til Rasmus føreset at ho er den Petrine Regine som vart døypt i 1805. Alderen ved vigsla i 1833 peikar mot 1797. Dette må avklarast.\n\nHo står som «Synneve Olsd.» i dåpsinnførsla til dottera 26. januar 1805, saman med Knud Pedersen Dimmen.\n\nForkortinga «Grdbr.» som følgjer namnet hennar i kyrkjeboka, tyder truleg gardbrukar og er ikkje eit gardsnamn.",
       "src": [
         [
           "Dåp 1805: «Petrine Regine», foreldre Knud Pedersen Dimmen og Synneve Olsd.; skanna ministerialbok Ulstein 1754–1832",
@@ -4868,7 +5233,8 @@
     },
     "43": {
       "parents": [
-        112
+        112,
+        172
       ]
     },
     "44": {
@@ -5614,6 +5980,7 @@
         111,
         134,
         112,
+        172,
         101,
         106,
         102,
@@ -5646,8 +6013,7 @@
         104,
         118,
         105,
-        119,
-        172
+        119
       ]
     },
     {

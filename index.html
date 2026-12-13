@@ -87,7 +87,7 @@
           <span class="legend-item"><i class="legend-open"></i>Ukjend / open</span>
         </div>
         <p class="slekt-note">Dei seks detaljerte ledda er: deg, foreldre, besteforeldre, oldeforeldre, tippoldeforeldre og tipptippoldeforeldre. Oversynsvifta har i tillegg ein sjuande og ein åttande ring, som blir fylt inn etter kvart som anane blir dokumenterte. Namneformer er normaliserte i overskriftene; historisk skrivemåte står i detaljane.</p>
-    <footer class="slekt-footer">Versjon 39 · sist oppdatert 13. desember 2026</footer>
+    <footer class="slekt-footer">Versjon 40 · sist oppdatert 13. desember 2026</footer>
       </section>
 
       <aside class="slekt-detail" id="detail-panel" aria-label="Persondetaljar"></aside>
@@ -468,7 +468,7 @@
       $("stat-doc").textContent=all.filter(p=>p.status==="documented").length;
       $("stat-open").textContent=64-ring7.length;
       $("stat-deep").textContent=new Set([...ring7,...ring8]).size;
-      $("fan-counts").innerHTML=`I sjuande ring har <strong>${ring7.length} av 64 plassar</strong> namn. ${count(ring7,"documented")} er grøne og ${count(ring7,"probable")} gule. I åttande ring har <strong>${ring8.length} av 128 plassar</strong> namn. ${count(ring8,"documented")} er grøne og ${count(ring8,"probable")} gule.`;
+      $("fan-counts").innerHTML=`I sjuande ring har <strong>${ring7.length} av 64 plassar</strong> namn. ${count(ring7,"documented")} er grøne og ${count(ring7,"probable")} ${count(ring7,"probable")===1?"gul":"gule"}. I åttande ring har <strong>${ring8.length} av 128 plassar</strong> namn. ${count(ring8,"documented")} er grøne og ${count(ring8,"probable")} gule.`;
       const n=s=>all.filter(p=>p.status===s).length;
       const total=all.length||1;
       $("status-bar").innerHTML=[["sb-doc",n("documented"),"dokumentert"],["sb-fam",n("family"),"familieopplyst"],["sb-prob",n("probable"),"sannsynleg"],["sb-open",n("open"),"open"]]
