@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 42,
+    "versjon": 43,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -2958,15 +2958,39 @@
     "94": {
       "id": 94,
       "name": "Simon Noesen",
-      "life": "datoar ukjende",
+      "life": "døypt 1809",
       "status": "documented",
-      "place": "Davik (Rugsund)",
+      "place": "Eldevik, Davik",
       "work": "",
-      "notes": "Far til Oline Simonsdatter (person 47) og morfar til Oline Noesdatter. Namngjeven i folketeljinga 1865, der svigersonen Noe Anderssen er ført som «Simon Noesens Svigersøn»; patronymet Simonsdatter hos dottera stadfestar sambandet. Fødsels- og dødsdatoar er enno ikkje funne.",
+      "notes": "Simen vart døypt i Davik 10. september 1809. Foreldra var Noe Noessen og Guri Simensdotter på Eldevik. Ved vigsla med Sigrid Olsdotter 20. juni 1831 er faren igjen oppgjeven som Noe Noesen på Eldevik. Året etter fekk paret dottera Oline.\n\nI 1865 er Noe Anderssen, mannen til Oline, kalla «Simon Noesens Svigersøn».",
       "src": [
         [
           "Folketeljinga 1865: Noe Anderssen og Oline Simonsdatter med borna på Eldevik i Davik",
           "https://www.digitalarkivet.no/census/person/pf01038271003972"
+        ],
+        [
+          "Simen, dåp 10. september 1809, Davik, s. 272",
+          "https://www.digitalarkivet.no/view/255/pd00000005534657"
+        ],
+        [
+          "Simon og Sigrid, vigsel 20. juni 1831 i Davik, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Noe Noessen og Guri Simensdotter, vigsel 10. juli 1808",
+          "https://www.digitalarkivet.no/view/327/pv00000001375144"
+        ],
+        [
+          "Oline på Eldevik, dåp 16. februar 1832",
+          "https://www.digitalarkivet.no/view/255/pd00000014343166"
+        ],
+        [
+          "Noe Noessen med foreldra og fyrste kona i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058407001453"
+        ],
+        [
+          "Skiftet etter Ragnhild på Eldevik, fol. 451a",
+          "https://media.digitalarkivet.no/sk20081201680457"
         ]
       ],
       "deep": true
@@ -3274,15 +3298,35 @@
     "107": {
       "id": 107,
       "name": "Sigrid Olsdatter",
-      "life": "datoar ukjende",
+      "life": "døypt 1800",
       "status": "documented",
-      "place": "Eldevik, Davik",
+      "place": "Ervik og Eldevik, Davik",
       "work": "",
-      "notes": "Mor til Oline Simensdatter. Dåpsinnførsla frå 1832 namngjev henne direkte saman med Simen Noesen på Eldevik.",
+      "notes": "Mor til Oline Simensdatter. Dåpsinnførsla frå 1832 namngjev henne direkte saman med Simen Noesen på Eldevik.\n\nSigrid vart døypt 18. februar 1800. Ved vigsla i 1831 er ho ført med fødestaden Ervig og faren Ole Ellingsen. Alderen ved vigsla gjev eit utrekna fødselsår som ligg eitt år seinare enn dåpen.",
       "src": [
         [
           "Dåp 1832: Oline Simensdatter Eldevik, dotter av Simen Noesen og Sigrid Olsdatter",
           "https://www.digitalarkivet.no/view/255/pd00000014343166"
+        ],
+        [
+          "Dåpen til Sigrid i Davik 18. februar 1800, s. 197",
+          "https://www.digitalarkivet.no/view/255/pd00000005531095"
+        ],
+        [
+          "Vigsla til Sigrid og Simon i Davik i 1831, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Ole Ellingsen og Borni Andersdotter, vigsel 27. juni 1795",
+          "https://www.digitalarkivet.no/view/327/pv00000001374405"
+        ],
+        [
+          "Dåpen til systera Borni i Ervik 18. oktober 1796",
+          "https://www.digitalarkivet.no/view/255/pd00000005529652"
+        ],
+        [
+          "Sigrid i hushald 05 på Ervig i 1801, avvikande farsnamn for mora",
+          "https://www.digitalarkivet.no/census/person/pf01058407000199"
         ]
       ],
       "deep": true
@@ -3306,15 +3350,35 @@
     "109": {
       "id": 109,
       "name": "Henriche Isaksdatter",
-      "life": "datoar ukjende",
+      "life": "døypt 1806",
       "status": "documented",
       "place": "Karnes, Lyngen",
       "work": "",
-      "notes": "Mor til Oldina Jørgina. Dåpsinnførsla hennar frå 1828 namngjev Henriche direkte og knyter henne til Karnes.",
+      "notes": "Mor til Oldina Jørgina. Dåpsinnførsla hennar frå 1828 namngjev Henriche direkte og knyter henne til Karnes.\n\nHenrica vart døypt i Lyngen 24. august 1806. Både vigsla med Jørgen Knudsen Gamst og dåpen til Oldina knyter henne til Karnes. Alderen ved vigsla svarar til om lag 1805.\n\n## Forlovarane\nAvskrifta av klokkarboka fører Peder Olsen og Knud Gamst som fedrar. På side 372, nr. 2 under «Kirkeaaret», står dei i kolonnen «Hvem Forloverne». Dåpen til Henrica er kjelda til namna på foreldra.",
       "src": [
         [
           "Dåp 1828: Oldina Jørgina, dotter av Jørgen Knudsen i Uren og Henriche Isaksdatter på Karnes",
           "https://www.digitalarkivet.no/view/255/pd00000043449641"
+        ],
+        [
+          "Henrica på Karnes, dåp i Lyngen 24. august 1806, s. 63 nr. 18",
+          "https://www.digitalarkivet.no/view/255/pd00000012271523"
+        ],
+        [
+          "Isaac Johanniss. og Abel Henricsd., vigsel i Lyngen 22. oktober 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000002443416"
+        ],
+        [
+          "Henrike på Karnes og Jørgen i Uren, ministerialboka 1827, s. 382 nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000010268330"
+        ],
+        [
+          "Originalen i klokkarboka, Lyngen, s. 372 nr. 2, kolonnen for forlovarar",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrift av klokkarboka med feil roller for forlovarane",
+          "https://www.digitalarkivet.no/view/327/pv00000009887578"
         ]
       ],
       "deep": true
@@ -3434,7 +3498,7 @@
       "status": "documented",
       "place": "Eldevik i Davik og Saltkjelen i Selje",
       "work": "",
-      "notes": "Anders Noesen og Sara Olsdotter er namngjevne som foreldre til Noe frå Saltkjelen ved konfirmasjonen i 1844. Vigsla til Noe og Oline i 1855 stadfestar farsnamnet og garden.\n\n## Opphav\nAnders vart døypt i Davik 14. oktober 1781. Faren er ført som Noe Jacobssen på Eldevigen. Mora er ikkje namngjeven i avskrifta. Både ved konfirmasjonen i 1798 og vigsla med Sara Olsdotter i 1811 er Anders ført på Eldevik. Året etter budde paret på Saltkjelen.",
+      "notes": "Anders Noesen og Sara Olsdotter er namngjevne som foreldre til Noe frå Saltkjelen ved konfirmasjonen i 1844. Vigsla til Noe og Oline i 1855 stadfestar farsnamnet og garden.\n\n## Opphav\nAnders vart døypt i Davik 14. oktober 1781. Faren er ført som Noe Jacobssen på Eldevigen. Mora er ikkje namngjeven i avskrifta. Både ved konfirmasjonen i 1798 og vigsla med Sara Olsdotter i 1811 er Anders ført på Eldevik. Året etter budde paret på Saltkjelen.\n\nSkiftet etter Ragnhild Simonsdotter på Eldevik i 1818 nemner Anders på Saltkjelen som den andre sonen hennar. Den eldste sonen, Noe, vart far til Simon.",
       "src": [
         [
           "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
@@ -3471,6 +3535,22 @@
         [
           "Dåpen til Rachel i 1812",
           "https://www.digitalarkivet.no/view/255/pd00000005745146"
+        ],
+        [
+          "Skiftet etter Ragnhild på Eldevik, Nordfjord 22b, fol. 451a, arvingane i høgre spalte",
+          "https://media.digitalarkivet.no/sk20081201680457"
+        ],
+        [
+          "Skifteregisteret for Ragnilde Simensdtr, Eldevik",
+          "https://www.digitalarkivet.no/view/27/pa00000000059952"
+        ],
+        [
+          "Noe Jacobsen og Ragnille Simensdotter, vigsel 2. juli 1765",
+          "https://www.digitalarkivet.no/view/327/pv00000001372709"
+        ],
+        [
+          "Eldevik i 1801, huslyden til Noe Noessen",
+          "https://www.digitalarkivet.no/census/person/pf01058407001453"
         ]
       ],
       "deep": true
@@ -4406,11 +4486,11 @@
     "154": {
       "id": 154,
       "name": "Sygni Iversdatter Frøset",
-      "life": "f. ca. 1761",
+      "life": "døypt 1759",
       "status": "documented",
-      "place": "Frøset, Lindås",
+      "place": "Litle Sleire og Frøyset, Masfjorden",
       "work": "",
-      "notes": "I 1801 står Brita Nilsdatter som eitt år gammal dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Masfjordsoga namngjev foreldra og knyter Brita til ektemannen Nils Jonson på Store Sleire.\n\nVed dåpen til Britha på Frøset i september 1800 er morsnamnet skrive av som Siri Iversdatter. Her er Sygni valt ut frå teljinga og familieoversikta for Frøyset. I bygdeboka heiter ho Sygni Ivarsdotter frå Litle Sleire.",
+      "notes": "I 1801 står Brita Nilsdatter som eitt år gammal dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Masfjordsoga namngjev foreldra og knyter Brita til ektemannen Nils Jonson på Store Sleire.\n\nVed dåpen til Britha på Frøset i september 1800 er morsnamnet skrive av som Siri Iversdatter. Her er Sygni valt ut frå teljinga og familieoversikta for Frøyset. I bygdeboka heiter ho Sygni Ivarsdotter frå Litle Sleire.\n\n## Opphav\nSygnie vart døypt i Sandnes i 1759. Ved vigsla med Nils Hansen i 1783 kom ho frå Litle Sleire. Skiftet etter Marta Olsdotter i 1787 nemner dottera under namneforma Synneve og identifiserer henne gjennom ektemannen Nils Hansen på Frøyset.",
       "src": [
         [
           "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
@@ -4435,6 +4515,30 @@
         [
           "Folketeljinga 1801: Nils Hansen og Sygni Iversdatter på Frøset",
           "https://www.digitalarkivet.no/census/person/pf01058388002492"
+        ],
+        [
+          "Skiftet etter Marta Olsdotter, Nordhordland 7b, fol. 882b–883a, arvingane øvst på høgre side",
+          "https://media.digitalarkivet.no/sk20081114710409"
+        ],
+        [
+          "Skifteregisteret for Marta Olsdotter, Slidre lille",
+          "https://www.digitalarkivet.no/view/27/pa00000000006522"
+        ],
+        [
+          "Iver Hougnessen og Maritha Olsdtr., vigsel 4. januar 1750",
+          "https://www.digitalarkivet.no/view/327/pv00000000798158"
+        ],
+        [
+          "Sygnie, dotter til Iver på Litle Sleire, dåp i Sandnes i 1759",
+          "https://www.digitalarkivet.no/view/255/pd00000004215719"
+        ],
+        [
+          "Sygnie Iversdotter Lillesleire og Nils Hansen Frøzetter, vigsel 6. juli 1783",
+          "https://www.digitalarkivet.no/view/327/pv00000000148468"
+        ],
+        [
+          "Masfjordsoga, Litle Sleire, bruk 1, familie 2",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-9/bruk-1/"
         ]
       ],
       "deep": true
@@ -4526,15 +4630,27 @@
     "159": {
       "id": 159,
       "name": "Kirsten Eriksdotter",
-      "life": "levde 1823",
+      "life": "f. kring 1787",
       "status": "documented",
       "place": "Finnkroken på Reinøya, Tromsø",
       "work": "",
-      "notes": "Mor til Else Maria Adriansdotter. Namngjeven som kona til Adrian Fredriksen og mor til Else Maria i dåpsinnførsla 16. oktober 1823.",
+      "notes": "Mor til Else Maria Adriansdotter. Namngjeven som kona til Adrian Fredriksen og mor til Else Maria i dåpsinnførsla 16. oktober 1823.\n\nI 1801 var Kirsten 14 år og budde hjå foreldra i Finnkroken. Adrian Falch Fredriksen budde på same garden. Dei gifta seg 12. oktober 1815.",
       "src": [
         [
           "Dåp 1823: Else Maria, dotter av Adrian Fredriksen og Kirsten Eriksdotter i Finnkroken",
           "https://www.digitalarkivet.no/kb20070606650475"
+        ],
+        [
+          "Kirsten i hushald 01 på Findkrogen i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491003066"
+        ],
+        [
+          "Kirsten frå Finchrogen og Adrian Falch Fredriksen Arild, vigsel 12. oktober 1815",
+          "https://www.digitalarkivet.no/view/327/pv00000002518377"
+        ],
+        [
+          "Else Maria i Finnkroken, dåp 16. oktober 1823",
+          "https://www.digitalarkivet.no/view/255/pd00000039899856"
         ]
       ],
       "deep": true
@@ -4853,7 +4969,7 @@
       "status": "documented",
       "place": "Eldevik, Davik",
       "work": "",
-      "notes": "## Nr. 184 · Far til Anders Noesen\nVed dåpen 14. oktober 1781 er faren til Anders ført som Noe Jacobssen på Eldevigen. Anders er knytt til Eldevik både ved konfirmasjonen i Rugsund i 1798 og då han gifta seg med Sara Olsdotter frå Saltkjelen i 1811.\n\n## Nr. 188 · Mogleg far til Simon Noesen\nGardsnamnet og farsnamnet talar for at Simon kan ha vore bror til Anders. I 1801 står Noe Jacobssen og Ragnilde Simensdatter som foreldre til husbonden Noe Noessen på Eldevik. Simon er ikkje ført i dette hushaldet. Dåpsinnførsla til Anders seier ingenting om kven som var far til Simon. Denne plassen er difor framleis gul.",
+      "notes": "## Nr. 184 · Far til Anders Noesen\nVed dåpen 14. oktober 1781 er faren til Anders ført som Noe Jacobssen på Eldevigen. Anders er knytt til Eldevik både ved konfirmasjonen i Rugsund i 1798 og då han gifta seg med Sara Olsdotter frå Saltkjelen i 1811.\n\nI teljinga i 1801 står Noe Jacobsen og Ragnhild Simonsdotter som foreldra til husbonden Noe Noesen. Skiftet etter Ragnhild nemner både Noe og Anders som søner. Noe Jacobsen var dermed farfar til Simon Noesen.",
       "src": [
         [
           "Dåpen til Anders i Davik 14. oktober 1781, s. 163",
@@ -4874,22 +4990,60 @@
         [
           "Teljinga på Eldevik i 1801",
           "https://www.digitalarkivet.no/census/person/pf01058407001456"
+        ],
+        [
+          "Skiftet etter Ragnhild på Eldevik, Nordfjord 22b, fol. 451a, arvingane i høgre spalte",
+          "https://media.digitalarkivet.no/sk20081201680457"
+        ],
+        [
+          "Skifteregisteret for Ragnilde Simensdtr, Eldevik",
+          "https://www.digitalarkivet.no/view/27/pa00000000059952"
+        ],
+        [
+          "Noe Jacobsen og Ragnille Simensdotter, vigsel 2. juli 1765",
+          "https://www.digitalarkivet.no/view/327/pv00000001372709"
+        ],
+        [
+          "Simen, dåp 10. september 1809, Davik, s. 272",
+          "https://www.digitalarkivet.no/view/255/pd00000005534657"
         ]
       ],
-      "deep": true,
-      "statusBySlot": {
-        "188": "probable"
-      }
+      "deep": true
     },
     "177": {
       "id": 177,
       "name": "Ragnhild Simonsdatter Eldevik",
-      "life": "datoar ukjende",
-      "status": "probable",
+      "life": "skifte 1818",
+      "status": "documented",
       "place": "Eldevik, Davik",
       "work": "",
-      "notes": "Truleg mor til Simon Noesen og kona til Noe Jacobsen Eldevik. Namnet hennar, Ragnhild Simonsdatter, passar med oppkallingsmønsteret: sonen fekk namnet Simon etter morfaren.\n\n## Kjeldekritikk\nSame atterhald som for Noe Jacobsen — koplinga kviler på patronym og oppkalling, ikkje på ei dåpsinnførsel som namngjev Simon sine foreldre direkte.",
-      "src": [],
+      "notes": "Mor til Anders Noesen. I skiftet på Eldevik er både Noe Noesen på Eldevik og Anders Noesen på Saltkjelen førte som søner. Ved vigsla i 1811 kom Anders frå Eldevik og brura Sara Olsdotter frå Saltkjelen.\n\n## To greiner av familien\nRagnhild var farmor til Simon, son til Noe. I 1801 budde ho og mannen Noe Jacobsen hjå denne sonen på Eldevik.",
+      "src": [
+        [
+          "Skiftet etter Ragnhild på Eldevik, Nordfjord 22b, fol. 451a, arvingane i høgre spalte",
+          "https://media.digitalarkivet.no/sk20081201680457"
+        ],
+        [
+          "Skifteregisteret for Ragnilde Simensdtr, Eldevik",
+          "https://www.digitalarkivet.no/view/27/pa00000000059952"
+        ],
+        [
+          "Noe Jacobsen og Ragnille Simensdotter, vigsel 2. juli 1765",
+          "https://www.digitalarkivet.no/view/327/pv00000001372709"
+        ],
+        [
+          "Dåpen til Anders på Eldevik i 1781",
+          "https://www.digitalarkivet.no/view/255/pd00000005523488"
+        ],
+        [
+          "Anders frå Eldevik og Sara frå Saltkjelen, vigsel i 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432788"
+        ],
+        [
+          "Eldevik i 1801, huslyden til Noe Noessen",
+          "https://www.digitalarkivet.no/census/person/pf01058407001453"
+        ]
+      ],
       "deep": true
     },
     "178": {
@@ -5279,11 +5433,11 @@
     "200": {
       "id": 200,
       "name": "Ragnhild Jetmundsdotter",
-      "life": "levde i 1822",
+      "life": "døypt 1789",
       "status": "documented",
-      "place": "Oksebås, Borgund",
+      "place": "Haram og Oksebås i Borgund",
       "work": "",
-      "notes": "Mor til Karoline Olsdotter. I klokkarboka for Borgund står ho som «Rangnild Jetmundsd.» ved dåpen til Caroline i 1822. Ved konfirmasjonen i 1838 er ho ført som «Ragnhild Jetmundsdtr.» saman med Ole Sørensen. Dottera er då 16 år og fødd på «Oxebaas».",
+      "notes": "Mor til Karoline Olsdotter. I klokkarboka for Borgund står ho som «Rangnild Jetmundsd.» ved dåpen til Caroline i 1822. Ved konfirmasjonen i 1838 er ho ført som «Ragnhild Jetmundsdtr.» saman med Ole Sørensen. Dottera er då 16 år og fødd på «Oxebaas».\n\n## Frå Haram til Oksebås\nRagnilde vart døypt i Haram 22. september 1789. Den same datoen står i folketeljinga i 1815 og ved vigsla med losen Ole Andreas Sørensen Skarbøen i 1820. Då losen Ole Sørensen Skarbøvig vart gravlagd i 1855, var bustaden Oksebås.",
       "src": [
         [
           "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
@@ -5296,6 +5450,34 @@
         [
           "Caroline Olsd. i ministerialboka for Borgund, 1862",
           "https://www.digitalarkivet.no/view/327/pv00000001051071"
+        ],
+        [
+          "Ragnilde, dåp i Haram 22. september 1789, s. 297",
+          "https://www.digitalarkivet.no/view/255/pd00000011046292"
+        ],
+        [
+          "Jetmund Paulsen og Brithe Thomasdotter, vigsel 22. juli 1787",
+          "https://www.digitalarkivet.no/view/327/pv00000002222086"
+        ],
+        [
+          "Ragnilde og mora i hushald 08 på Moldnæs i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058420001451"
+        ],
+        [
+          "Konfirmasjonen i Roald i 1806, s. 472 nr. 38",
+          "https://www.digitalarkivet.no/view/279/pk00000001065195"
+        ],
+        [
+          "Ragnilde på Synnes i 1815, dato 22. september 1789",
+          "https://www.digitalarkivet.no/census/person/pf01051106001772"
+        ],
+        [
+          "Ragnilde Jetmundsd. Haram, vigsel 2. januar 1820, Roald, s. 188 nr. 5",
+          "https://www.digitalarkivet.no/view/327/pv00000009363156"
+        ],
+        [
+          "Losen Ole Sørensen Skarbøvig på Oksebås, gravlagd i Borgund 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
         ]
       ],
       "deep": true
@@ -5584,6 +5766,398 @@
         [
           "Masfjordsoga, Frøyset, gamalt bruk 1",
           "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "210": {
+      "id": 210,
+      "name": "Noe Noesen Eldevik",
+      "life": "f. kring 1772",
+      "place": "Eldevik, Davik",
+      "work": "Gardbrukar",
+      "status": "documented",
+      "notes": "Far til Simon Noesen. I 1801 var Noe 29 år og budde med fyrste kona Brithe Antonsdotter og foreldra Noe Jacobsen og Ragnhild Simonsdotter. I 1808 gifta han seg som enkjemann med Guri Simensdotter. Begge er nemnde ved dåpen til Simen i 1809. Vigsla til Simon i 1831 stadfestar farsnamnet og garden.",
+      "src": [
+        [
+          "Simen, dåp 10. september 1809, Davik, s. 272",
+          "https://www.digitalarkivet.no/view/255/pd00000005534657"
+        ],
+        [
+          "Simon og Sigrid, vigsel 20. juni 1831 i Davik, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Noe Noessen og Guri Simensdotter, vigsel 10. juli 1808",
+          "https://www.digitalarkivet.no/view/327/pv00000001375144"
+        ],
+        [
+          "Oline på Eldevik, dåp 16. februar 1832",
+          "https://www.digitalarkivet.no/view/255/pd00000014343166"
+        ],
+        [
+          "Noe Noessen med foreldra og fyrste kona i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058407001453"
+        ],
+        [
+          "Skiftet etter Ragnhild på Eldevik, fol. 451a",
+          "https://media.digitalarkivet.no/sk20081201680457"
+        ]
+      ],
+      "deep": true
+    },
+    "211": {
+      "id": 211,
+      "name": "Guri Simensdotter Høynes",
+      "life": "levde i 1809",
+      "place": "Høynes og Eldevik, Davik",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Simon Noesen. Ho er ført som Guri Simensd. frå Høynæs då ho gifta seg med enkjemannen Noe Noessen frå Eldevig i 1808. Året etter står ho som mor ved dåpen til Simen på Eldevik.",
+      "src": [
+        [
+          "Simen, dåp 10. september 1809, Davik, s. 272",
+          "https://www.digitalarkivet.no/view/255/pd00000005534657"
+        ],
+        [
+          "Simon og Sigrid, vigsel 20. juni 1831 i Davik, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Noe Noessen og Guri Simensdotter, vigsel 10. juli 1808",
+          "https://www.digitalarkivet.no/view/327/pv00000001375144"
+        ],
+        [
+          "Oline på Eldevik, dåp 16. februar 1832",
+          "https://www.digitalarkivet.no/view/255/pd00000014343166"
+        ],
+        [
+          "Noe Noessen med foreldra og fyrste kona i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058407001453"
+        ],
+        [
+          "Skiftet etter Ragnhild på Eldevik, fol. 451a",
+          "https://media.digitalarkivet.no/sk20081201680457"
+        ]
+      ],
+      "deep": true
+    },
+    "212": {
+      "id": 212,
+      "name": "Ole Ellingsen Ervik",
+      "life": "f. kring 1767",
+      "place": "Ervik, Davik",
+      "work": "Gardbrukar",
+      "status": "documented",
+      "notes": "Far til Sigrid Olsdotter. Han er nemnd ved dåpen hennar i 1800 og som far til brura ved vigsla hennar i 1831. I folketeljinga i 1801 står Ole som 34 år gammal husbonde på Ervig med kona Borni og døtrene Borni og Sigrid.",
+      "src": [
+        [
+          "Dåpen til Sigrid i Davik 18. februar 1800, s. 197",
+          "https://www.digitalarkivet.no/view/255/pd00000005531095"
+        ],
+        [
+          "Vigsla til Sigrid og Simon i Davik i 1831, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Ole Ellingsen og Borni Andersdotter, vigsel 27. juni 1795",
+          "https://www.digitalarkivet.no/view/327/pv00000001374405"
+        ],
+        [
+          "Dåpen til systera Borni i Ervik 18. oktober 1796",
+          "https://www.digitalarkivet.no/view/255/pd00000005529652"
+        ],
+        [
+          "Sigrid i hushald 05 på Ervig i 1801, avvikande farsnamn for mora",
+          "https://www.digitalarkivet.no/census/person/pf01058407000199"
+        ]
+      ],
+      "deep": true
+    },
+    "213": {
+      "id": 213,
+      "name": "Borni Andersdotter Ervik",
+      "life": "f. kring 1767",
+      "place": "Ytre Davik og Ervik, Davik",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Sigrid Olsdotter. Borni frå Ytre Davik gifta seg med Ole Ellingsen frå Ervik i 1795.\n\n## Ulikt farsnamn\nTeljinga i 1801 kallar henne Borni Olsdatter. Ved vigsla og ved dåpane til både Borni i 1796 og Sigrid i 1800 er ho ført som Andersdotter. Dei tre innførslene i kyrkjeboka veg tyngst.",
+      "src": [
+        [
+          "Dåpen til Sigrid i Davik 18. februar 1800, s. 197",
+          "https://www.digitalarkivet.no/view/255/pd00000005531095"
+        ],
+        [
+          "Vigsla til Sigrid og Simon i Davik i 1831, s. 173 nr. 7",
+          "https://www.digitalarkivet.no/view/327/pv00000002870157"
+        ],
+        [
+          "Ole Ellingsen og Borni Andersdotter, vigsel 27. juni 1795",
+          "https://www.digitalarkivet.no/view/327/pv00000001374405"
+        ],
+        [
+          "Dåpen til systera Borni i Ervik 18. oktober 1796",
+          "https://www.digitalarkivet.no/view/255/pd00000005529652"
+        ],
+        [
+          "Sigrid i hushald 05 på Ervig i 1801, avvikande farsnamn for mora",
+          "https://www.digitalarkivet.no/census/person/pf01058407000199"
+        ]
+      ],
+      "deep": true
+    },
+    "214": {
+      "id": 214,
+      "name": "Iver Hognesen Litle Sleire",
+      "life": "levde i 1759",
+      "place": "Kjellbu i Gulen og Litle Sleire i Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Sygni Iversdotter. Iver Hougnessen frå Kielby gifta seg med Maritha Olsdotter frå Litle Sleire i 1750. Ved dåpen til Sygnie i 1759 står faren som «Iver L. Sleyres». Då ho gifta seg med Nils Hansen frå Frøyset, er ho kalla Sygnie Iversdtr. Lillesleire.",
+      "src": [
+        [
+          "Skiftet etter Marta Olsdotter, Nordhordland 7b, fol. 882b–883a, arvingane øvst på høgre side",
+          "https://media.digitalarkivet.no/sk20081114710409"
+        ],
+        [
+          "Skifteregisteret for Marta Olsdotter, Slidre lille",
+          "https://www.digitalarkivet.no/view/27/pa00000000006522"
+        ],
+        [
+          "Iver Hougnessen og Maritha Olsdtr., vigsel 4. januar 1750",
+          "https://www.digitalarkivet.no/view/327/pv00000000798158"
+        ],
+        [
+          "Sygnie, dotter til Iver på Litle Sleire, dåp i Sandnes i 1759",
+          "https://www.digitalarkivet.no/view/255/pd00000004215719"
+        ],
+        [
+          "Sygnie Iversdotter Lillesleire og Nils Hansen Frøzetter, vigsel 6. juli 1783",
+          "https://www.digitalarkivet.no/view/327/pv00000000148468"
+        ],
+        [
+          "Masfjordsoga, Litle Sleire, bruk 1, familie 2",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-9/bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "215": {
+      "id": 215,
+      "name": "Marta Olsdotter Litle Sleire",
+      "life": "skifte 1787",
+      "place": "Litle Sleire, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Sygni Iversdotter. Ved vigsla i 1750 er namnet skrive Maritha. Dåpsinnførsla til Sygnie nemner berre faren. Skiftet etter Marta i 1787 nemner dottera Synneve Iversdotter, gift med Nils Hansen på Frøyset. Dette er same ekteparet som ved vigsla i 1783.",
+      "src": [
+        [
+          "Skiftet etter Marta Olsdotter, Nordhordland 7b, fol. 882b–883a, arvingane øvst på høgre side",
+          "https://media.digitalarkivet.no/sk20081114710409"
+        ],
+        [
+          "Skifteregisteret for Marta Olsdotter, Slidre lille",
+          "https://www.digitalarkivet.no/view/27/pa00000000006522"
+        ],
+        [
+          "Iver Hougnessen og Maritha Olsdtr., vigsel 4. januar 1750",
+          "https://www.digitalarkivet.no/view/327/pv00000000798158"
+        ],
+        [
+          "Sygnie, dotter til Iver på Litle Sleire, dåp i Sandnes i 1759",
+          "https://www.digitalarkivet.no/view/255/pd00000004215719"
+        ],
+        [
+          "Sygnie Iversdotter Lillesleire og Nils Hansen Frøzetter, vigsel 6. juli 1783",
+          "https://www.digitalarkivet.no/view/327/pv00000000148468"
+        ],
+        [
+          "Masfjordsoga, Litle Sleire, bruk 1, familie 2",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-9/bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "216": {
+      "id": 216,
+      "name": "Isak Johannessen Karnes",
+      "life": "levde i 1806",
+      "place": "Oksvik og Karnes, Lyngen",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Henriche Isaksdotter. Ved dåpen i 1806 er han ført som «Isaac Johanniss.» på Karnæs. Året før gifta han seg med Abel Henriksdotter. Dottera er knytt til Karnes både ved vigsla med Jørgen Gamst og ved dåpen til Oldina Jørgina.",
+      "src": [
+        [
+          "Henrica på Karnes, dåp i Lyngen 24. august 1806, s. 63 nr. 18",
+          "https://www.digitalarkivet.no/view/255/pd00000012271523"
+        ],
+        [
+          "Isaac Johanniss. og Abel Henricsd., vigsel i Lyngen 22. oktober 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000002443416"
+        ],
+        [
+          "Henrike på Karnes og Jørgen i Uren, ministerialboka 1827, s. 382 nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000010268330"
+        ],
+        [
+          "Originalen i klokkarboka, Lyngen, s. 372 nr. 2, kolonnen for forlovarar",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrift av klokkarboka med feil roller for forlovarane",
+          "https://www.digitalarkivet.no/view/327/pv00000009887578"
+        ],
+        [
+          "Oldina Jørgina, dåp 15. juni 1828, Lyngen",
+          "https://www.digitalarkivet.no/view/255/pd00000043449641"
+        ]
+      ],
+      "deep": true
+    },
+    "217": {
+      "id": 217,
+      "name": "Abel Maria Henriksdotter",
+      "life": "levde i 1806",
+      "place": "Lyngen, Troms",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Henriche Isaksdotter. Ved vigsla med Isak i 1805 er ho ført som Abel Henricsd. frå Oxvig. Då dei døypte Henrica i 1806, er begge førenamna til mora med, «Abel Maria Henricsd.»",
+      "src": [
+        [
+          "Henrica på Karnes, dåp i Lyngen 24. august 1806, s. 63 nr. 18",
+          "https://www.digitalarkivet.no/view/255/pd00000012271523"
+        ],
+        [
+          "Isaac Johanniss. og Abel Henricsd., vigsel i Lyngen 22. oktober 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000002443416"
+        ],
+        [
+          "Henrike på Karnes og Jørgen i Uren, ministerialboka 1827, s. 382 nr. 2",
+          "https://www.digitalarkivet.no/view/327/pv00000010268330"
+        ],
+        [
+          "Originalen i klokkarboka, Lyngen, s. 372 nr. 2, kolonnen for forlovarar",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrift av klokkarboka med feil roller for forlovarane",
+          "https://www.digitalarkivet.no/view/327/pv00000009887578"
+        ],
+        [
+          "Oldina Jørgina, dåp 15. juni 1828, Lyngen",
+          "https://www.digitalarkivet.no/view/255/pd00000043449641"
+        ]
+      ],
+      "deep": true
+    },
+    "218": {
+      "id": 218,
+      "name": "Erik Eriksen Finnkroken",
+      "life": "f. kring 1752",
+      "place": "Finnkroken på Reinøya, Tromsø",
+      "work": "Festebonde og fiskar",
+      "status": "documented",
+      "notes": "Far til Kirsten Eriksdotter. I teljinga i 1801 er Eric Ericsen 49 år. Kirsten, 14 år, står mellom borna til ekteparet. Både vigsla hennar med Adrian i 1815 og dåpen til Else Maria i 1823 knyter henne til Finnkroken.\n\nNamnet på kona til Erik manglar i teljinga. Feltet for mor til Kirsten står difor ope.",
+      "src": [
+        [
+          "Kirsten i hushald 01 på Findkrogen i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491003066"
+        ],
+        [
+          "Kirsten frå Finchrogen og Adrian Falch Fredriksen Arild, vigsel 12. oktober 1815",
+          "https://www.digitalarkivet.no/view/327/pv00000002518377"
+        ],
+        [
+          "Else Maria i Finnkroken, dåp 16. oktober 1823",
+          "https://www.digitalarkivet.no/view/255/pd00000039899856"
+        ]
+      ],
+      "deep": true
+    },
+    "219": {
+      "id": 219,
+      "name": "Jetmund Paulsen Haram",
+      "life": "levde i 1789",
+      "place": "Haram, Sunnmøre",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Ragnhild Jetmundsdotter. Jetmund var enkjemann då han gifta seg med Brithe Thomasdotter i 1787. Begge er namngjevne ved dåpen til Ragnilde i Haram 22. september 1789. Den same datoen står ved namnet hennar då ho gifta seg med Ole Andreas Sørensen i 1820.",
+      "src": [
+        [
+          "Ragnilde, dåp i Haram 22. september 1789, s. 297",
+          "https://www.digitalarkivet.no/view/255/pd00000011046292"
+        ],
+        [
+          "Jetmund Paulsen og Brithe Thomasdotter, vigsel 22. juli 1787",
+          "https://www.digitalarkivet.no/view/327/pv00000002222086"
+        ],
+        [
+          "Ragnilde og mora i hushald 08 på Moldnæs i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058420001451"
+        ],
+        [
+          "Konfirmasjonen i Roald i 1806, s. 472 nr. 38",
+          "https://www.digitalarkivet.no/view/279/pk00000001065195"
+        ],
+        [
+          "Ragnilde på Synnes i 1815, dato 22. september 1789",
+          "https://www.digitalarkivet.no/census/person/pf01051106001772"
+        ],
+        [
+          "Ragnilde Jetmundsd. Haram, vigsel 2. januar 1820, Roald, s. 188 nr. 5",
+          "https://www.digitalarkivet.no/view/327/pv00000009363156"
+        ],
+        [
+          "Karoline på Oksebås, dåp i Borgund i 1822",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Losen Ole Sørensen Skarbøvig på Oksebås, gravlagd i Borgund 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
+        ]
+      ],
+      "deep": true
+    },
+    "220": {
+      "id": 220,
+      "name": "Brithe Thomasdotter Haram",
+      "life": "levde i 1801",
+      "place": "Haram og Moldnæs, Sunnmøre",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Ragnhild Jetmundsdotter. I 1789 står Brithe Thomasd. og Jetmund Pauls. på Haram som foreldra til Ragnilde. I 1801 var Brithe gift for andre gong, med Knud Knudsen på Moldnæs. Ragnilde er kalla «Hendes datter». Ho vart konfirmert frå den same garden i 1806.",
+      "src": [
+        [
+          "Ragnilde, dåp i Haram 22. september 1789, s. 297",
+          "https://www.digitalarkivet.no/view/255/pd00000011046292"
+        ],
+        [
+          "Jetmund Paulsen og Brithe Thomasdotter, vigsel 22. juli 1787",
+          "https://www.digitalarkivet.no/view/327/pv00000002222086"
+        ],
+        [
+          "Ragnilde og mora i hushald 08 på Moldnæs i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058420001451"
+        ],
+        [
+          "Konfirmasjonen i Roald i 1806, s. 472 nr. 38",
+          "https://www.digitalarkivet.no/view/279/pk00000001065195"
+        ],
+        [
+          "Ragnilde på Synnes i 1815, dato 22. september 1789",
+          "https://www.digitalarkivet.no/census/person/pf01051106001772"
+        ],
+        [
+          "Ragnilde Jetmundsd. Haram, vigsel 2. januar 1820, Roald, s. 188 nr. 5",
+          "https://www.digitalarkivet.no/view/327/pv00000009363156"
+        ],
+        [
+          "Karoline på Oksebås, dåp i Borgund i 1822",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Losen Ole Sørensen Skarbøvig på Oksebås, gravlagd i Borgund 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
         ]
       ],
       "deep": true
@@ -5938,9 +6512,10 @@
     },
     "94": {
       "parents": [
-        176,
-        177
-      ]
+        210,
+        211
+      ],
+      "child": 47
     },
     "95": {
       "child": 35,
@@ -6014,7 +6589,11 @@
       "child": 44
     },
     "107": {
-      "child": 47
+      "child": 47,
+      "parents": [
+        212,
+        213
+      ]
     },
     "108": {
       "child": 57,
@@ -6023,7 +6602,11 @@
       ]
     },
     "109": {
-      "child": 57
+      "child": 57,
+      "parents": [
+        216,
+        217
+      ]
     },
     "110": {
       "child": 61
@@ -6041,7 +6624,8 @@
     "113": {
       "child": 46,
       "parents": [
-        176
+        176,
+        177
       ]
     },
     "114": {
@@ -6216,7 +6800,11 @@
       ]
     },
     "154": {
-      "child": 55
+      "child": 55,
+      "parents": [
+        214,
+        215
+      ]
     },
     "155": {
       "child": 53
@@ -6239,7 +6827,10 @@
       ]
     },
     "159": {
-      "child": 59
+      "child": 59,
+      "parents": [
+        218
+      ]
     },
     "160": {
       "child": 130
@@ -6324,7 +6915,11 @@
       "child": 60
     },
     "200": {
-      "child": 61
+      "child": 61,
+      "parents": [
+        219,
+        220
+      ]
     },
     "201": {
       "child": 115
@@ -6352,6 +6947,45 @@
     },
     "209": {
       "child": 153
+    },
+    "176": {
+      "child": 113
+    },
+    "177": {
+      "child": 113
+    },
+    "210": {
+      "child": 94
+    },
+    "211": {
+      "child": 94
+    },
+    "212": {
+      "child": 107
+    },
+    "213": {
+      "child": 107
+    },
+    "214": {
+      "child": 154
+    },
+    "215": {
+      "child": 154
+    },
+    "216": {
+      "child": 109
+    },
+    "217": {
+      "child": 109
+    },
+    "218": {
+      "child": 159
+    },
+    "219": {
+      "child": 200
+    },
+    "220": {
+      "child": 200
     }
   },
   "generation7": {
@@ -6607,6 +7241,23 @@
         207,
         208,
         209
+      ]
+    },
+    {
+      "num": 8,
+      "label": "8. ledd · Nordfjord, Nordhordland, Troms og Sunnmøre",
+      "ids": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
       ]
     }
   ],
