@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 46,
+    "versjon": 47,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -1801,11 +1801,11 @@
     "49": {
       "id": 49,
       "name": "Marthe Olsdatter",
-      "life": "f. ca. 1811–1812; d. mellom 26.6.1897 og 3.6.1902",
+      "life": "f. ca. 1811; d. 06.03.1900",
       "status": "documented",
       "place": "Fødd på Øvre Fyllingen i Fana; Nygård ved vigsla; seinare Lille Damsgård",
       "work": "",
-      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård. I folketeljinga i 1891 er ho ført som 81 år gammal, fødd i 1810 i Fana.\n\nDå Marthe og Hans feira gullbryllaup 15. juni 1895, var ho ifølgje Bergens Annonce Tidende 83 år og hadde vore sjukleg i ti år. Ho skreiv under dødsannonsen for Hans 26. juni 1897 som «Martha Hansen, født Olsen». Den nøyaktige dødsdatoen hennar er ikkje funnen.",
+      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård. I folketeljinga i 1891 er ho ført som 81 år gammal, fødd i 1810 i Fana.\n\nDå Marthe og Hans feira gullbryllaup 15. juni 1895, var ho ifølgje Bergens Annonce Tidende 83 år og hadde vore sjukleg i ti år. Ho skreiv under dødsannonsen for Hans 26. juni 1897 som «Martha Hansen, født Olsen».\n\n## Død og gravferd\nMarthe døydde 6. mars 1900 og vart gravlagd 13. mars 1900 i Laksevåg. Ministerialboka fører henne som «Tømmermandsenke Martha Hansen», fødd i 1811 på Fyllingen i Fana og busett på Lille Damsgård. Dødsårsaka er oppgjeven som «Alderdom». Fødselsåret 1811 høver med gullbryllaupsmeldinga frå juni 1895, der ho var 83 år.",
       "src": [
         [
           "Vigsel 1845: Hans Hansen frå Nygaard og Marte Olsdatter frå Øvre Fyllingen",
@@ -1830,6 +1830,18 @@
         [
           "Bergens Annonce Tidende 26.6.1897: dødsannonse, død av hjarteslag 24.6.",
           "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergensannoncetidende_null_null_18970626_14_144_1?searchText=%22Hans%20Hansen%20Nygaard%22"
+        ],
+        [
+          "Gravferd 1900: Martha Hansen, tømmermannsenkje, Lille Damsgård, d. 6.3., gravlagd 13.3., ministerialbok Laksevåg s. 251",
+          "https://www.digitalarkivet.no/view/267/pg00000004451308"
+        ],
+        [
+          "Skanna side, ministerialbok Laksevåg 1891–1903, s. 251",
+          "https://www.digitalarkivet.no/kb20050808040818"
+        ],
+        [
+          "Gravferd 1900 i klokkarboka: Marta M. Hansen, Tømmermands Enke",
+          "https://www.digitalarkivet.no/view/267/pg00000001764885"
         ]
       ]
     },
