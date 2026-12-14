@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 43,
+    "versjon": 44,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -2842,11 +2842,11 @@
     "90": {
       "id": 90,
       "name": "Sjur Larsen Kalhovde",
-      "life": "levde i 1809",
+      "life": "f. kring 1774",
       "status": "documented",
-      "place": "Bergen ved dåpen til sonen",
+      "place": "Kalhovda i Masfjorden og Bergen",
       "work": "Grenader",
-      "notes": "Far til Erik Martinus Sjursen. Ved dåpen i Korskyrkja er han ført som «Sjur Larsen Kalhovde» og mora som «Dorte Erichsdtr». Konfirmasjonen til Erik i Lindås nemner begge foreldra. Ved vigsla i 1830 er faren ført som «Sjur Lars.»",
+      "notes": "Far til Erik Martinus Sjursen. Ved dåpen i Korskyrkja er han ført som «Sjur Larsen Kalhovde» og mora som «Dorte Erichsdtr». Konfirmasjonen til Erik i Lindås nemner begge foreldra. Ved vigsla i 1830 er faren ført som «Sjur Lars.»\n\nSkiftet etter Lars Nilsen på Kalhovda i 1791 nemner sonen Siur Larsen, 16 år. Sjur gifte seg med Dordi Eriksdotter frå Mjanger i 1806.",
       "src": [
         [
           "Dåpen til Erich Martinus i Korskyrkja i Bergen, 8. januar 1809",
@@ -2859,6 +2859,30 @@
         [
           "Vigsla til Erich Sjurssøn og Johanne Olsdotter, 25. juni 1830",
           "https://www.digitalarkivet.no/view/327/pv00000001262330"
+        ],
+        [
+          "Skiftet etter Lars Nilsen på Kalhovda i 1791, Nordhordland 8b, fol. 593b",
+          "https://media.digitalarkivet.no/sk20081114720606"
+        ],
+        [
+          "Skifteregisteret for Lars Nilsen Kalhovde",
+          "https://www.digitalarkivet.no/view/27/pa00000000007231"
+        ],
+        [
+          "Enkja Marta Siursdotter Kalhovde og Lasse Johannesen, vigsel 4. november 1792",
+          "https://www.digitalarkivet.no/view/327/pv00000000610476"
+        ],
+        [
+          "Marta Siversdatter på Kalhovda i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058388002541"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Masfjordsoga, Kalhovda, bruk 1, familie 8",
+          "https://www.masfjordsoga.no/gardsnummer-41-50/42-kalhovda/brukarar-bruk-1/"
         ]
       ],
       "deep": true
@@ -3333,16 +3357,48 @@
     },
     "108": {
       "id": 108,
-      "name": "Jørgen Knudsen",
-      "life": "datoar ukjende",
+      "name": "Jørgen Knudsen Gamst",
+      "life": "døypt 1802",
       "status": "documented",
-      "place": "Uren, Lyngen",
+      "place": "Dverberg i Vesterålen og Uren i Lyngen",
       "work": "Gardmann",
-      "notes": "Far til Oldina Jørgina. Dåpsinnførsla hennar frå 1828 namngjev han direkte som gardmann i Uren.",
+      "notes": "Far til Oldina Jørgina. Dåpsinnførsla hennar frå 1828 namngjev han direkte som gardmann i Uren.\n\nVed vigsla i 1827 står han som Jørgen Knudsen Gamst frå Uhren. I 1865 er fødestaden Vesterålen, i 1875 «Tverberg Prgj.». Aldersoppgåvene sprikjer med nokre år. I Dverberg vart Jørgen døypt i 1802 med Knut Gamst og Ingeborg Hansdotter som foreldre.\n\n## Forlovarane i 1827\nAvskrifta av klokkarboka oppgjev Peder Olsen som far til brudgomen. I originalen står Peder Olsen og Knud Gamst i kolonnen «Hvem Forloverne».",
       "src": [
         [
           "Dåp 1828: Oldina Jørgina, dotter av Jørgen Knudsen i Uren og Henriche Isaksdatter på Karnes",
           "https://www.digitalarkivet.no/view/255/pd00000043449641"
+        ],
+        [
+          "Dåpen til Jørgen i Dverberg i 1802, 20. sundag etter treeining, s. 80–81",
+          "https://www.digitalarkivet.no/view/255/pd00000012114762"
+        ],
+        [
+          "Knut og Ingeborg på Sellevoll i 1801, huslyd 3",
+          "https://www.digitalarkivet.no/census/person/pf01058489000075"
+        ],
+        [
+          "Dåpen til Mette Cicelia i Dverberg i 1812, same foreldrepar på Sellevoll",
+          "https://www.digitalarkivet.no/view/255/pd00000012115372"
+        ],
+        [
+          "Jørgen Knudsen Gamst og Henrike Isaksdotter, vigsel i Lyngen 20. november 1827",
+          "https://www.digitalarkivet.no/view/327/pv00000010268329"
+        ],
+        [
+          "Klokkarboka for Lyngen, s. 372, nr. 2, kolonnen «Hvem Forloverne»",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrifta av klokkarboka med feil roller for forlovarane",
+          "https://www.digitalarkivet.no/view/327/pv00000009887578"
+        ],
+        [
+          "Jørgen på Uren i 1865, fødd i Vesterålen",
+          "https://www.digitalarkivet.no/census/person/pf01038398001103"
+        ],
+        [
+          "Familien på Uren i 1875, fødestad «Tverberg Prgj.»",
+          "https://www.digitalarkivet.no/census/person/pf01052455004437"
         ]
       ],
       "deep": true
@@ -3762,11 +3818,11 @@
     "120": {
       "id": 120,
       "name": "Daniel Nilsen",
-      "life": "levde ca. 1801",
+      "life": "f. kring 1785, skifte 1831",
       "status": "documented",
-      "place": "Jølster; nærare gard uavklart",
+      "place": "Eikås og Hegrenes, Jølster",
       "work": "",
-      "notes": "Far til Christi Danielsdotter. Vigsla til Christi og Anders Bendiktsen 31. mars 1834 namngjev fedrane til brur og brudgom direkte: Bendix Simonsen (Anders sin) og Daniel Nilsen (Christi sin). Førenamnet var alt kjent gjennom Christi sitt patronym; vigsla stadfestar det fulle namnet Daniel Nilsen. Patronymet Nilsen viser at hans eigen far heitte Nils. Bustad, fødsels- og dødsdata og kona hans (mora til Christi) er enno ikkje avklara.",
+      "notes": "Far til Christi Danielsdatter. Daniel Nilsen frå Eikås gifte seg med Anne Andersdotter 2. desember 1805. Ved dåpen til Christi i 1805 budde dei på Eikås. Skiftet etter faren Nils i 1816 plasserer Daniel på Hegrenes. Der finn me familien i 1825. Skiftet etter Daniel i 1831 nemner både enkja Anne Andersdotter og dottera Christi.",
       "src": [
         [
           "Vigsel 1834: Anders Bendixen frå Hegrenes og Christi Danielsdatter; fedrane Bendix Simonsen og Daniel Nilsen",
@@ -3779,6 +3835,38 @@
         [
           "Folketeljinga 1865: Christi Danielsdatter, enkje og husmannskone på Hegrenes",
           "https://www.digitalarkivet.no/census/person/pf01038266003266"
+        ],
+        [
+          "Skiftet etter Nils Danielsen Eikås i 1816, Sunnfjord 12a, fol. 177a",
+          "https://media.digitalarkivet.no/sk20081126700177"
+        ],
+        [
+          "Skifteregisteret for Nils Danielsen Eikås",
+          "https://www.digitalarkivet.no/view/27/pa00000000618548"
+        ],
+        [
+          "Vigsla til Nils Danielsen Hegrenes og Marte Sørensdotter Øvrebø, 16. juni 1782",
+          "https://www.digitalarkivet.no/view/327/pv00000000527865"
+        ],
+        [
+          "Familien på Eikås i 1801, huslyd 4",
+          "https://www.digitalarkivet.no/census/person/pf01058403000485"
+        ],
+        [
+          "Vigsla til Daniel Nilsen Eichaas og Anne Andersdotter i Ålhus, 2. desember 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000000528471"
+        ],
+        [
+          "Dåpen til Christi på Eikås i 1805",
+          "https://www.digitalarkivet.no/view/255/pd00000012741246"
+        ],
+        [
+          "Familien på Hegrenes i 1825, huslyd 7",
+          "https://www.digitalarkivet.no/census/person/pf01051101000053"
+        ],
+        [
+          "Skiftet etter Daniel Nilsen i 1831, Sunnfjord 18, fol. 242b",
+          "https://media.digitalarkivet.no/sk20081127640245"
         ]
       ],
       "deep": true
@@ -3986,15 +4074,39 @@
     "131": {
       "id": 131,
       "name": "Ingebor Johnsdatter",
-      "life": "levde 1807",
+      "life": "f. kring 1784",
       "status": "documented",
-      "place": "Dvergsdal, Jølster",
+      "place": "Dvergsdal og Hegrenes, Jølster",
       "work": "",
-      "notes": "Mor til Anders Bendiktsen. Ho er namngjeven direkte saman med Bendix Simonsen i dåpsinnførsla til Anders 2. juli 1807. Livsdata og opphav er enno ikkje avklara.",
+      "notes": "Mor til Anders Bendiktsen. Dåpane til Anders i 1807 og Marthe i 1811 knyter Ingebor Johnsdatter og Bendix Simonsen til Dvergsdal. I 1825 budde dei på Hegrenes. I skiftet etter Jon Johannesen på Dvergsdal i 1832 står dottera Ingebor som gift med Bendix på Hegrenes.",
       "src": [
         [
           "Dåp 1807: Anders, son av Bendix Simonsen og Ingebor Johnsdatter på Dvergsdal",
           "https://www.digitalarkivet.no/view/255/pd00000012808376"
+        ],
+        [
+          "Skiftet etter Jon Johannesen Dvergsdal i 1832, Sunnfjord 18, fol. 247b, arving nr. 4",
+          "https://media.digitalarkivet.no/sk20081127640250"
+        ],
+        [
+          "Skifteregisteret for Jon Johannesen Dvergsdal",
+          "https://www.digitalarkivet.no/view/27/pa00000000620129"
+        ],
+        [
+          "Vigsla til Jon Johansen Dvergsdal og Janikke Nilsdotter Sunde, 2. juli 1777",
+          "https://www.digitalarkivet.no/view/327/pv00000000527713"
+        ],
+        [
+          "Ingebor Joensdatter med foreldra på Dvergsdal i 1801, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01058403000972"
+        ],
+        [
+          "Dåpen til Marthe på Dvergsdal, 1. desember 1811",
+          "https://www.digitalarkivet.no/view/255/pd00000012808865"
+        ],
+        [
+          "Bendik og Ingebor på Hegrenes i 1825, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01051101000047"
         ]
       ],
       "deep": true
@@ -4546,11 +4658,11 @@
     "155": {
       "id": 155,
       "name": "Christi Danielsdatter Store Sleire",
-      "life": "levde 1804–1810",
+      "life": "døypt 1770",
       "status": "documented",
-      "place": "Store Sleire, Lindås",
+      "place": "Hope og Store Sleire, Masfjorden",
       "work": "",
-      "notes": "Ved dåpen 4. mars 1810 står Johanna frå Store Sleire med foreldra Ole Nielsen og Christj Danielsdatter. Same foreldrepar står ved dåpane til Mons i 1804 og Gunnilde i 1807. Ved vigsla til Johanne i 1830 er faren oppgjeven som Ole Nielsen.\n\n## Ulikt farsnamn i kjeldene\nMasfjordsoga fører Johanna, fødd 1810, under bruk 9 og knyter henne til Erik Sjurson på bruk 11. Boka nemner dei same syskena, men kallar mora Kristi Nilsdotter Hope. Dei tre samtidige dåpsinnførslene veg tyngst for namnet hennar.",
+      "notes": "Ved dåpen 4. mars 1810 står Johanna frå Store Sleire med foreldra Ole Nielsen og Christj Danielsdatter. Same foreldrepar står ved dåpane til Mons i 1804 og Gunnilde i 1807. Ved vigsla til Johanne i 1830 er faren oppgjeven som Ole Nielsen.\n\n## Ulikt farsnamn i kjeldene\nMasfjordsoga fører Johanna, fødd 1810, under bruk 9 og knyter henne til Erik Sjurson på bruk 11. Boka nemner dei same syskena, men kallar mora Kristi Nilsdotter Hope. Dei tre samtidige dåpsinnførslene veg tyngst for namnet hennar.\n\n## Frå Hope til Store Sleire\nI 1770 vart Christi døypt som dotter av Daniel på Hope. Ved vigsla med Ole Nielsen Store Sleire i 1800 står ho som Christi Danielsdotter Hoope. I teljinga året etter var ho 30 år.",
       "src": [
         [
           "Johanna frå Store Sleire, dåp i Lindås 4. mars 1810",
@@ -4575,6 +4687,22 @@
         [
           "Dåp 1807: Gunnilde, dotter av Ole Nielsen og Christi Danielsdatter på Sleire",
           "https://www.digitalarkivet.no/view/255/pd00000007211168"
+        ],
+        [
+          "Dåpen til Christi, dotter av Daniel på Hope, 15. sundag etter treeining i 1770",
+          "https://www.digitalarkivet.no/view/255/pd00000004283821"
+        ],
+        [
+          "Christi Danielsdotter Hoope og Ole Nielsen Store Sleire, vigsel 14. november 1800",
+          "https://www.digitalarkivet.no/view/327/pv00000000611155"
+        ],
+        [
+          "Ole og Kristi på Store Sleire i 1801, huslyd 3",
+          "https://www.digitalarkivet.no/census/person/pf01058388002602"
+        ],
+        [
+          "Mogleg spor etter faren, vigsla til Daniel Andersen og Ingebor Monsdotter i 1766",
+          "https://www.digitalarkivet.no/view/327/pv00000000147520"
         ]
       ],
       "deep": true
@@ -4868,16 +4996,44 @@
     },
     "171": {
       "id": 171,
-      "name": "Peder Olsen",
-      "life": "datoar ukjende",
+      "name": "Knut Gamst Jørgensen Sellevoll",
+      "life": "f. kring 1775",
       "status": "documented",
-      "place": "Lyngen",
-      "work": "",
-      "notes": "Far til Jørgen Knudsen Gamst på Uren. Vigsla i Lyngen 20. november 1827 gjeld Jørgen Knudsen (23 år) og Henrike Isaksdatter, og fører Peder Olsen uttrykkeleg som «brudgommens far». Parallellinnførsla identifiserer brudgommen som Jørgen Knudsen Gamst frå Uhren.\n\n## Kjeldekritikk\nFarsnamnet Peder Olsen samsvarer ikkje med patronymet Knudsen. Konklusjonen er ført som dokumentert etter vigselsinnførsla, men namneavviket er ikkje forklart.",
+      "place": "Sellevoll, Dverberg i Vesterålen",
+      "work": "Gardbrukar",
+      "notes": "Far til Jørgen Knudsen Gamst. Dåpen i Dverberg i 1802 nemner Knut Gamst og Ingeborg Hansdotter. I 1801 er Knut 26 år og bonde på Sellevoll. Ved dåpen til Mette Cicelia i 1812 står han som Knud Gams Jørgensen Sellevold.\n\nPeder Olsen, som tidlegare stod her, er ført som forlovar i den originale klokkarboka frå Lyngen i 1827.",
       "src": [
         [
-          "Vigsel 1827, Lyngen: Jørgen Knudsen, brudgommens far Peder Olsen",
+          "Dåpen til Jørgen i Dverberg i 1802, 20. sundag etter treeining, s. 80–81",
+          "https://www.digitalarkivet.no/view/255/pd00000012114762"
+        ],
+        [
+          "Knut og Ingeborg på Sellevoll i 1801, huslyd 3",
+          "https://www.digitalarkivet.no/census/person/pf01058489000075"
+        ],
+        [
+          "Dåpen til Mette Cicelia i Dverberg i 1812, same foreldrepar på Sellevoll",
+          "https://www.digitalarkivet.no/view/255/pd00000012115372"
+        ],
+        [
+          "Jørgen Knudsen Gamst og Henrike Isaksdotter, vigsel i Lyngen 20. november 1827",
+          "https://www.digitalarkivet.no/view/327/pv00000010268329"
+        ],
+        [
+          "Klokkarboka for Lyngen, s. 372, nr. 2, kolonnen «Hvem Forloverne»",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrifta av klokkarboka med feil roller for forlovarane",
           "https://www.digitalarkivet.no/view/327/pv00000009887578"
+        ],
+        [
+          "Jørgen på Uren i 1865, fødd i Vesterålen",
+          "https://www.digitalarkivet.no/census/person/pf01038398001103"
+        ],
+        [
+          "Familien på Uren i 1875, fødestad «Tverberg Prgj.»",
+          "https://www.digitalarkivet.no/census/person/pf01052455004437"
         ]
       ],
       "deep": true
@@ -5381,11 +5537,11 @@
     "198": {
       "id": 198,
       "name": "Dorte Eriksdotter",
-      "life": "levde i 1809",
+      "life": "døypt 1762",
       "status": "documented",
-      "place": "Bergen ved dåpen til sonen",
+      "place": "Mjanger i Masfjorden og Bergen",
       "work": "",
-      "notes": "Mor til Erik Martinus Sjursen. I dåpsinnførsla i Korskyrkja står ho som «Dorte Erichsdtr» saman med Sjur Larsen Kalhovde. Ved konfirmasjonen i Lindås i 1824 er begge foreldra nemnde med same dåpsdato for sonen, 8. januar 1809.",
+      "notes": "Mor til Erik Martinus Sjursen. I dåpsinnførsla i Korskyrkja står ho som «Dorte Erichsdtr» saman med Sjur Larsen Kalhovde. Ved konfirmasjonen i Lindås i 1824 er begge foreldra nemnde med same dåpsdato for sonen, 8. januar 1809.\n\nI kyrkjeboka står ho som Dordi ved dåpen på Mjanger i 1762 og ved vigsla med Sjur Larsen Kalhovde i 1806. Ho er nemnd i skiftet etter mora på Mjanger.",
       "src": [
         [
           "Dåpen til Erich Martinus i Korskyrkja i Bergen, 8. januar 1809",
@@ -5402,6 +5558,34 @@
         [
           "Gravferda til Erik Martin Sjursen i Sandnes sokn, 5. mars 1895",
           "https://www.digitalarkivet.no/view/267/pg00000000787291"
+        ],
+        [
+          "Dåpen til Dordi, dotter av Erich Knudsen på Mjanger, i 1762",
+          "https://www.digitalarkivet.no/view/255/pd00000004218301"
+        ],
+        [
+          "Erich Knudsen Mjanger og Sygnie Bertelsdotter Hope, vigsel 2. juli 1758",
+          "https://www.digitalarkivet.no/view/327/pv00000000798579"
+        ],
+        [
+          "Skifteregisteret for Søgni Bertelsdotter på Mjanger",
+          "https://www.digitalarkivet.no/view/27/pa00000000007227"
+        ],
+        [
+          "Skiftet etter Sygni på Mjanger, Nordhordland 8b, fol. 589a",
+          "https://media.digitalarkivet.no/sk20081114720601"
+        ],
+        [
+          "Utlodninga til dottera Dordi, post 14 på fol. 590a",
+          "https://media.digitalarkivet.no/sk20081114720602"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Masfjordsoga, Mjanger, bruk 2, familie 3",
+          "https://www.masfjordsoga.no/gardsnummer-31-40/35-mjanger/bruk-2/"
         ]
       ],
       "deep": true
@@ -6161,6 +6345,426 @@
         ]
       ],
       "deep": true
+    },
+    "221": {
+      "id": 221,
+      "name": "Jon Johannesen Dvergsdal",
+      "life": "f. kring 1747, skifte 1832",
+      "place": "Dvergsdal, Jølster",
+      "work": "Gardbrukar",
+      "status": "documented",
+      "notes": "Far til Ingebor Johnsdatter. I 1801 budde Joen Johannesen, 54 år, og Janniche Nielsdatter på Dvergsdal med dottera Ingebor, 17 år. I skiftet etter Jon i 1832 er Ingebor ført som gift med Bendix på Hegrenes.",
+      "src": [
+        [
+          "Skiftet etter Jon Johannesen Dvergsdal i 1832, Sunnfjord 18, fol. 247b, arving nr. 4",
+          "https://media.digitalarkivet.no/sk20081127640250"
+        ],
+        [
+          "Skifteregisteret for Jon Johannesen Dvergsdal",
+          "https://www.digitalarkivet.no/view/27/pa00000000620129"
+        ],
+        [
+          "Vigsla til Jon Johansen Dvergsdal og Janikke Nilsdotter Sunde, 2. juli 1777",
+          "https://www.digitalarkivet.no/view/327/pv00000000527713"
+        ],
+        [
+          "Ingebor Joensdatter med foreldra på Dvergsdal i 1801, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01058403000972"
+        ],
+        [
+          "Dåpen til Anders på Dvergsdal, 2. juli 1807",
+          "https://www.digitalarkivet.no/view/255/pd00000012808376"
+        ],
+        [
+          "Dåpen til Marthe på Dvergsdal, 1. desember 1811",
+          "https://www.digitalarkivet.no/view/255/pd00000012808865"
+        ],
+        [
+          "Bendik og Ingebor på Hegrenes i 1825, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01051101000047"
+        ]
+      ],
+      "deep": true
+    },
+    "222": {
+      "id": 222,
+      "name": "Jannike Nilsdotter Sunde",
+      "life": "f. kring 1749",
+      "place": "Sunde og Dvergsdal, Jølster",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Ingebor Johnsdatter. Ved vigsla med Jon i 1777 kom Jannike frå Sunde. I 1801 er Ingebor ført som deira felles barn på Dvergsdal. Skiftet etter Jon nemner både enkja Janniche Nielsdatter og dottera Ingebor.",
+      "src": [
+        [
+          "Skiftet etter Jon Johannesen Dvergsdal i 1832, Sunnfjord 18, fol. 247b, arving nr. 4",
+          "https://media.digitalarkivet.no/sk20081127640250"
+        ],
+        [
+          "Skifteregisteret for Jon Johannesen Dvergsdal",
+          "https://www.digitalarkivet.no/view/27/pa00000000620129"
+        ],
+        [
+          "Vigsla til Jon Johansen Dvergsdal og Janikke Nilsdotter Sunde, 2. juli 1777",
+          "https://www.digitalarkivet.no/view/327/pv00000000527713"
+        ],
+        [
+          "Ingebor Joensdatter med foreldra på Dvergsdal i 1801, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01058403000972"
+        ],
+        [
+          "Dåpen til Anders på Dvergsdal, 2. juli 1807",
+          "https://www.digitalarkivet.no/view/255/pd00000012808376"
+        ],
+        [
+          "Dåpen til Marthe på Dvergsdal, 1. desember 1811",
+          "https://www.digitalarkivet.no/view/255/pd00000012808865"
+        ],
+        [
+          "Bendik og Ingebor på Hegrenes i 1825, huslyd 6",
+          "https://www.digitalarkivet.no/census/person/pf01051101000047"
+        ]
+      ],
+      "deep": true
+    },
+    "223": {
+      "id": 223,
+      "name": "Nils Danielsen Eikås",
+      "life": "f. kring 1743, skifte 1816",
+      "place": "Hegrenes og Eikås, Jølster",
+      "work": "Gardbrukar",
+      "status": "documented",
+      "notes": "Far til Daniel Nilsen. Ved vigsla i 1782 er Nils ført med gardsnamnet Hegrenes. I 1801 var han 58 år og gardbrukar på Eikås. Skiftet etter han nemner sonen Daniel Nielsen på Hegrenes.",
+      "src": [
+        [
+          "Skiftet etter Nils Danielsen Eikås i 1816, Sunnfjord 12a, fol. 177a",
+          "https://media.digitalarkivet.no/sk20081126700177"
+        ],
+        [
+          "Skifteregisteret for Nils Danielsen Eikås",
+          "https://www.digitalarkivet.no/view/27/pa00000000618548"
+        ],
+        [
+          "Vigsla til Nils Danielsen Hegrenes og Marte Sørensdotter Øvrebø, 16. juni 1782",
+          "https://www.digitalarkivet.no/view/327/pv00000000527865"
+        ],
+        [
+          "Familien på Eikås i 1801, huslyd 4",
+          "https://www.digitalarkivet.no/census/person/pf01058403000485"
+        ],
+        [
+          "Vigsla til Daniel Nilsen Eichaas og Anne Andersdotter i Ålhus, 2. desember 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000000528471"
+        ],
+        [
+          "Dåpen til Christi på Eikås i 1805",
+          "https://www.digitalarkivet.no/view/255/pd00000012741246"
+        ],
+        [
+          "Familien på Hegrenes i 1825, huslyd 7",
+          "https://www.digitalarkivet.no/census/person/pf01051101000053"
+        ],
+        [
+          "Skiftet etter Daniel Nilsen i 1831, Sunnfjord 18, fol. 242b",
+          "https://media.digitalarkivet.no/sk20081127640245"
+        ],
+        [
+          "Vigsla til Christi og Anders 31. mars 1834",
+          "https://www.digitalarkivet.no/view/327/pv00000009880972"
+        ]
+      ],
+      "deep": true
+    },
+    "224": {
+      "id": 224,
+      "name": "Marte Sørensdotter Øvrebø",
+      "life": "f. kring 1761",
+      "place": "Øvrebø og Eikås, Jølster",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Daniel Nilsen. Marte kom frå Øvrebø då ho gifte seg med Nils Danielsen i 1782. I 1801 budde dei på Eikås saman med Daniel, 16 år. I skiftet etter Nils i 1816 står Marte som enkje og Daniel på Hegrenes som son.",
+      "src": [
+        [
+          "Skiftet etter Nils Danielsen Eikås i 1816, Sunnfjord 12a, fol. 177a",
+          "https://media.digitalarkivet.no/sk20081126700177"
+        ],
+        [
+          "Skifteregisteret for Nils Danielsen Eikås",
+          "https://www.digitalarkivet.no/view/27/pa00000000618548"
+        ],
+        [
+          "Vigsla til Nils Danielsen Hegrenes og Marte Sørensdotter Øvrebø, 16. juni 1782",
+          "https://www.digitalarkivet.no/view/327/pv00000000527865"
+        ],
+        [
+          "Familien på Eikås i 1801, huslyd 4",
+          "https://www.digitalarkivet.no/census/person/pf01058403000485"
+        ],
+        [
+          "Vigsla til Daniel Nilsen Eichaas og Anne Andersdotter i Ålhus, 2. desember 1805",
+          "https://www.digitalarkivet.no/view/327/pv00000000528471"
+        ],
+        [
+          "Dåpen til Christi på Eikås i 1805",
+          "https://www.digitalarkivet.no/view/255/pd00000012741246"
+        ],
+        [
+          "Familien på Hegrenes i 1825, huslyd 7",
+          "https://www.digitalarkivet.no/census/person/pf01051101000053"
+        ],
+        [
+          "Skiftet etter Daniel Nilsen i 1831, Sunnfjord 18, fol. 242b",
+          "https://media.digitalarkivet.no/sk20081127640245"
+        ],
+        [
+          "Vigsla til Christi og Anders 31. mars 1834",
+          "https://www.digitalarkivet.no/view/327/pv00000009880972"
+        ]
+      ],
+      "deep": true
+    },
+    "225": {
+      "id": 225,
+      "name": "Lars Nilsen Kalhovde",
+      "life": "skifte 1791",
+      "place": "Kalhovda, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Sjur Larsen. I skiftet på Kalhovda i 1791 er Siur Larsen, 16 år, den tredje sonen på lista. Masfjordsoga knyter sonen til Dordi frå Mjanger. Ved vigsla deira i 1806 har han gardsnamnet Kalhovde.",
+      "src": [
+        [
+          "Skiftet etter Lars Nilsen på Kalhovda i 1791, Nordhordland 8b, fol. 593b",
+          "https://media.digitalarkivet.no/sk20081114720606"
+        ],
+        [
+          "Skifteregisteret for Lars Nilsen Kalhovde",
+          "https://www.digitalarkivet.no/view/27/pa00000000007231"
+        ],
+        [
+          "Enkja Marta Siursdotter Kalhovde og Lasse Johannesen, vigsel 4. november 1792",
+          "https://www.digitalarkivet.no/view/327/pv00000000610476"
+        ],
+        [
+          "Marta Siversdatter på Kalhovda i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058388002541"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Dåpen til Erich Martinus i Korskyrkja, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Masfjordsoga, Kalhovda, bruk 1, familie 8",
+          "https://www.masfjordsoga.no/gardsnummer-41-50/42-kalhovda/brukarar-bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "226": {
+      "id": 226,
+      "name": "Marta Sjursdotter Kalhovde",
+      "life": "levde i 1801",
+      "place": "Kalhovda, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Sjur Larsen. Skiftet etter Lars Nilsen nemner sonen Siur og gjev to førenamn på enkja, Martha eller Berithe. Ved vigsla med Lasse Johannesen i 1792 er ho kalla Marta Siursdotter Kalhovde. I 1801 står ho som Marta Siversdatter i sitt andre ekteskap på garden.",
+      "src": [
+        [
+          "Skiftet etter Lars Nilsen på Kalhovda i 1791, Nordhordland 8b, fol. 593b",
+          "https://media.digitalarkivet.no/sk20081114720606"
+        ],
+        [
+          "Skifteregisteret for Lars Nilsen Kalhovde",
+          "https://www.digitalarkivet.no/view/27/pa00000000007231"
+        ],
+        [
+          "Enkja Marta Siursdotter Kalhovde og Lasse Johannesen, vigsel 4. november 1792",
+          "https://www.digitalarkivet.no/view/327/pv00000000610476"
+        ],
+        [
+          "Marta Siversdatter på Kalhovda i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058388002541"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Dåpen til Erich Martinus i Korskyrkja, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Masfjordsoga, Kalhovda, bruk 1, familie 8",
+          "https://www.masfjordsoga.no/gardsnummer-41-50/42-kalhovda/brukarar-bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "227": {
+      "id": 227,
+      "name": "Erik Knutsen Mjanger",
+      "life": "levde i 1762",
+      "place": "Mjanger, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Dordi Eriksdotter. Erich Knudsen Mianger gifte seg med Sygnie Bertelsdotter Hope i 1758. Då Dordi vart døypt i 1762, er Erich Knudsen på Mjanger ført som far. Masfjordsoga knyter dottera til Sjur Larsen Kalhovde.",
+      "src": [
+        [
+          "Dåpen til Dordi, dotter av Erich Knudsen på Mjanger, i 1762",
+          "https://www.digitalarkivet.no/view/255/pd00000004218301"
+        ],
+        [
+          "Erich Knudsen Mjanger og Sygnie Bertelsdotter Hope, vigsel 2. juli 1758",
+          "https://www.digitalarkivet.no/view/327/pv00000000798579"
+        ],
+        [
+          "Skifteregisteret for Søgni Bertelsdotter på Mjanger",
+          "https://www.digitalarkivet.no/view/27/pa00000000007227"
+        ],
+        [
+          "Skiftet etter Sygni på Mjanger, Nordhordland 8b, fol. 589a",
+          "https://media.digitalarkivet.no/sk20081114720601"
+        ],
+        [
+          "Utlodninga til dottera Dordi, post 14 på fol. 590a",
+          "https://media.digitalarkivet.no/sk20081114720602"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Dåpen til Erich Martinus i Korskyrkja, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Masfjordsoga, Mjanger, bruk 2, familie 3",
+          "https://www.masfjordsoga.no/gardsnummer-31-40/35-mjanger/bruk-2/"
+        ]
+      ],
+      "deep": true
+    },
+    "228": {
+      "id": 228,
+      "name": "Sygni Bertelsdotter Hope",
+      "life": "skifte 1791",
+      "place": "Hope og Mjanger, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Dordi Eriksdotter. Ved vigsla med Erik Knutsen i 1758 er ho ført som Sygnie Bertelsdotter frå Hope. I skiftet etter henne på Mjanger får dottera Dordi Eriksdotter sin del av arven under post 14.",
+      "src": [
+        [
+          "Dåpen til Dordi, dotter av Erich Knudsen på Mjanger, i 1762",
+          "https://www.digitalarkivet.no/view/255/pd00000004218301"
+        ],
+        [
+          "Erich Knudsen Mjanger og Sygnie Bertelsdotter Hope, vigsel 2. juli 1758",
+          "https://www.digitalarkivet.no/view/327/pv00000000798579"
+        ],
+        [
+          "Skifteregisteret for Søgni Bertelsdotter på Mjanger",
+          "https://www.digitalarkivet.no/view/27/pa00000000007227"
+        ],
+        [
+          "Skiftet etter Sygni på Mjanger, Nordhordland 8b, fol. 589a",
+          "https://media.digitalarkivet.no/sk20081114720601"
+        ],
+        [
+          "Utlodninga til dottera Dordi, post 14 på fol. 590a",
+          "https://media.digitalarkivet.no/sk20081114720602"
+        ],
+        [
+          "Sjur Larsen Kalhovde og Dordi Eriksdotter Mjanger, vigsel 20. april 1806",
+          "https://www.digitalarkivet.no/view/327/pv00000000611526"
+        ],
+        [
+          "Dåpen til Erich Martinus i Korskyrkja, 8. januar 1809",
+          "https://www.digitalarkivet.no/view/255/pd00000009209692"
+        ],
+        [
+          "Masfjordsoga, Mjanger, bruk 2, familie 3",
+          "https://www.masfjordsoga.no/gardsnummer-31-40/35-mjanger/bruk-2/"
+        ]
+      ],
+      "deep": true
+    },
+    "229": {
+      "id": 229,
+      "name": "Daniel Hope",
+      "life": "levde i 1770",
+      "place": "Hope, Masfjorden",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Christi Danielsdotter. Dåpsinnførsla frå 1770 oppgjev førenamnet Daniel og garden Hope. Gardsnamnet og farsnamnet til Christi ved vigsla i 1800 og alderen i 1801 samsvarar med dåpen.\n\n## Uavklart farsnamn\nDaniel Andersen frå Nordre Sleire gifte seg med enkja Ingebor Monsdotter Hope i 1766. Det kan vere same Daniel. Dåpsinnførsla til Christi gjev korkje farsnamnet hans eller namnet på mora.",
+      "src": [
+        [
+          "Dåpen til Christi, dotter av Daniel på Hope, 15. sundag etter treeining i 1770",
+          "https://www.digitalarkivet.no/view/255/pd00000004283821"
+        ],
+        [
+          "Christi Danielsdotter Hoope og Ole Nielsen Store Sleire, vigsel 14. november 1800",
+          "https://www.digitalarkivet.no/view/327/pv00000000611155"
+        ],
+        [
+          "Ole og Kristi på Store Sleire i 1801, huslyd 3",
+          "https://www.digitalarkivet.no/census/person/pf01058388002602"
+        ],
+        [
+          "Dåpen til Johanna på Store Sleire, 4. mars 1810",
+          "https://www.digitalarkivet.no/view/255/pd00000007212094"
+        ],
+        [
+          "Mogleg spor etter faren, vigsla til Daniel Andersen og Ingebor Monsdotter i 1766",
+          "https://www.digitalarkivet.no/view/327/pv00000000147520"
+        ]
+      ],
+      "deep": true
+    },
+    "230": {
+      "id": 230,
+      "name": "Ingeborg Hansdotter Normand",
+      "life": "f. kring 1774",
+      "place": "Sellevoll, Dverberg i Vesterålen",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Jørgen Knudsen Gamst. I 1801 budde Ingeborg Hansdatter Normand, 27 år, og Knut Gamst på Sellevoll. Begge er namngjevne ved dåpen til Jørgen i Dverberg i 1802 og ved dåpen til Mette Cicelia i 1812.",
+      "src": [
+        [
+          "Dåpen til Jørgen i Dverberg i 1802, 20. sundag etter treeining, s. 80–81",
+          "https://www.digitalarkivet.no/view/255/pd00000012114762"
+        ],
+        [
+          "Knut og Ingeborg på Sellevoll i 1801, huslyd 3",
+          "https://www.digitalarkivet.no/census/person/pf01058489000075"
+        ],
+        [
+          "Dåpen til Mette Cicelia i Dverberg i 1812, same foreldrepar på Sellevoll",
+          "https://www.digitalarkivet.no/view/255/pd00000012115372"
+        ],
+        [
+          "Jørgen Knudsen Gamst og Henrike Isaksdotter, vigsel i Lyngen 20. november 1827",
+          "https://www.digitalarkivet.no/view/327/pv00000010268329"
+        ],
+        [
+          "Klokkarboka for Lyngen, s. 372, nr. 2, kolonnen «Hvem Forloverne»",
+          "https://goto.digitalarkivet.no/kb20070607610544"
+        ],
+        [
+          "Avskrifta av klokkarboka med feil roller for forlovarane",
+          "https://www.digitalarkivet.no/view/327/pv00000009887578"
+        ],
+        [
+          "Jørgen på Uren i 1865, fødd i Vesterålen",
+          "https://www.digitalarkivet.no/census/person/pf01038398001103"
+        ],
+        [
+          "Familien på Uren i 1875, fødestad «Tverberg Prgj.»",
+          "https://www.digitalarkivet.no/census/person/pf01052455004437"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -6487,7 +7091,11 @@
       ]
     },
     "90": {
-      "child": 52
+      "child": 52,
+      "parents": [
+        225,
+        226
+      ]
     },
     "91": {
       "child": 53,
@@ -6598,7 +7206,8 @@
     "108": {
       "child": 57,
       "parents": [
-        171
+        171,
+        230
       ]
     },
     "109": {
@@ -6663,7 +7272,11 @@
       ]
     },
     "120": {
-      "child": 37
+      "child": 37,
+      "parents": [
+        223,
+        224
+      ]
     },
     "121": {
       "child": 38,
@@ -6720,7 +7333,11 @@
       ]
     },
     "131": {
-      "child": 36
+      "child": 36,
+      "parents": [
+        221,
+        222
+      ]
     },
     "132": {
       "child": 111
@@ -6807,7 +7424,10 @@
       ]
     },
     "155": {
-      "child": 53
+      "child": 53,
+      "parents": [
+        229
+      ]
     },
     "156": {
       "child": 58,
@@ -6909,7 +7529,11 @@
       "child": 103
     },
     "198": {
-      "child": 52
+      "child": 52,
+      "parents": [
+        227,
+        228
+      ]
     },
     "199": {
       "child": 60
@@ -6986,6 +7610,39 @@
     },
     "220": {
       "child": 200
+    },
+    "171": {
+      "child": 108
+    },
+    "221": {
+      "child": 131
+    },
+    "222": {
+      "child": 131
+    },
+    "223": {
+      "child": 120
+    },
+    "224": {
+      "child": 120
+    },
+    "225": {
+      "child": 90
+    },
+    "226": {
+      "child": 90
+    },
+    "227": {
+      "child": 198
+    },
+    "228": {
+      "child": 198
+    },
+    "229": {
+      "child": 155
+    },
+    "230": {
+      "child": 108
     }
   },
   "generation7": {
@@ -7258,6 +7915,22 @@
         218,
         219,
         220
+      ]
+    },
+    {
+      "num": 8,
+      "label": "8. ledd · Dvergsdal, Eikås, Kalhovda, Mjanger, Hope og Sellevoll",
+      "ids": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
       ]
     }
   ],
