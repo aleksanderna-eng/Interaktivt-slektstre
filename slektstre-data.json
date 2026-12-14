@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 44,
+    "versjon": 45,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -913,11 +913,11 @@
     "25": {
       "id": 25,
       "name": "Rakel Rasmusdatter",
-      "life": "f. 1855; død 03.12.1900–01.12.1910",
+      "life": "f. 1855; d. 21.04.1904",
       "status": "documented",
       "place": "Lyngbø; Lille Damsgård",
       "work": "",
-      "notes": "Mor til Rasmus. I 1891 er ho ført som «Rakel Hansen født Olsen», men vigsla 1883 og teljinga 1900 fører patronymet Rasmusdatter. Olsen-forma er difor ei kjeldeavvikande registrering, ikkje dokumentasjon på eit anna opphav. Ho levde ved teljinga 3. desember 1900; Martinus var enkemann 1. desember 1910. Eksakt dødsdato er ikkje funnen.",
+      "notes": "Mor til Rasmus. I 1891 er ho ført som «Rakel Hansen født Olsen», men vigsla 1883 og teljinga 1900 fører patronymet Rasmusdatter. Olsen-forma er difor ei kjeldeavvikande registrering, ikkje dokumentasjon på eit anna opphav. Ho levde ved teljinga 3. desember 1900; Martinus var enkemann 1. desember 1910.\n\nDød 21. april 1904 og gravlagd 27. april. Ført som «Rakel Hansen Nygaard, tømmermands hustru», fødd 1855 på Lyngbø, busett på Store Damsgård, med Martinus Nygaard, skipstømmermann, som pårørande.",
       "src": [
         [
           "Vigsel 1883: Martinus Olai Hansen og Rakel Rasmusdatter",
@@ -934,6 +934,10 @@
         [
           "Folketeljinga 1910: Martinus Olai Hansen, enkemann og skipstømmermann/snikkar",
           "https://www.digitalarkivet.no/census/person/pf01036692008383"
+        ],
+        [
+          "Gravferd 1904: Rakel Hansen Nygaard",
+          "https://www.digitalarkivet.no/view/267/pg00000001765144"
         ]
       ]
     },
@@ -1710,11 +1714,11 @@
     "48": {
       "id": 48,
       "name": "Hans Hansen Nygård",
-      "life": "f. 01.03.1822; levde 1875",
+      "life": "f. 01.03.1822 – d. 24.06.1897",
       "status": "documented",
       "place": "Fødd på Nygård i Laksevåg; seinare Lille Damsgård",
-      "work": "Tømmermann og huseigar",
-      "notes": "Far til Martinus Olai. Dåpen fører foreldra Hans Andreasen og Marthe Olsdatter på Nygård. Ved vigsla i 1845 var Hans tømmermann og oppgitt som fødd på Nygård. I 1875 står han som Hans Hansen Nygård, huseigar og tømmermann på Lille Damsgård. Nygård var ein eigen navnegard i Laksevåg, no gnr. 149. Dette er opphavet til slektsnamnet Nygaard i etterkomarlinja; det er ikkje belegg for at sonen Martinus eigde eller dreiv Nygård-garden.",
+      "work": "Tømmermann, tømmermeister med lærlingar (1875), skipstømmermann (1897), huseigar",
+      "notes": "Far til Martinus Olai. Dåpen fører foreldra Hans Andreasen og Marthe Olsdatter på Nygård. Ved vigsla 15. juni 1845 var Hans tømmermann og oppgitt som fødd på Nygård. Nygård var ein eigen navnegard i Laksevåg, no gnr. 149. Dette er opphavet til slektsnamnet Nygaard i etterkomarlinja; det er ikkje belegg for at sonen Martinus eigde eller dreiv Nygård-garden.\n\n## Familien på Lille Damsgård\nI 1865 var Lille Damsgård ført under Fjell prestegjeld. Hans var 44 år og tømmermann. Marthe var 54 år. Dei budde saman med borna Ingeborg M. (18), Oline H. (16), Hans (15), Inger (12) og Martin O. (10). To tømmermenn losjerte hjå dei.\n\nI 1875 var Hans huseigar og tømmermann på Lille Damsgård. Tre tømmermannslærlingar losjerte hjå han. Sonen Hans Martin og kona Malene Olsen budde i same hus. I 1891 budde Hans saman med Marthe og dottera Oline Hansine.\n\n## Born\nHans Olai vart døypt 16. august 1846 og gravlagd 4. oktober same året. Ingeborg M. var fødd kring 1847. Dåpen hennar er ikkje funnen. Oline Hansine vart døypt 21. juli 1850, Hans Martin 8. januar 1852, Inger 9. april 1854 og Marthinus Olai 1. juni 1856.\n\n## Død og gravferd\nHans døydde 24. juni 1897 og vart gravlagd 30. juni i Laksevåg. Han er ført som «Gift Skibstømmermand Hans Hansen Nygaard», fødd i 1822 på Nygaard og busett på Lille Damsgård.",
       "src": [
         [
           "Dåp 1822: Hans, son av Hans Andreasen og Marthe Olsdatter på Nygaard",
@@ -1731,17 +1735,53 @@
         [
           "Bergen byleksikon: Nygård var ein eigen navnegard i Laksevåg, no gnr. 149",
           "https://www.bergenbyarkiv.no/bergenbyleksikon/arkiv/14357440"
+        ],
+        [
+          "Gravferd 1897: Hans Hanssen Nygaard, skipstømmermann, Lille Damsgård",
+          "https://www.digitalarkivet.no/view/267/pg00000004451107"
+        ],
+        [
+          "Folketeljinga 1865: Hans Hansen, tømmermann, Lille Damsgård",
+          "https://www.digitalarkivet.no/census/person/pf01038240006770"
+        ],
+        [
+          "Folketeljinga 1875: hushaldet på Lille Damsgård",
+          "https://www.digitalarkivet.no/census/rural-residence/bf01052284003088"
+        ],
+        [
+          "Folketeljinga 1891: Hans Hansen Nygaard og Marte Olsdatter",
+          "https://www.digitalarkivet.no/census/rural-residence/bf01052982000052"
+        ],
+        [
+          "Dåp 1846: Hans Olai",
+          "https://www.digitalarkivet.no/view/255/pd00000005162818"
+        ],
+        [
+          "Gravferd 1846: Hans Olai",
+          "https://www.digitalarkivet.no/view/267/pg00000006793169"
+        ],
+        [
+          "Dåp 1850: Oline Hansine",
+          "https://www.digitalarkivet.no/view/255/pd00000005165270"
+        ],
+        [
+          "Dåp 1852: Hans Martin",
+          "https://www.digitalarkivet.no/view/255/pd00000005166939"
+        ],
+        [
+          "Dåp 1854: Inger",
+          "https://www.digitalarkivet.no/view/255/pd00000001067055"
         ]
       ]
     },
     "49": {
       "id": 49,
       "name": "Marthe Olsdatter",
-      "life": "f. ca. 1812; levde 1875",
+      "life": "f. ca. 1812; levde 1891",
       "status": "documented",
       "place": "Fødd på Øvre Fyllingen i Fana; Nygård ved vigsla; seinare Lille Damsgård",
       "work": "",
-      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård.",
+      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård. I folketeljinga i 1891 er ho ført som 81 år gammal, fødd i 1810 i Fana. Dødsdatoen er ikkje funnen.",
       "src": [
         [
           "Vigsel 1845: Hans Hansen frå Nygaard og Marte Olsdatter frå Øvre Fyllingen",
@@ -1754,6 +1794,10 @@
         [
           "Dåp 1856: Martinus Olai, son av Hans Hansen og Marthe Olsdatter",
           "https://www.digitalarkivet.no/view/255/pd00000001069441"
+        ],
+        [
+          "Folketeljinga 1891: Hans Hansen Nygaard og Marte Olsdatter",
+          "https://www.digitalarkivet.no/census/rural-residence/bf01052982000052"
         ]
       ]
     },
@@ -5273,15 +5317,27 @@
     "183": {
       "id": 183,
       "name": "Fredrik Arild",
-      "life": "f. ca. 1761",
+      "life": "d. 25.12.1759 – død 28.12.1831",
       "status": "documented",
-      "place": "Finnkroken på Reinøya, Tromsø",
+      "place": "Fødd i Stakkvik på Reinøya (Karlsøy); seinare festebonde i Finnkroken på Reinøya, Tromsø",
       "work": "Festebonde og fiskar",
-      "notes": "Far til Adrian Fredriksen. I folketeljinga 1801 for Finnkroken er han ført som «Fridric Arild», 40 år, festebonde og fiskar, saman med kona Elen Elisabeth Heggelund. Adrian, 13 år, står uttrykkeleg som «fælles børn af dette ægteskab».",
+      "notes": "Far til Adrian Fredriksen. Fredrik vart døypt 1. juledag (25. desember) 1759 i Karlsøy som «Friderich Arild». Faren er ført som «Hans Henrich Ols:» i Stakkvik og mora som «Else Maria Arild». Mellom fadrane var Elen Cathrina Hegelund og Inger Mortensdatter Hegelund. Det alfabetiske dåpsregisteret fremst i boka fører han som «Friderich Arild, Hans Henrich Olsens barn, Stackvig» og viser til side 175.\n\nI folketeljinga 1801 for Finnkroken er han ført som «Fridric Arild», 40 år, festebonde og fiskar, saman med kona Elen Elisabeth Heggelund. Adrian, 13 år, står uttrykkeleg som «fælles børn af dette ægteskab».\n\n## Død og gravferd\nFredrik døydde 28. desember 1831 og vart gravlagd 3. januar 1832. Bustaden er oppgjeven som «Finkrogen». Alderen ved gravferda, 68 år, svarar til eit fødselsår kring 1764. Det strir mot dåpen i 1759. Dåpsinnførsla er lagd til grunn.",
       "src": [
         [
           "Folketeljinga 1801, Finnkroken: Fridric Arild (40) og Elen Elisabeth Heggelund (39), med sonen Adrian Falch (13)",
           "https://www.digitalarkivet.no/census/person/pf01058491003076"
+        ],
+        [
+          "Dåp 1759: Friderich Arild, son av Hans Henrich Olsen og Else Maria Arild, Stakkvik, s. 175",
+          "https://www.digitalarkivet.no/kb20070607630037"
+        ],
+        [
+          "Folketeljinga 1801: Fridric Arild, festebonde og fiskar i Finnkroken",
+          "https://www.digitalarkivet.no/census/person/pf01058491003073"
+        ],
+        [
+          "Gravferd 1832: Fredrik Arild, død 28. desember 1831 i Finnkroken",
+          "https://www.digitalarkivet.no/view/267/pg00000006651803"
         ]
       ],
       "deep": true
@@ -6765,6 +6821,46 @@
         ]
       ],
       "deep": true
+    },
+    "231": {
+      "id": 231,
+      "name": "Hans Henrich Olsen Bugge",
+      "life": "vigd 1747",
+      "place": "Stakkvik på Reinøya, Karlsøy",
+      "work": "",
+      "status": "documented",
+      "notes": "Vigd på allehelgensdag (1. november) 1747 i Karlsøy kyrkje til Else Maria Arild. Kyrkjeboka fører han som «Hans Henric Bugge». Trulovinga var 20. søndag etter trinitatis same året. I dåpen til sonen Friderich 25.12.1759 står han som «Hans Henrich Ols:» i Stakkvik.",
+      "src": [
+        [
+          "Vigsel 1747: Hans Henric Bugge og Else Maria Arild, Karlsøy, s. 85",
+          "https://www.digitalarkivet.no/kb20070607620685"
+        ],
+        [
+          "Dåp 1759: Friderich Arild, son av Hans Henrich Olsen og Else Maria Arild, Stakkvik, s. 175",
+          "https://www.digitalarkivet.no/kb20070607630037"
+        ]
+      ],
+      "deep": true
+    },
+    "232": {
+      "id": 232,
+      "name": "Else Maria Arild",
+      "life": "vigd 1747",
+      "place": "Stakkvik på Reinøya, Karlsøy",
+      "work": "",
+      "status": "documented",
+      "notes": "Vigd til Hans Henrich Bugge 1. november 1747 i Karlsøy. Ført som mor, «Else Maria Arild», i dåpen til Friderich 25.12.1759.",
+      "src": [
+        [
+          "Vigsel 1747: Hans Henric Bugge og Else Maria Arild, Karlsøy, s. 85",
+          "https://www.digitalarkivet.no/kb20070607620685"
+        ],
+        [
+          "Dåp 1759: Friderich Arild, son av Hans Henrich Olsen og Else Maria Arild, Stakkvik, s. 175",
+          "https://www.digitalarkivet.no/kb20070607630037"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -7484,7 +7580,11 @@
       "child": 156
     },
     "183": {
-      "child": 158
+      "child": 158,
+      "parents": [
+        231,
+        232
+      ]
     },
     "184": {
       "child": 158
@@ -7643,6 +7743,12 @@
     },
     "230": {
       "child": 108
+    },
+    "231": {
+      "child": 183
+    },
+    "232": {
+      "child": 183
     }
   },
   "generation7": {
@@ -7931,6 +8037,14 @@
         228,
         229,
         230
+      ]
+    },
+    {
+      "num": 9,
+      "label": "9. ledd · Stakkvik på Reinøya",
+      "ids": [
+        231,
+        232
       ]
     }
   ],

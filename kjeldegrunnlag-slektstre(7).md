@@ -300,3 +300,27 @@ Larine Klemetsdotter og Klemet Andersson Hauge (versjon 32)
 Vidare frå Fjaler: gards- og ættesoge, bind III: Larine Klemetsdotter (person 86, kona til Jens Iversen og mor til Klemet) var dotter til Klemet Andersson Hauge, gift med Jens i 1811, og døydde i 1849, 64 år gammal (fødd kring 1785).
 Dette gir to ting: Larine sitt kort er fylt ut med fødeår, dødsår og opphav, og faren Klemet Andersson Hauge er lagt inn som ny ane (plass 130), gul (sannsynleg), på grunnlag av bygdeboka. Mora til Larine (plass 131) står framleis open. Namnevalet er verdt å merke seg: dottersonen Klemet Jensen (f. 1819) fekk truleg namnet etter morfaren Klemet Andersson — eit vanleg oppkallingsmønster som støttar koplinga.
 Ledd 8 er etter dette 29 fylte: 22 grøne og 7 gule.
+
+Nytt, versjon 45 (14. desember 2026): foreldra til Fredrik Arild
+
+Hans Henrich Olsen Bugge (person 231) og Else Maria Arild (person 232) frå Stakkvik på Reinøya er lagde inn som foreldra til Fredrik Arild (person 183) i niande ledd. Dei vart trulova 20. søndag etter trinitatis og [vigde i Karlsøy kyrkje på allehelgensdag 1. november 1747 (s. 85)](https://www.digitalarkivet.no/kb20070607620685). Brudgomen står som «Hans Henric Bugge».
+
+Ved [dåpen i Karlsøy 1. juledag 1759 (s. 175)](https://www.digitalarkivet.no/kb20070607630037) er «Friderich Arild» ført som son av «Hans Henrich Ols:» i Stakkvik og «Else Maria Arild». Elen Cathrina Hegelund og Inger Mortensdatter Hegelund var mellom fadrane. Det alfabetiske dåpsregisteret fremst i boka viser til side 175 med innførsla «Friderich Arild, Hans Henrich Olsens barn, Stackvig».
+
+I [folketeljinga i 1801](https://www.digitalarkivet.no/census/person/pf01058491003073) var Fredrik 40 år, festebonde og fiskar i Finnkroken på Reinøya. Han døydde 28. desember 1831 og vart [gravlagd 3. januar 1832](https://www.digitalarkivet.no/view/267/pg00000006651803). Bustaden er ført som «Finkrogen». Dødsalderen på 68 år svarar til eit fødselsår kring 1764 og strir mot dåpen frå 1759. Dåpsinnførsla er lagd til grunn.
+
+**Opne spor.** Erik Berntsen (vestraat.net) er sekundærkjelde for opplysningane om ein mogleg dåp for Hans Henrich i Brønnøy i 1724, død i 1797, yrket skippar og Rosing-/Tilrem-linja bakover. Opplysningane om Christen Thomassen Arild og Kirsten Holgersdatter som moglege foreldre til Else Maria byggjer òg på sekundærkjelder. Vigsla til Fredrik og Elen Elisabeth Heggelund 15. juli 1787 er ikkje kontrollert. Ho ligg truleg i kyrkjeboka for Tromsø 1779–1796.
+
+Nytt, versjon 45 (14. desember 2026)
+
+Hans Hansen Nygård (person 48), fødd 1. mars 1822 på Nygård, og Marthe Olsdatter (person 49) [gifte seg 15. juni 1845](https://www.digitalarkivet.no/view/327/pv00000000045657). I [folketeljinga i 1865](https://www.digitalarkivet.no/census/person/pf01038240006770) er Lille Damsgård ført under Fjell prestegjeld. Hans var tømmermann og 44 år, Marthe var 54. Dei budde med Ingeborg M. (18), Oline H. (16), Hans (15), Inger (12) og Martin O. (10) og to losjerande tømmermenn.
+
+[Hans Olai vart døypt 16. august 1846](https://www.digitalarkivet.no/view/255/pd00000005162818) og [gravlagd 4. oktober same året](https://www.digitalarkivet.no/view/267/pg00000006793169). Dåpen til Ingeborg M., fødd kring 1847, er ikkje funnen. [Oline Hansine vart døypt 21. juli 1850](https://www.digitalarkivet.no/view/255/pd00000005165270), [Hans Martin 8. januar 1852](https://www.digitalarkivet.no/view/255/pd00000005166939), [Inger 9. april 1854](https://www.digitalarkivet.no/view/255/pd00000001067055) og [Marthinus Olai 1. juni 1856](https://www.digitalarkivet.no/view/255/pd00000001069441).
+
+I [1875](https://www.digitalarkivet.no/census/rural-residence/bf01052284003088) var Hans huseigar og tømmermann. Tre tømmermannslærlingar losjerte hjå han. Sonen Hans Martin og kona Malene Olsen budde i same hus. I [1891](https://www.digitalarkivet.no/census/rural-residence/bf01052982000052) budde Hans saman med Marthe og dottera Oline Hansine. Teljinga oppgjev at Marthe var 81 år og fødd i 1810 i Fana. Dødsdatoen hennar er ikkje funnen.
+
+Hans døydde 24. juni 1897 og vart [gravlagd 30. juni i Laksevåg](https://www.digitalarkivet.no/view/267/pg00000004451107). Han er ført som «Gift Skibstømmermand Hans Hansen Nygaard», fødd i 1822 på Nygaard og busett på Lille Damsgård.
+
+Rakel Rasmusdatter (person 25) døydde 21. april 1904 og vart [gravlagd 27. april](https://www.digitalarkivet.no/view/267/pg00000001765144). Ho er ført som «Rakel Hansen Nygaard, tømmermands hustru», fødd i 1855 på Lyngbø og busett på Store Damsgård. Skipstømmermann Martinus Nygaard er oppgjeven som pårørande.
+
+**Opne spor.** Fadrane Pernille Olsdatter og Rasmus Olsen frå Fyllingen i 1846 var truleg sysken av Marthe. Identiteten deira kan undersøkjast vidare som eit spor til foreldra hennar. Ein Hans Andreassen, fødd kring 1787 og konfirmert i 1802 frå Hetlevik i Askøy, er eit mogleg spor etter far til Hans (person 149). Sambandet er ikkje stadfesta. Dødsårsaka i gravferdsinnførsla frå 1897 er ikkje sikkert lesen.
