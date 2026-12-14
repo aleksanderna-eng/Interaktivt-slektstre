@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 48,
+    "versjon": 49,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -3541,12 +3541,12 @@
     },
     "110": {
       "id": 110,
-      "name": "Ole Sørensen Oksebås",
-      "life": "levde i 1822",
+      "name": "Ole Andreas Sørensen Oksebås",
+      "life": "f. kring 1791, gravlagd 05.06.1855",
       "status": "documented",
-      "place": "Oksebås, Borgund",
-      "work": "Plassmann",
-      "notes": "Far til Karoline Olsdotter. Ved dåpen hennar i 1822 er han ført som «Ole Sørens.» på «Oxebaas». Konfirmasjonen i 1838 gjev det fulle namnet Ole Sørensen og nemner kona Ragnhild Jetmundsdotter. Begge vigslene til Karoline i ministerialbøkene stadfestar farsnamnet.\n\n## Retting\nNamnet Ole Olsen i den tidlegare versjonen av treet kom frå avskrifta av klokkarboka for vigsla i 1862.",
+      "place": "Jogård, Ålesund, Skarbøvik og Oksebås, Borgund",
+      "work": "Los og plassmann",
+      "notes": "Far til Karoline Olsdotter. Ved dåpen hennar i 1822 er han ført som «Ole Sørens.» på «Oxebaas». Konfirmasjonen i 1838 gjev det fulle namnet Ole Sørensen og nemner kona Ragnhild Jetmundsdotter. Begge vigslene til Karoline i ministerialbøkene stadfestar farsnamnet.\n\n## Retting\nNamnet Ole Olsen i den tidlegare versjonen av treet kom frå avskrifta av klokkarboka for vigsla i 1862.\n\n## Frå Skarbøvik til Oksebås\nOle Andreas vart døypt i Borgund i 1791. Broren Knud sin dåp i 1794 knyter familien til Skarbøvik. I 1801 står Ole og Knud som søner til Søren Olesen og Inger Knudsdatter i Ålesund. Losen Ole Andreas Sørens. Skarbøen gifte seg med Ragnilde Jetmundsdotter Haram 2. januar 1820. Ved gravferda i 1855 står det «Ole Sørens. Skarbøvig», los på Oxebaas. Alderen ved gravferda peikar mot 1789, medan dåpen, teljinga og vigsla peikar mot 1791.",
       "src": [
         [
           "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
@@ -3571,6 +3571,30 @@
         [
           "Avvikande avskrift av klokkarboka for Borgund, side 161, nr. 40",
           "https://www.digitalarkivet.no/view/327/pv00000007413694"
+        ],
+        [
+          "Søren Olsen Hatlestad og Inger Knudsdtr. Blindem, trulova 12. juni 1791 i Borgund",
+          "https://www.digitalarkivet.no/view/327/pv00000010145554"
+        ],
+        [
+          "Ole Andreas, son til Søren Ols. Jogård, Borgund 1791 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000002926127"
+        ],
+        [
+          "Knud, son til Søren Ols. Skarbøvig, Borgund 1794 nr. 58",
+          "https://www.digitalarkivet.no/view/255/pd00000002926709"
+        ],
+        [
+          "Ole og Knud med begge foreldra i Aalesund i 1801, huslyd 22",
+          "https://www.digitalarkivet.no/census/person/pf01058419002137"
+        ],
+        [
+          "Losen Ole Andreas Sørens. Skarbøen og Ragnilde Jetmundsd. Haram, Roald 2. januar 1820",
+          "https://www.digitalarkivet.no/view/327/pv00000009363155"
+        ],
+        [
+          "Losen Ole Sørens. Skarbøvig på Oxebaas, gravlagd 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
         ]
       ],
       "deep": true
@@ -3830,11 +3854,11 @@
     "117": {
       "id": 117,
       "name": "Johanne Margrethe Haagensdatter",
-      "life": "levde 1836",
+      "life": "døypt 24.04.1808, levde i 1848",
       "status": "documented",
-      "place": "Vågnes, Tromsø",
+      "place": "Reinen og Vågnes, Tromsø",
       "work": "",
-      "notes": "Ved dåpen til Morten Olai 17. juli 1836 står Andreas Jacobsen og Johanne Margrethe Haagensdatter på Vågnes som foreldre. Både ministerialboka og klokkarboka har Margrethe. Vigsla til Morten i 1858 stadfestar tilknytinga til Vågnes og namnet på faren.\n\nI vigselsregisteret frå 1830 og i ei seinare slektsoversikt står mellomnamnet Maria. Her følgjer me dei to innførslene ved dåpen til sonen. Årsaka til namneskilnaden er uviss.",
+      "notes": "Ved dåpen til Morten Olai 17. juli 1836 står Andreas Jacobsen og Johanne Margrethe Haagensdatter på Vågnes som foreldre. Både ministerialboka og klokkarboka har Margrethe. Vigsla til Morten i 1858 stadfestar tilknytinga til Vågnes og namnet på faren.\n\n## Maria, Marie og Margrethe\nJohanna Maria var tre veker gammal då ho vart døypt 24. april 1808. Foreldra var Haagen Larsen på Reinen og Karen Andreasdotter. Brura ved vigsla med Andreas Jacobsen på Vågnes 17. oktober 1830 er ført som Johanna Maria, 23 år. Etternamnet er skrive «Hangersd» i avskrifta, men kan lesast som Haagensd. i originalen.\n\nVed dåpane i 1833 og 1838 står Johanna eller Johanne Haagensdotter utan mellomnamn. Ved dåpane til Andrea Nicoline Petrine i 1846 og Karen Pauline i 1848 heiter ho Johanne Marie. Ektemannen og garden er dei same. Kva som ligg bak namneforma Margrethe i 1836, er uvisst.",
       "src": [
         [
           "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
@@ -3855,6 +3879,42 @@
         [
           "Familieoversikt: Andreas Jacobsen og Johanne Maria Haagensdatter med sonen Morten Olai, fødd 30. mai 1836 på Vågnes",
           "https://hahne.no/tng/familygroup.php?familyID=F9380&tree=ah1"
+        ],
+        [
+          "Haagen Larsen og Karen Andreasdotter, Tromsø 15. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Haagen og Karen på Storstennæs i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058491000473"
+        ],
+        [
+          "Johanna Maria, døypt 24. april 1808 i Tromsø, s. 177 nr. 136",
+          "https://www.digitalarkivet.no/view/255/pd00000012373186"
+        ],
+        [
+          "Karen Andreasdotter, gravlagd 4. februar 1810, Haagen Larsen som pårørande",
+          "https://www.digitalarkivet.no/view/267/pg00000000070760"
+        ],
+        [
+          "Andreas Jacobsen og Johanna Maria, vigsel 17. oktober 1830, s. 432 nr. 29",
+          "https://www.digitalarkivet.no/kb20070606660468"
+        ],
+        [
+          "Herman Ismael på Vågnes, dåp 14. april 1833",
+          "https://www.digitalarkivet.no/view/255/pd00000040342087"
+        ],
+        [
+          "Johanne Haagensdotter på Vågnes, dåp 4. juni 1838",
+          "https://www.digitalarkivet.no/view/255/pd00000039635200"
+        ],
+        [
+          "Andrea Nicoline Petrine, dåp 13. september 1846, mora Johanne Marie på Vågnes",
+          "https://www.digitalarkivet.no/view/255/pd00000029804370"
+        ],
+        [
+          "Karen Pauline, dåp 7. mai 1848, Andreas Jacobsen på Vaagnæs og Johanne Marie Haagensdotter",
+          "https://www.digitalarkivet.no/view/255/pd00000033820305"
         ]
       ],
       "deep": true
@@ -4008,13 +4068,45 @@
       "name": "Johannes Johannessen Veiteberg",
       "life": "f. ca. 1773",
       "status": "documented",
-      "place": "Veiteberg, Jølster",
+      "place": "Fonn og Veiteberg, Jølster",
       "work": "Gardmann",
-      "notes": "Far til Kristi Johannesdatter Hus. Folketeljinga 1825 viser den ti år gamle Christi Johannesdatter som barn i hushald nr. 5 på Veiteberg. Johannes Johannessen, 52 år, står som mann og Anne Rasmusdatter som kone i same hushald.",
+      "notes": "Far til Kristi Johannesdatter Hus. Folketeljinga 1825 viser den ti år gamle Christi Johannesdatter som barn i hushald nr. 5 på Veiteberg. Johannes Johannessen, 52 år, står som mann og Anne Rasmusdatter som kone i same hushald.\n\n## Frå Fonn til Veiteberg\nSkiftet etter Anne Johannesdotter på Fond i 1792 nemner Johannes som son til henne og Johannes Mattisen. Den to år gamle Johannes i farens andre ekteskap i 1801 er for ung til å vere soldaten på Fond som fekk dottera Cathrine med Anne Rasmusdotter Weteberg i 1808. Ved vigsla i Helgheim 1. januar 1810 er dei førte med same gardsnamn. I 1835 budde dei framleis på Veiteberg med dottera Christie. Alderen til Johannes var oppgjeven til 52 år i 1825 og 61 år i 1835.",
       "src": [
         [
           "Folketeljinga 1825: Johannes Johannessen, Anne Rasmusdatter og dottera Christi på Veiteberg",
           "https://www.digitalarkivet.no/census/person/pf01051101001986"
+        ],
+        [
+          "Johannes Mattisen og Anna Johannesdotter, begge på Fonn, vigde 28. juni 1774",
+          "https://www.digitalarkivet.no/view/327/pv00000000527625"
+        ],
+        [
+          "Skiftet etter Anne Johannesdotter på Fond, Sunnfjord A 15, fol. 257b, andre spalta",
+          "https://media.digitalarkivet.no/sk20081127620261"
+        ],
+        [
+          "Johannes Mattisen Fond og Nicolaia Hansdotter, vigde 24. november 1793",
+          "https://www.digitalarkivet.no/view/327/pv00000000528191"
+        ],
+        [
+          "Fond i 1801, huslyd 4, Johannes Matthisen i andre ekteskapet",
+          "https://www.digitalarkivet.no/census/person/pf01058403001361"
+        ],
+        [
+          "Cathrine, døypt 18. april 1808, foreldra på Fond og Weteberg",
+          "https://www.digitalarkivet.no/view/255/pd00000012808482"
+        ],
+        [
+          "Soldaten Johannes Joh. Fond og Anne Rasmusdotter Weteberg, Helgheim 1. januar 1810",
+          "https://www.digitalarkivet.no/view/327/pv00000000528821"
+        ],
+        [
+          "Johannes Johannessen med familien på Veiteberg i 1825",
+          "https://www.digitalarkivet.no/census/person/pf01051101001982"
+        ],
+        [
+          "Johannes, Ane og dottera Christie på Vedeberg i 1835",
+          "https://www.digitalarkivet.no/census/person/pf01065688001210"
         ]
       ],
       "deep": true
@@ -4650,7 +4742,7 @@
       "status": "documented",
       "place": "Frøset, Lindås",
       "work": "Bygselmann",
-      "notes": "Folketeljinga i 1801 fører Brita Nilsdatter, eitt år, som dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Då ho gifta seg i 1834, vart faren ført som Niels Frøisæt. Masfjordsoga fører Brita som dotter deira, fødd 1800, og oppgjev Nils Jonson frå Store Sleire som ektemann.\n\n## Opphav\nNiels vart døypt 1. februar 1752 med Hans på Frøyset som far. I skiftet etter Hans Endresen i 1783 er Niels Hansen son nummer to. Same året gifta Nils seg med Sygnie Iversdotter frå Litle Sleire.",
+      "notes": "Folketeljinga i 1801 fører Brita Nilsdatter, eitt år, som dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Då ho gifta seg i 1834, vart faren ført som Niels Frøisæt. Masfjordsoga fører Brita som dotter deira, fødd 1800, og oppgjev Nils Jonson frå Store Sleire som ektemann.\n\n## Opphav\nNiels vart døypt 1. februar 1752 med Hans på Frøyset som far. I skiftet etter Hans Endresen i 1783 er Niels Hansen son nummer to. Same året gifta Nils seg med Sygnie Iversdotter frå Litle Sleire.\n\nKona til Hans på Frøyset vart gravlagd jonsok 1750. Masfjordsoga tidfestar det nye giftarmålet med Marta Jørgensdotter til 1751. Skiftet i 1783 nemner både Marta og Nils.",
       "src": [
         [
           "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
@@ -4691,6 +4783,18 @@
         [
           "Nils Hansen og Sygnie Iversdatter, vigsel 6. juli 1783",
           "https://www.digitalarkivet.no/view/327/pv00000000148468"
+        ],
+        [
+          "Kona til Hans Frøsætter, gravlagd jonsok 1750 i Sandnes sokn",
+          "https://www.digitalarkivet.no/view/267/pg00000000963858"
+        ],
+        [
+          "Sonen til Hans Frøsætter, 7½ år, gravlagd same dagen",
+          "https://www.digitalarkivet.no/view/267/pg00000000963860"
+        ],
+        [
+          "Lindås A 3, s. 16, Sandnes 1750, «Festo Johan: Baptistæ»",
+          "https://nye.digitalarkivet.no/source/11573/parish/fa781c64-0392-4963-955e-0a9ba56945df"
         ]
       ],
       "deep": true
@@ -4826,15 +4930,31 @@
     "157": {
       "id": 157,
       "name": "Margrethe Jacobsdotter",
-      "life": "datoar ukjende",
+      "life": "f. 16.04.1792",
       "status": "documented",
-      "place": "Vågnes i Tromsøysund",
+      "place": "Jøvik, Snarby og Vågnes, Tromsø",
       "work": "",
-      "notes": "Mor til Jacob Helmer Hansen. Namngjeven direkte saman med Hans Peder Andersen i dåpen til Jacob Helmer 17. oktober 1819 på Vågnes.",
+      "notes": "Mor til Jacob Helmer Hansen. Namngjeven direkte saman med Hans Peder Andersen i dåpen til Jacob Helmer 17. oktober 1819 på Vågnes.\n\n## Frå Jøvik til Vågnes\nVed dåpen 6. mai 1792 står Jacob Pedersen i Jøvik som far. I 1801 er Margrete på ni år ført som dotter til Jacob Pedersen og Hinrica Olsdatter på Snarby. Gardsnamnet kjem att då «Margarethe Jacobsdtr. Giøevigen» gifte seg med Hans Peder Anderssen 3. november 1811.",
       "src": [
         [
           "Dåp 1819: Jacob Helmer Hansen, son av Hans Peder Andersen og Margrethe Jacobsdotter på Vågnes",
           "https://www.digitalarkivet.no/view/255/pd00000044318253"
+        ],
+        [
+          "Jacob Pedersen og Henricha Olsdotter, vigsel i Tromsø 3. oktober 1790",
+          "https://www.digitalarkivet.no/kb20070606650151"
+        ],
+        [
+          "Margrethe, dotter til Jacob Pedersen i Jøvik, Tromsø 6. mai 1792, s. 36",
+          "https://www.digitalarkivet.no/kb20070606650175"
+        ],
+        [
+          "Margrete Jacobsdatter, 9 år, huslyd 6 på Snarbye i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491000264"
+        ],
+        [
+          "Margarethe Jacobsdtr. Giøevigen og Hans Peder Anderss., vigde 3. november 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000002518166"
         ]
       ],
       "deep": true
@@ -4862,7 +4982,7 @@
       "status": "documented",
       "place": "Finnkroken på Reinøya, Tromsø",
       "work": "",
-      "notes": "Mor til Else Maria Adriansdotter. Namngjeven som kona til Adrian Fredriksen og mor til Else Maria i dåpsinnførsla 16. oktober 1823.\n\nI 1801 var Kirsten 14 år og budde hjå foreldra i Finnkroken. Adrian Falch Fredriksen budde på same garden. Dei gifta seg 12. oktober 1815.",
+      "notes": "Mor til Else Maria Adriansdotter. Namngjeven som kona til Adrian Fredriksen og mor til Else Maria i dåpsinnførsla 16. oktober 1823.\n\nI 1801 var Kirsten 14 år og budde hjå foreldra i Finnkroken. Adrian Falch Fredriksen budde på same garden. Dei gifta seg 12. oktober 1815.\n\nVigsla til foreldra i 1785 og gravferdene i Finnkroken i 1816 og 1822 gjev namnet på mora, som manglar i teljinga. Ho heitte Maria Hansdotter.",
       "src": [
         [
           "Dåp 1823: Else Maria, dotter av Adrian Fredriksen og Kirsten Eriksdotter i Finnkroken",
@@ -4879,6 +4999,18 @@
         [
           "Else Maria i Finnkroken, dåp 16. oktober 1823",
           "https://www.digitalarkivet.no/view/255/pd00000039899856"
+        ],
+        [
+          "Eric Ericsen og Maria Hansdotter, Tromsø 17. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Gardmannen Erich Erichs i Finkrogen, gravlagd 23. juni 1816",
+          "https://www.digitalarkivet.no/view/267/pg00000000071750"
+        ],
+        [
+          "Kårkona Maria Hansdatter i Findkrogen, død 16. september 1822",
+          "https://www.digitalarkivet.no/view/267/pg00000000183783"
         ]
       ],
       "deep": true
@@ -6041,7 +6173,7 @@
       "status": "documented",
       "place": "Frøyset, Masfjorden i Lindås prestegjeld",
       "work": "",
-      "notes": "Far til Nils Hansen. Dåpen 1. februar 1752 nemner Hans på Frøyset. Skiftet etter Hans Endresen i 1783 fører Niels Hansen som son nummer to.\n\n## To søner med same namn\nIfølgje Masfjordsoga døydde den eldre Nils i 1751. Den yngre Nils tok over bruket. Hans var gift to gonger, og namnet på enkja åleine avgjer ikkje kven som var mor til Nils.",
+      "notes": "Far til Nils Hansen. Dåpen 1. februar 1752 nemner Hans på Frøyset. Skiftet etter Hans Endresen i 1783 fører Niels Hansen som son nummer to.\n\n## To søner med same namn\nMasfjordsoga kallar begge sønene Nils. Kyrkjeboka fører ei kone og ein son på 7½ år til Hans på Frøyset som gravlagde jonsok 1750, eitt år før det bygdeboka oppgjev. Namna deira står ikkje i innførsla. Den yngre Nils vart døypt i 1752. Enkja i skiftet i 1783 heitte Marthe Jørgensdotter.",
       "src": [
         [
           "Skiftet etter Hans Endresen i 1783, Nordhordland A 7a, fol. 39b",
@@ -6062,6 +6194,18 @@
         [
           "Masfjordsoga, Frøyset, gamalt bruk 1",
           "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
+          "Kona til Hans Frøsætter, gravlagd jonsok 1750 i Sandnes sokn",
+          "https://www.digitalarkivet.no/view/267/pg00000000963858"
+        ],
+        [
+          "Sonen til Hans Frøsætter, 7½ år, gravlagd same dagen",
+          "https://www.digitalarkivet.no/view/267/pg00000000963860"
+        ],
+        [
+          "Lindås A 3, s. 16, Sandnes 1750, «Festo Johan: Baptistæ»",
+          "https://nye.digitalarkivet.no/source/11573/parish/fa781c64-0392-4963-955e-0a9ba56945df"
         ]
       ],
       "deep": true
@@ -6353,7 +6497,7 @@
       "place": "Finnkroken på Reinøya, Tromsø",
       "work": "Festebonde og fiskar",
       "status": "documented",
-      "notes": "Far til Kirsten Eriksdotter. I teljinga i 1801 er Eric Ericsen 49 år. Kirsten, 14 år, står mellom borna til ekteparet. Både vigsla hennar med Adrian i 1815 og dåpen til Else Maria i 1823 knyter henne til Finnkroken.\n\nNamnet på kona til Erik manglar i teljinga. Feltet for mor til Kirsten står difor ope.",
+      "notes": "Far til Kirsten Eriksdotter. I teljinga i 1801 er Eric Ericsen 49 år. Kirsten, 14 år, står mellom borna til ekteparet. Både vigsla hennar med Adrian i 1815 og dåpen til Else Maria i 1823 knyter henne til Finnkroken.\n\nKona er utan namn i 1801. Eric Ericsen og Maria Hansdotter vart vigde 17. oktober 1785. Gardmannen Erich Erichs i Finkrogen vart gravlagd 23. juni 1816 og kårkona Maria Hansdatter på same garden 22. september 1822.",
       "src": [
         [
           "Kirsten i hushald 01 på Findkrogen i 1801",
@@ -6366,6 +6510,18 @@
         [
           "Else Maria i Finnkroken, dåp 16. oktober 1823",
           "https://www.digitalarkivet.no/view/255/pd00000039899856"
+        ],
+        [
+          "Eric Ericsen og Maria Hansdotter, Tromsø 17. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Gardmannen Erich Erichs i Finkrogen, gravlagd 23. juni 1816",
+          "https://www.digitalarkivet.no/view/267/pg00000000071750"
+        ],
+        [
+          "Kårkona Maria Hansdatter i Findkrogen, død 16. september 1822",
+          "https://www.digitalarkivet.no/view/267/pg00000000183783"
         ]
       ],
       "deep": true
@@ -6917,6 +7073,414 @@
         ]
       ],
       "deep": true
+    },
+    "233": {
+      "id": 233,
+      "name": "Johannes Mattisen Fonn",
+      "life": "f. kring 1746",
+      "place": "Fonn, Jølster",
+      "work": "Husmann med jord",
+      "status": "documented",
+      "notes": "Far til Johannes Johannessen Veiteberg. Han gifte seg med Anna Johannesdotter på Fonn 28. juni 1774. Skiftet etter Anne nemner enkjemannen Johannes Mattisen og sønene Ole, Johannes og Rasmus.\n\nI 1793 gifte han seg med Nicolaia Hansdotter. Guten Johannes på to år i teljinga i 1801 var fødd etter skiftet og er ein yngre halvbror til Johannes på Veiteberg.",
+      "src": [
+        [
+          "Johannes Mattisen og Anna Johannesdotter, begge på Fonn, vigde 28. juni 1774",
+          "https://www.digitalarkivet.no/view/327/pv00000000527625"
+        ],
+        [
+          "Skiftet etter Anne Johannesdotter på Fond, Sunnfjord A 15, fol. 257b, andre spalta",
+          "https://media.digitalarkivet.no/sk20081127620261"
+        ],
+        [
+          "Johannes Mattisen Fond og Nicolaia Hansdotter, vigde 24. november 1793",
+          "https://www.digitalarkivet.no/view/327/pv00000000528191"
+        ],
+        [
+          "Fond i 1801, huslyd 4, Johannes Matthisen i andre ekteskapet",
+          "https://www.digitalarkivet.no/census/person/pf01058403001361"
+        ],
+        [
+          "Cathrine, døypt 18. april 1808, foreldra på Fond og Weteberg",
+          "https://www.digitalarkivet.no/view/255/pd00000012808482"
+        ],
+        [
+          "Soldaten Johannes Joh. Fond og Anne Rasmusdotter Weteberg, Helgheim 1. januar 1810",
+          "https://www.digitalarkivet.no/view/327/pv00000000528821"
+        ],
+        [
+          "Johannes Johannessen med familien på Veiteberg i 1825",
+          "https://www.digitalarkivet.no/census/person/pf01051101001982"
+        ],
+        [
+          "Johannes, Ane og dottera Christie på Vedeberg i 1835",
+          "https://www.digitalarkivet.no/census/person/pf01065688001210"
+        ]
+      ],
+      "deep": true
+    },
+    "234": {
+      "id": 234,
+      "name": "Anne Johannesdotter Fonn",
+      "life": "vigd 1774, skifte 1792",
+      "place": "Fonn, Jølster",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Johannes Johannessen Veiteberg. Ho er ført som Anna ved vigsla med Johannes Mattisen i 1774 og som Anne i skiftet på Fond. Johannes står som den andre av dei tre sønene i arvelista. Han var ungkar og soldat på Fond då han og Anne Rasmusdotter på Veiteberg fekk dottera Cathrine i 1808.",
+      "src": [
+        [
+          "Johannes Mattisen og Anna Johannesdotter, begge på Fonn, vigde 28. juni 1774",
+          "https://www.digitalarkivet.no/view/327/pv00000000527625"
+        ],
+        [
+          "Skiftet etter Anne Johannesdotter på Fond, Sunnfjord A 15, fol. 257b, andre spalta",
+          "https://media.digitalarkivet.no/sk20081127620261"
+        ],
+        [
+          "Johannes Mattisen Fond og Nicolaia Hansdotter, vigde 24. november 1793",
+          "https://www.digitalarkivet.no/view/327/pv00000000528191"
+        ],
+        [
+          "Fond i 1801, huslyd 4, Johannes Matthisen i andre ekteskapet",
+          "https://www.digitalarkivet.no/census/person/pf01058403001361"
+        ],
+        [
+          "Cathrine, døypt 18. april 1808, foreldra på Fond og Weteberg",
+          "https://www.digitalarkivet.no/view/255/pd00000012808482"
+        ],
+        [
+          "Soldaten Johannes Joh. Fond og Anne Rasmusdotter Weteberg, Helgheim 1. januar 1810",
+          "https://www.digitalarkivet.no/view/327/pv00000000528821"
+        ],
+        [
+          "Johannes Johannessen med familien på Veiteberg i 1825",
+          "https://www.digitalarkivet.no/census/person/pf01051101001982"
+        ],
+        [
+          "Johannes, Ane og dottera Christie på Vedeberg i 1835",
+          "https://www.digitalarkivet.no/census/person/pf01065688001210"
+        ]
+      ],
+      "deep": true
+    },
+    "235": {
+      "id": 235,
+      "name": "Marta Jørgensdotter Frøyset",
+      "life": "levde i 1783",
+      "place": "Frøyset, Masfjorden i Lindås prestegjeld",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Nils Hansen Frøyset. Skiftet etter Hans Endresen i 1783 nemner enkja Marthe Jørgensdotter og sonen Niels Hansen. Ved dåpen til Niels 1. februar 1752 står berre faren.\n\n## To ekteskap\nKyrkjeboka for Sandnes viser at den fyrste kona til Hans på Frøyset og ein son på 7½ år vart gravlagde jonsok 1750. Masfjordsoga legg dødsfalla til 1751 og opplyser at Hans det året gifte seg med Marta Jørgensdotter frå Halsvik. Begge tidfestingane utelukkar den fyrste kona som mor til guten som vart døypt i 1752.",
+      "src": [
+        [
+          "Kona til Hans Frøsætter, gravlagd jonsok 1750 i Sandnes sokn",
+          "https://www.digitalarkivet.no/view/267/pg00000000963858"
+        ],
+        [
+          "Sonen til Hans Frøsætter, 7½ år, gravlagd same dagen",
+          "https://www.digitalarkivet.no/view/267/pg00000000963860"
+        ],
+        [
+          "Lindås A 3, s. 16, Sandnes 1750, «Festo Johan: Baptistæ»",
+          "https://nye.digitalarkivet.no/source/11573/parish/fa781c64-0392-4963-955e-0a9ba56945df"
+        ],
+        [
+          "Niels, son til Hans på Frøyset, dåp 1. februar 1752",
+          "https://www.digitalarkivet.no/view/255/pd00000004209471"
+        ],
+        [
+          "Skiftet etter Hans Endresen i 1783, Nordhordland A 7a, fol. 39b",
+          "https://media.digitalarkivet.no/sk20081114700528"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ]
+      ],
+      "deep": true
+    },
+    "236": {
+      "id": 236,
+      "name": "Haagen Larsen",
+      "life": "f. kring 1765",
+      "place": "Storstennæs og Reinen, Tromsø",
+      "work": "Husmann med jord og fiskar",
+      "status": "documented",
+      "notes": "Far til Johanna Maria Haagensdotter. Han og Karen Andreasdotter gifte seg i Tromsø i oktober 1785. I 1801 budde dei med seks born på Storstennæs. Ved dåpen til Johanna Maria 24. april 1808 står Haagen med bustad Reinen. Dottera gifte seg med Andreas Jacobsen på Vågnes i 1830.",
+      "src": [
+        [
+          "Haagen Larsen og Karen Andreasdotter, Tromsø 15. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Haagen og Karen på Storstennæs i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058491000473"
+        ],
+        [
+          "Johanna Maria, døypt 24. april 1808 i Tromsø, s. 177 nr. 136",
+          "https://www.digitalarkivet.no/view/255/pd00000012373186"
+        ],
+        [
+          "Karen Andreasdotter, gravlagd 4. februar 1810, Haagen Larsen som pårørande",
+          "https://www.digitalarkivet.no/view/267/pg00000000070760"
+        ],
+        [
+          "Andreas Jacobsen og Johanna Maria, vigsel 17. oktober 1830, s. 432 nr. 29",
+          "https://www.digitalarkivet.no/kb20070606660468"
+        ],
+        [
+          "Herman Ismael på Vågnes, dåp 14. april 1833",
+          "https://www.digitalarkivet.no/view/255/pd00000040342087"
+        ],
+        [
+          "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
+          "https://nye.digitalarkivet.no/source/9703/parish/d5d23753-f6b5-4a66-a6c6-32d907edf31c"
+        ],
+        [
+          "Johanne Haagensdotter på Vågnes, dåp 4. juni 1838",
+          "https://www.digitalarkivet.no/view/255/pd00000039635200"
+        ],
+        [
+          "Andrea Nicoline Petrine, dåp 13. september 1846, mora Johanne Marie på Vågnes",
+          "https://www.digitalarkivet.no/view/255/pd00000029804370"
+        ],
+        [
+          "Karen Pauline, dåp 7. mai 1848, Andreas Jacobsen på Vaagnæs og Johanne Marie Haagensdotter",
+          "https://www.digitalarkivet.no/view/255/pd00000033820305"
+        ]
+      ],
+      "deep": true
+    },
+    "237": {
+      "id": 237,
+      "name": "Karen Andreasdotter",
+      "life": "f. kring 1764, gravlagd 04.02.1810",
+      "place": "Storstennæs og Reinen, Tromsø",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Johanna Maria Haagensdotter. I 1801 var Karen 37 år og gift med Haagen Larsen. Begge er namngjevne ved dåpen til Johanna Maria i 1808. Haagen står som pårørande ved gravferda til Karen i Tromsø i 1810.",
+      "src": [
+        [
+          "Haagen Larsen og Karen Andreasdotter, Tromsø 15. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Haagen og Karen på Storstennæs i 1801, huslyd 2",
+          "https://www.digitalarkivet.no/census/person/pf01058491000473"
+        ],
+        [
+          "Johanna Maria, døypt 24. april 1808 i Tromsø, s. 177 nr. 136",
+          "https://www.digitalarkivet.no/view/255/pd00000012373186"
+        ],
+        [
+          "Karen Andreasdotter, gravlagd 4. februar 1810, Haagen Larsen som pårørande",
+          "https://www.digitalarkivet.no/view/267/pg00000000070760"
+        ],
+        [
+          "Andreas Jacobsen og Johanna Maria, vigsel 17. oktober 1830, s. 432 nr. 29",
+          "https://www.digitalarkivet.no/kb20070606660468"
+        ],
+        [
+          "Herman Ismael på Vågnes, dåp 14. april 1833",
+          "https://www.digitalarkivet.no/view/255/pd00000040342087"
+        ],
+        [
+          "Morten Olai på Vågnes, Tromsø ministerialbok 1836, s. 478 nr. 57",
+          "https://nye.digitalarkivet.no/source/9703/parish/d5d23753-f6b5-4a66-a6c6-32d907edf31c"
+        ],
+        [
+          "Johanne Haagensdotter på Vågnes, dåp 4. juni 1838",
+          "https://www.digitalarkivet.no/view/255/pd00000039635200"
+        ],
+        [
+          "Andrea Nicoline Petrine, dåp 13. september 1846, mora Johanne Marie på Vågnes",
+          "https://www.digitalarkivet.no/view/255/pd00000029804370"
+        ],
+        [
+          "Karen Pauline, dåp 7. mai 1848, Andreas Jacobsen på Vaagnæs og Johanne Marie Haagensdotter",
+          "https://www.digitalarkivet.no/view/255/pd00000033820305"
+        ]
+      ],
+      "deep": true
+    },
+    "238": {
+      "id": 238,
+      "name": "Jacob Pedersen",
+      "life": "f. kring 1763",
+      "place": "Jøvik og Snarby, Tromsø",
+      "work": "",
+      "status": "documented",
+      "notes": "Far til Margrethe Jacobsdotter. Han og Henricha Olsdotter gifte seg i 1790. Ved dåpen til Margrethe i 1792 er han ført med garden Jøvik. I 1801 var Jacob 38 år og budde på Snarby med kona og døtrene Margrete og Elen Johanna.",
+      "src": [
+        [
+          "Jacob Pedersen og Henricha Olsdotter, vigsel i Tromsø 3. oktober 1790",
+          "https://www.digitalarkivet.no/kb20070606650151"
+        ],
+        [
+          "Margrethe, dotter til Jacob Pedersen i Jøvik, Tromsø 6. mai 1792, s. 36",
+          "https://www.digitalarkivet.no/kb20070606650175"
+        ],
+        [
+          "Margrete Jacobsdatter, 9 år, huslyd 6 på Snarbye i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491000264"
+        ],
+        [
+          "Margarethe Jacobsdtr. Giøevigen og Hans Peder Anderss., vigde 3. november 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000002518166"
+        ],
+        [
+          "Dåp 1819: Jacob Helmer Hansen, son av Hans Peder Andersen og Margrethe Jacobsdotter på Vågnes",
+          "https://www.digitalarkivet.no/view/255/pd00000044318253"
+        ]
+      ],
+      "deep": true
+    },
+    "239": {
+      "id": 239,
+      "name": "Henricha Olsdotter",
+      "life": "f. kring 1762",
+      "place": "Jøvik og Snarby, Tromsø",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Margrethe Jacobsdotter. Ho gifte seg med Jacob Pedersen 3. oktober 1790. I 1801 står ho som Hinrica Olsdatter, 39 år. Begge var i fyrste ekteskapet, og Margrete på ni år og Elen Johanna på seks er førte som deira born.",
+      "src": [
+        [
+          "Jacob Pedersen og Henricha Olsdotter, vigsel i Tromsø 3. oktober 1790",
+          "https://www.digitalarkivet.no/kb20070606650151"
+        ],
+        [
+          "Margrethe, dotter til Jacob Pedersen i Jøvik, Tromsø 6. mai 1792, s. 36",
+          "https://www.digitalarkivet.no/kb20070606650175"
+        ],
+        [
+          "Margrete Jacobsdatter, 9 år, huslyd 6 på Snarbye i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491000264"
+        ],
+        [
+          "Margarethe Jacobsdtr. Giøevigen og Hans Peder Anderss., vigde 3. november 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000002518166"
+        ],
+        [
+          "Dåp 1819: Jacob Helmer Hansen, son av Hans Peder Andersen og Margrethe Jacobsdotter på Vågnes",
+          "https://www.digitalarkivet.no/view/255/pd00000044318253"
+        ]
+      ],
+      "deep": true
+    },
+    "240": {
+      "id": 240,
+      "name": "Maria Hansdotter Finnkroken",
+      "life": "f. kring 1758, d. 16.09.1822",
+      "place": "Finnkroken på Reinøya, Tromsø",
+      "work": "Kårkone",
+      "status": "documented",
+      "notes": "Mor til Kirsten Eriksdotter. Eric Ericsen og Maria Hansdotter gifte seg i Tromsø 17. oktober 1785. I 1801 står Kirsten som felles barn i fyrste ekteskapet til begge. Namnet på kona manglar. Alderen 39 år peikar mot fødsel kring 1762.\n\nErik vart gravlagd i 1816. Kårkona Maria Hansdatter i Findkrogen døydde 16. september 1822 og vart gravlagd 22. september. Alderen er her oppgjeven til 64 år. Identifikasjonen byggjer på vigsla, huslyden og gravferdene i Finnkroken.",
+      "src": [
+        [
+          "Eric Ericsen og Maria Hansdotter, Tromsø 17. oktober 1785, s. 111",
+          "https://www.digitalarkivet.no/kb20070606650087"
+        ],
+        [
+          "Kirsten i hushald 01 på Findkrogen i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058491003066"
+        ],
+        [
+          "Kirsten frå Finchrogen og Adrian Falch Fredriksen Arild, vigsel 12. oktober 1815",
+          "https://www.digitalarkivet.no/view/327/pv00000002518377"
+        ],
+        [
+          "Gardmannen Erich Erichs i Finkrogen, gravlagd 23. juni 1816",
+          "https://www.digitalarkivet.no/view/267/pg00000000071750"
+        ],
+        [
+          "Kårkona Maria Hansdatter i Findkrogen, død 16. september 1822",
+          "https://www.digitalarkivet.no/view/267/pg00000000183783"
+        ],
+        [
+          "Else Maria i Finnkroken, dåp 16. oktober 1823",
+          "https://www.digitalarkivet.no/view/255/pd00000039899856"
+        ]
+      ],
+      "deep": true
+    },
+    "241": {
+      "id": 241,
+      "name": "Søren Olsen Hatlestad",
+      "life": "f. kring 1763",
+      "place": "Hatlestad, Jogård, Skarbøvik og Ålesund, Borgund",
+      "work": "Fiskar og dagarbeidar",
+      "status": "documented",
+      "notes": "Far til Ole Andreas Sørensen Oksebås. Søren Olsen Hatlestad og Inger Knudsdotter Blindem vart trulova i Borgund i juni 1791. Dåpslistene fører Søren på Jogård då Ole Andreas vart døypt i 1791, og i Skarbøvik då Knud vart døypt i 1794. I 1801 budde begge gutane hjå foreldra i Ålesund.",
+      "src": [
+        [
+          "Søren Olsen Hatlestad og Inger Knudsdtr. Blindem, trulova 12. juni 1791 i Borgund",
+          "https://www.digitalarkivet.no/view/327/pv00000010145554"
+        ],
+        [
+          "Ole Andreas, son til Søren Ols. Jogård, Borgund 1791 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000002926127"
+        ],
+        [
+          "Knud, son til Søren Ols. Skarbøvig, Borgund 1794 nr. 58",
+          "https://www.digitalarkivet.no/view/255/pd00000002926709"
+        ],
+        [
+          "Ole og Knud med begge foreldra i Aalesund i 1801, huslyd 22",
+          "https://www.digitalarkivet.no/census/person/pf01058419002137"
+        ],
+        [
+          "Losen Ole Andreas Sørens. Skarbøen og Ragnilde Jetmundsd. Haram, Roald 2. januar 1820",
+          "https://www.digitalarkivet.no/view/327/pv00000009363155"
+        ],
+        [
+          "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Losen Ole Sørens. Skarbøvig på Oxebaas, gravlagd 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
+        ]
+      ],
+      "deep": true
+    },
+    "242": {
+      "id": 242,
+      "name": "Inger Knutsdotter Blindem",
+      "life": "f. kring 1755",
+      "place": "Blindem og Ålesund, Borgund",
+      "work": "",
+      "status": "documented",
+      "notes": "Mor til Ole Andreas Sørensen Oksebås. Inger Knudsdtr. Blindem vart trulova med Søren Olsen Hatlestad 12. juni 1791. I 1801 var Inger 46 år. Ole på ti år og Knud på seks står som felles born i det fyrste ekteskapet til begge.",
+      "src": [
+        [
+          "Søren Olsen Hatlestad og Inger Knudsdtr. Blindem, trulova 12. juni 1791 i Borgund",
+          "https://www.digitalarkivet.no/view/327/pv00000010145554"
+        ],
+        [
+          "Ole Andreas, son til Søren Ols. Jogård, Borgund 1791 nr. 78",
+          "https://www.digitalarkivet.no/view/255/pd00000002926127"
+        ],
+        [
+          "Knud, son til Søren Ols. Skarbøvig, Borgund 1794 nr. 58",
+          "https://www.digitalarkivet.no/view/255/pd00000002926709"
+        ],
+        [
+          "Ole og Knud med begge foreldra i Aalesund i 1801, huslyd 22",
+          "https://www.digitalarkivet.no/census/person/pf01058419002137"
+        ],
+        [
+          "Losen Ole Andreas Sørens. Skarbøen og Ragnilde Jetmundsd. Haram, Roald 2. januar 1820",
+          "https://www.digitalarkivet.no/view/327/pv00000009363155"
+        ],
+        [
+          "Caroline, fødd 26. april 1822, klokkarboka for Borgund",
+          "https://www.digitalarkivet.no/view/255/pd00000001694635"
+        ],
+        [
+          "Losen Ole Sørens. Skarbøvig på Oxebaas, gravlagd 5. juni 1855",
+          "https://www.digitalarkivet.no/view/267/pg00000000852625"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -7370,7 +7934,11 @@
       ]
     },
     "110": {
-      "child": 61
+      "child": 61,
+      "parents": [
+        241,
+        242
+      ]
     },
     "111": {
       "child": 41,
@@ -7407,7 +7975,11 @@
       ]
     },
     "117": {
-      "child": 56
+      "child": 56,
+      "parents": [
+        236,
+        237
+      ]
     },
     "118": {
       "child": 62,
@@ -7445,7 +8017,11 @@
       ]
     },
     "123": {
-      "child": 39
+      "child": 39,
+      "parents": [
+        233,
+        234
+      ]
     },
     "124": {
       "child": 39,
@@ -7565,7 +8141,8 @@
     "153": {
       "child": 55,
       "parents": [
-        209
+        209,
+        235
       ]
     },
     "154": {
@@ -7589,7 +8166,11 @@
       ]
     },
     "157": {
-      "child": 58
+      "child": 58,
+      "parents": [
+        238,
+        239
+      ]
     },
     "158": {
       "child": 59,
@@ -7601,7 +8182,8 @@
     "159": {
       "child": 59,
       "parents": [
-        218
+        218,
+        240
       ]
     },
     "160": {
@@ -7805,6 +8387,36 @@
     },
     "232": {
       "child": 183
+    },
+    "233": {
+      "child": 123
+    },
+    "234": {
+      "child": 123
+    },
+    "235": {
+      "child": 153
+    },
+    "236": {
+      "child": 117
+    },
+    "237": {
+      "child": 117
+    },
+    "238": {
+      "child": 157
+    },
+    "239": {
+      "child": 157
+    },
+    "240": {
+      "child": 159
+    },
+    "241": {
+      "child": 110
+    },
+    "242": {
+      "child": 110
     }
   },
   "generation7": {
@@ -8101,6 +8713,22 @@
       "ids": [
         231,
         232
+      ]
+    },
+    {
+      "num": 8,
+      "label": "8. ledd · Fonn, Frøyset, Tromsø og Borgund",
+      "ids": [
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242
       ]
     }
   ],
