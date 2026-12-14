@@ -1,7 +1,7 @@
 {
   "meta": {
-    "versjon": 41,
-    "dato": "2026-12-13",
+    "versjon": 42,
+    "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
   "people": {
@@ -2866,11 +2866,11 @@
     "91": {
       "id": 91,
       "name": "Ole Nielsen",
-      "life": "datoar ukjende",
+      "life": "døypt 1769",
       "status": "documented",
       "place": "Store Sleire, Lindås prestegjeld",
       "work": "",
-      "notes": "Far til Johanne Olsdotter. Dåpen hennar i 1810 namngjev Ole Nielsen og Christi Danielsdatter på Store Sleire. Vigsla med Erik Sjursen i 1830 stadfestar farsnamnet.",
+      "notes": "Far til Johanne Olsdotter. Dåpen hennar i 1810 namngjev Ole Nielsen og Christi Danielsdatter på Store Sleire. Vigsla med Erik Sjursen i 1830 stadfestar farsnamnet.\n\n## Opphav\nVed dåpen i 1769 er berre Niels på Sleire nemnd som far. Skiftet etter Nils Olsen i 1810 fører Ole Nielsen som den eldste sonen til Nils og Marthe Johnsdatter. Ole var då gift og budde på Store Sleire. I 1801 står Ole og Kristi Danjelsdatter i hushaldet etter foreldra hans.",
       "src": [
         [
           "Johanna frå Store Sleire, dåp i Lindås 4. mars 1810",
@@ -2887,6 +2887,26 @@
         [
           "Masfjordsoga, Store Sleire, bruk 11",
           "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-11/"
+        ],
+        [
+          "Skiftet 31. august 1810, Nordhordland A 11b, fol. 812a, nr. 123",
+          "https://media.digitalarkivet.no/sk20081117640412"
+        ],
+        [
+          "Skifteregisteret for Nils Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000009740"
+        ],
+        [
+          "Niels Olsen og Martha Johnsdtr. Bircheland, vigsel 1768",
+          "https://www.digitalarkivet.no/view/327/pv00000000147648"
+        ],
+        [
+          "Dåpen til Ole i 1769",
+          "https://www.digitalarkivet.no/view/255/pd00000004283665"
+        ],
+        [
+          "Hushald 02 og 03 på Store Sleire i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002596"
         ]
       ],
       "deep": true
@@ -3410,11 +3430,11 @@
     "113": {
       "id": 113,
       "name": "Anders Noesen",
-      "life": "datoar ukjende",
+      "life": "døypt 1781",
       "status": "documented",
-      "place": "Saltkjelen, Vågsøy i Selje prestegjeld",
+      "place": "Eldevik i Davik og Saltkjelen i Selje",
       "work": "",
-      "notes": "Anders Noesen og Sara Olsdotter er namngjevne som foreldre til Noe frå Saltkjelen ved konfirmasjonen i 1844. Vigsla til Noe og Oline i 1855 stadfestar farsnamnet og garden.",
+      "notes": "Anders Noesen og Sara Olsdotter er namngjevne som foreldre til Noe frå Saltkjelen ved konfirmasjonen i 1844. Vigsla til Noe og Oline i 1855 stadfestar farsnamnet og garden.\n\n## Opphav\nAnders vart døypt i Davik 14. oktober 1781. Faren er ført som Noe Jacobssen på Eldevigen. Mora er ikkje namngjeven i avskrifta. Både ved konfirmasjonen i 1798 og vigsla med Sara Olsdotter i 1811 er Anders ført på Eldevik. Året etter budde paret på Saltkjelen.",
       "src": [
         [
           "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
@@ -3435,6 +3455,22 @@
         [
           "Oline frå Saltkjeld, konfirmasjon i Rugsund i 1832",
           "https://www.digitalarkivet.no/view/279/pk00000002053507"
+        ],
+        [
+          "Dåpen til Anders i Davik 14. oktober 1781, s. 163",
+          "https://www.digitalarkivet.no/view/255/pd00000005523488"
+        ],
+        [
+          "Konfirmasjonen i Rugsund 4. november 1798",
+          "https://www.digitalarkivet.no/view/279/pk00000000936212"
+        ],
+        [
+          "Anders Noesson Eldevik og Sara Olsdotter Saltkjelen, vigsel 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432788"
+        ],
+        [
+          "Dåpen til Rachel i 1812",
+          "https://www.digitalarkivet.no/view/255/pd00000005745146"
         ]
       ],
       "deep": true
@@ -3466,11 +3502,11 @@
     "115": {
       "id": 115,
       "name": "Sara Olsdotter",
-      "life": "levde 1828",
+      "life": "døypt 1792",
       "status": "documented",
       "place": "Saltkjelen, Vågsøy i Selje prestegjeld",
       "work": "",
-      "notes": "Konfirmasjonslista for Selje i 1844 fører Noe Anderssen frå Saltkjeld med foreldra Anders Noesen og Sara Olsdotter. Ved vigsla i Davik i 1855 oppgav Noe Saltkjel som fødestad, Anders Noesen som far og alderen 27 år. Det høver med dåpen i februar 1828. Dei søkbare avskriftene av dåpen spriker på fleire namn. Sjå originalane og særleg konfirmasjonen, nr. 18.\n\n## To familiar i Nordfjord\nAnders Noesen og Marthe Andersdatter på Oreimsbakke hadde òg ein son som heitte Noe. Han vart døypt i Eid i 1817. Den tidlegare koplinga til Marthe bygde på dette namnesamanfallet.",
+      "notes": "Konfirmasjonslista for Selje i 1844 fører Noe Anderssen frå Saltkjeld med foreldra Anders Noesen og Sara Olsdotter. Ved vigsla i Davik i 1855 oppgav Noe Saltkjel som fødestad, Anders Noesen som far og alderen 27 år. Det høver med dåpen i februar 1828. Dei søkbare avskriftene av dåpen spriker på fleire namn. Sjå originalane og særleg konfirmasjonen, nr. 18.\n\n## To familiar i Nordfjord\nAnders Noesen og Marthe Andersdatter på Oreimsbakke hadde òg ein son som heitte Noe. Han vart døypt i Eid i 1817. Den tidlegare koplinga til Marthe bygde på dette namnesamanfallet.\n\n## Opphav\nSara vart døypt 11. mars 1792. I 1801 var ho ni år og budde i det fyrste av to hushald på Saltkjelen. Begge husbøndene heitte Ole, men både dåpen og teljinga viser at foreldra hennar var Ole Abrahamsen og Rachel Nielsdatter. Ho vart konfirmert i 1807 og gifta seg med Anders Noesson i 1811.",
       "src": [
         [
           "Noe Anderssen frå Saltkjeld, konfirmasjon i Selje 1844, s. 154 nr. 18",
@@ -3499,6 +3535,22 @@
         [
           "Vigsel 3. juli 1814: Anders Noesen Oremsbakke og Marthe Andersdatter Møchlebust",
           "https://www.digitalarkivet.no/view/327/pv00000001375502"
+        ],
+        [
+          "Dåpen til Sara 11. mars 1792, s. 49",
+          "https://www.digitalarkivet.no/view/255/pd00000006005155"
+        ],
+        [
+          "Folketeljinga 1801 på Saltkjelen, hushald 01",
+          "https://www.digitalarkivet.no/census/person/pf01058406001463"
+        ],
+        [
+          "Sara Olsdotter frå Saltkiel, konfirmasjon 1807",
+          "https://www.digitalarkivet.no/view/279/pk00000000914528"
+        ],
+        [
+          "Vigsla til Sara og Anders 21. juli 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432789"
         ]
       ],
       "deep": true
@@ -3777,12 +3829,12 @@
     },
     "129": {
       "id": 129,
-      "name": "Christine Amundsdatter Glædesgaard",
-      "life": "levde 1820",
+      "name": "Berte Christine Amundsdatter Glædesgaard",
+      "life": "døypt 1796, gravlagd 1824",
       "status": "documented",
-      "place": "Glædesgaard/Glædesnæs, Askøy",
+      "place": "Nygaard og Glædesnes, Askøy",
       "work": "",
-      "notes": "Mor til Ingeborg Christine Zachariasdatter. Ho er namngjeven direkte i dottera si dåpsinnførsel frå 1820 saman med Zachris Rasmussen på Glædesgaard; vigsla til dottera stadfestar namn, alder og stad.",
+      "notes": "Mor til Ingeborg Christine Zachariasdatter. Ho er namngjeven direkte i dottera si dåpsinnførsel frå 1820 saman med Zachris Rasmussen på Glædesgaard; vigsla til dottera stadfestar namn, alder og stad.\n\n## Opphav\nVed dåpen i 1796 heitte ho Berthe Christiana. Ho står som dotter til Amund Gabrielsen og Karen Kirstine på Nygaard i 1801. Ho gifta seg med Zacharias Rasmussen 31. oktober 1819.\n\n## Ulike namn i kyrkjebøkene\nVed dåpen til Ingeborg Christine 24. september 1820 står det Christine i den eine avskrifta og Berte Christine i den andre. Gardsnamna er òg ulike. Gravferdsinnførsla i 1824 knyter Berthe Christiane Amundsdatter på Glædesnes til fødestaden Nygaard.",
       "src": [
         [
           "Dåp 1820: Ingeborg Christine, dotter av Zachris Rasmussen og Christine Amundsdatter",
@@ -3791,6 +3843,30 @@
         [
           "Vigsel 1847: Ingeborg Christine Zachariasdatter frå Glædesnæs",
           "https://www.digitalarkivet.no/view/327/pv00000000045773"
+        ],
+        [
+          "Berthe Christiana frå Nyegaard, dåp 9. oktober 1796, s. 198",
+          "https://www.digitalarkivet.no/view/255/pd00000043294725"
+        ],
+        [
+          "Amund Gabrielsen og Karen Kirstine Johannesdatter, vigsel 1790",
+          "https://www.digitalarkivet.no/view/327/pv00000000549069"
+        ],
+        [
+          "Familien på Nyegaard i folketeljinga 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058382001154"
+        ],
+        [
+          "Berte Christine og Zacharias, vigsel 31. oktober 1819",
+          "https://www.digitalarkivet.no/view/327/pv00000009717058"
+        ],
+        [
+          "Same dåp i 1820, mora kalla Berte Christine",
+          "https://www.digitalarkivet.no/view/255/pd00000040280518"
+        ],
+        [
+          "Gravferd 1824, Berthe Christiane frå Nygaard på Glædesnes",
+          "https://www.digitalarkivet.no/view/267/pg00000000129372"
         ]
       ],
       "deep": true
@@ -4226,11 +4302,11 @@
     "152": {
       "id": 152,
       "name": "Gunnilda Hansdatter Store Sleire",
-      "life": "levde 1794–1804",
+      "life": "døypt 1761",
       "status": "documented",
       "place": "Store Sleire, Lindås",
       "work": "",
-      "notes": "Ved dåpen på Store Sleire 16. september 1804 er Gunnilda Hansdatter og Jon Olsen førte som foreldre til Niels. I 1834 gifta Niels Jonsson frå Store Sleire, 30 år, seg med Brithe Nielsdr frå Frøisæt. Masfjordsoga knyter sonen på bruk 7 til nett denne vigsla og stadfestar sambandet frå begge gardane.\n\nI avskrifta av vigsla står «Niels Sleire» i farsfeltet til brudgommen. Dåpen, patronymet Jonsson og opplysningane på begge gardane talar samla for Jon Olsen.",
+      "notes": "Ved dåpen på Store Sleire 16. september 1804 er Gunnilda Hansdatter og Jon Olsen førte som foreldre til Niels. I 1834 gifta Niels Jonsson frå Store Sleire, 30 år, seg med Brithe Nielsdr frå Frøisæt. Masfjordsoga knyter sonen på bruk 7 til nett denne vigsla og stadfestar sambandet frå begge gardane.\n\nI avskrifta av vigsla står «Niels Sleire» i farsfeltet til brudgommen. Dåpen, patronymet Jonsson og opplysningane på begge gardane talar samla for Jon Olsen.\n\n## Opphav\nVed dåpen i 1761 står Hans på Bache som far. Skiftet etter Hans Olsen på Store Sleire i 1783 nemner enkja Ragnilde Nielsdatter og dottera Gunilde Hansdatter, 21 år. Gunnilde gifta seg med Jon Olsen på Sleire i 1794.",
       "src": [
         [
           "Vigsel 1794: Jon Olsen Store Sleire og Gunnilde Hansdotter",
@@ -4251,6 +4327,26 @@
         [
           "Masfjordsoga, Frøyset, gamalt bruk 1, familie 4, barn f",
           "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ],
+        [
+          "Skiftet etter Hans i 1783, Nordhordland A 7a, fol. 27a",
+          "https://media.digitalarkivet.no/sk20081114700515"
+        ],
+        [
+          "Skifteregisteret for Hans Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000005788"
+        ],
+        [
+          "Hans Olsen Hosteland og Ragnhilde Nielsdtr. Sleire, vigsel 1748",
+          "https://www.digitalarkivet.no/view/327/pv00000001179344"
+        ],
+        [
+          "Dåpen til Gunilde i 1761",
+          "https://www.digitalarkivet.no/view/255/pd00000004217374"
+        ],
+        [
+          "Masfjordsoga, bruk 5",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-5/"
         ]
       ],
       "deep": true
@@ -4258,11 +4354,11 @@
     "153": {
       "id": 153,
       "name": "Nils Hansen Frøset",
-      "life": "f. ca. 1751",
+      "life": "døypt 1752",
       "status": "documented",
       "place": "Frøset, Lindås",
       "work": "Bygselmann",
-      "notes": "Folketeljinga i 1801 fører Brita Nilsdatter, eitt år, som dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Då ho gifta seg i 1834, vart faren ført som Niels Frøisæt. Masfjordsoga fører Brita som dotter deira, fødd 1800, og oppgjev Nils Jonson frå Store Sleire som ektemann.",
+      "notes": "Folketeljinga i 1801 fører Brita Nilsdatter, eitt år, som dotter i hushaldet til Nils Hansen og Sygni Iversdatter på Frøset. Då ho gifta seg i 1834, vart faren ført som Niels Frøisæt. Masfjordsoga fører Brita som dotter deira, fødd 1800, og oppgjev Nils Jonson frå Store Sleire som ektemann.\n\n## Opphav\nNiels vart døypt 1. februar 1752 med Hans på Frøyset som far. I skiftet etter Hans Endresen i 1783 er Niels Hansen son nummer to. Same året gifta Nils seg med Sygnie Iversdotter frå Litle Sleire.",
       "src": [
         [
           "Brita Nilsdatter, eitt år, i hushald 03 på Frøset i 1801",
@@ -4287,6 +4383,22 @@
         [
           "Folketeljinga 1801: Nils Hansen og Sygni Iversdatter på Frøset",
           "https://www.digitalarkivet.no/census/person/pf01058388002492"
+        ],
+        [
+          "Skiftet etter Hans Endresen i 1783, Nordhordland A 7a, fol. 39b",
+          "https://media.digitalarkivet.no/sk20081114700528"
+        ],
+        [
+          "Skifteregisteret for Hans Endresen, Frøyset",
+          "https://www.digitalarkivet.no/view/27/pa00000000005796"
+        ],
+        [
+          "Niels, son til Hans på Frøyset, dåp 1. februar 1752",
+          "https://www.digitalarkivet.no/view/255/pd00000004209471"
+        ],
+        [
+          "Nils Hansen og Sygnie Iversdatter, vigsel 6. juli 1783",
+          "https://www.digitalarkivet.no/view/327/pv00000000148468"
         ]
       ],
       "deep": true
@@ -4738,12 +4850,36 @@
       "id": 176,
       "name": "Noe Jacobsen Eldevik",
       "life": "1733–1801",
-      "status": "probable",
+      "status": "documented",
       "place": "Eldevik, Davik",
       "work": "",
-      "notes": "Truleg far til Simon Noesen. Patronymet Noesen krev ein far med namnet Noe, og Simon budde på Eldevik i Davik — same gard som Noe Jacobsen. Han er ført som levande i folketeljinga 1801 (teljinga var 1. februar).\n\n## Kjeldekritikk\nKoplinga er indisium, ikkje prov. Simon står IKKJE i Noe sitt hushald i 1801-teljinga — han kan ha vore i teneste annan stad. Det som støttar farskapen: patronymet Noesen, felles gard Eldevik, og eit oppkallingsmønster som passar godt (Noe si kone heitte Ragnhild Simonsdatter → sonen fekk namnet Simon; Simon sitt barnebarn heiter Oline Noesdatter → etter oldefaren Noe). Det finst berre éin Noe Jacobsen på Eldevik i Davik, så risikoen for namnesamanfall er låg. For grøn status trengst dåpen til Simon i Davik (truleg 1795–1805), som vil namngje foreldra direkte.",
-      "src": [],
-      "deep": true
+      "notes": "## Nr. 184 · Far til Anders Noesen\nVed dåpen 14. oktober 1781 er faren til Anders ført som Noe Jacobssen på Eldevigen. Anders er knytt til Eldevik både ved konfirmasjonen i Rugsund i 1798 og då han gifta seg med Sara Olsdotter frå Saltkjelen i 1811.\n\n## Nr. 188 · Mogleg far til Simon Noesen\nGardsnamnet og farsnamnet talar for at Simon kan ha vore bror til Anders. I 1801 står Noe Jacobssen og Ragnilde Simensdatter som foreldre til husbonden Noe Noessen på Eldevik. Simon er ikkje ført i dette hushaldet. Dåpsinnførsla til Anders seier ingenting om kven som var far til Simon. Denne plassen er difor framleis gul.",
+      "src": [
+        [
+          "Dåpen til Anders i Davik 14. oktober 1781, s. 163",
+          "https://www.digitalarkivet.no/view/255/pd00000005523488"
+        ],
+        [
+          "Konfirmasjonen i Rugsund 4. november 1798",
+          "https://www.digitalarkivet.no/view/279/pk00000000936212"
+        ],
+        [
+          "Anders Noesson Eldevik og Sara Olsdotter Saltkjelen, vigsel 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432788"
+        ],
+        [
+          "Dåpen til Rachel i 1812",
+          "https://www.digitalarkivet.no/view/255/pd00000005745146"
+        ],
+        [
+          "Teljinga på Eldevik i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058407001456"
+        ]
+      ],
+      "deep": true,
+      "statusBySlot": {
+        "188": "probable"
+      }
     },
     "177": {
       "id": 177,
@@ -5163,6 +5299,294 @@
         ]
       ],
       "deep": true
+    },
+    "201": {
+      "id": 201,
+      "name": "Ole Abrahamsen Saltkjelen",
+      "life": "f. kring 1761",
+      "status": "documented",
+      "place": "Saltkjelen, Selje prestegjeld",
+      "work": "Bonde og gardbrukar",
+      "notes": "Far til Sara Olsdotter. Dåpen hennar i 1792 nemner begge foreldra. I folketeljinga i 1801 er Ole 40 år og husbond i hushald 01 på Saltkjelen. Sara står som dotter til han og Rachel Nielsdatter.",
+      "src": [
+        [
+          "Dåpen til Sara 11. mars 1792, s. 49",
+          "https://www.digitalarkivet.no/view/255/pd00000006005155"
+        ],
+        [
+          "Folketeljinga 1801 på Saltkjelen, hushald 01",
+          "https://www.digitalarkivet.no/census/person/pf01058406001463"
+        ],
+        [
+          "Sara Olsdotter frå Saltkiel, konfirmasjon 1807",
+          "https://www.digitalarkivet.no/view/279/pk00000000914528"
+        ],
+        [
+          "Vigsla til Sara og Anders 21. juli 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432789"
+        ]
+      ],
+      "deep": true
+    },
+    "202": {
+      "id": 202,
+      "name": "Rachel Nielsdatter",
+      "life": "f. kring 1767",
+      "status": "documented",
+      "place": "Saltkjelen, Selje prestegjeld",
+      "work": "",
+      "notes": "Mor til Sara Olsdotter. Rachel er namngjeven i dåpen til Sara i 1792. I 1801 er ho 34 år og bur saman med Ole Abrahamsen og døtrene Sara, Ingeborg og Alets på Saltkjelen.",
+      "src": [
+        [
+          "Dåpen til Sara 11. mars 1792, s. 49",
+          "https://www.digitalarkivet.no/view/255/pd00000006005155"
+        ],
+        [
+          "Folketeljinga 1801 på Saltkjelen, hushald 01",
+          "https://www.digitalarkivet.no/census/person/pf01058406001463"
+        ],
+        [
+          "Sara Olsdotter frå Saltkiel, konfirmasjon 1807",
+          "https://www.digitalarkivet.no/view/279/pk00000000914528"
+        ],
+        [
+          "Vigsla til Sara og Anders 21. juli 1811",
+          "https://www.digitalarkivet.no/view/327/pv00000001432789"
+        ]
+      ],
+      "deep": true
+    },
+    "203": {
+      "id": 203,
+      "name": "Amund Gabrielsen Nygård",
+      "life": "f. kring 1767",
+      "status": "documented",
+      "place": "Nygaard, Askøy",
+      "work": "Gardeigar og gardbrukar",
+      "notes": "Far til Berte Christine. Amund gifta seg med Karen Kirstine Johannesdatter i 1790. Dei er begge namngjevne ved dåpen til Berthe Christiana i 1796. I teljinga frå 1801 er Amund 34 år og dottera fire.",
+      "src": [
+        [
+          "Berthe Christiana frå Nyegaard, dåp 9. oktober 1796, s. 198",
+          "https://www.digitalarkivet.no/view/255/pd00000043294725"
+        ],
+        [
+          "Amund Gabrielsen og Karen Kirstine Johannesdatter, vigsel 1790",
+          "https://www.digitalarkivet.no/view/327/pv00000000549069"
+        ],
+        [
+          "Familien på Nyegaard i folketeljinga 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058382001154"
+        ],
+        [
+          "Berte Christine og Zacharias, vigsel 31. oktober 1819",
+          "https://www.digitalarkivet.no/view/327/pv00000009717058"
+        ]
+      ],
+      "deep": true
+    },
+    "204": {
+      "id": 204,
+      "name": "Karen Kirstine Johannesdatter",
+      "life": "f. kring 1767",
+      "status": "documented",
+      "place": "Loddefjord og Nygaard, Askøy prestegjeld",
+      "work": "",
+      "notes": "Mor til Berte Christine. Ved dåpen til dottera i 1796 står det Karen Johannesdatter, i folketeljinga i 1801 Karen Kirstine. Vigsla med Amund Gabrielsen i 1790 gjev det fulle namnet og knyter henne til Loddefjord.",
+      "src": [
+        [
+          "Berthe Christiana frå Nyegaard, dåp 9. oktober 1796, s. 198",
+          "https://www.digitalarkivet.no/view/255/pd00000043294725"
+        ],
+        [
+          "Amund Gabrielsen og Karen Kirstine Johannesdatter, vigsel 1790",
+          "https://www.digitalarkivet.no/view/327/pv00000000549069"
+        ],
+        [
+          "Familien på Nyegaard i folketeljinga 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058382001154"
+        ],
+        [
+          "Berte Christine og Zacharias, vigsel 31. oktober 1819",
+          "https://www.digitalarkivet.no/view/327/pv00000009717058"
+        ]
+      ],
+      "deep": true
+    },
+    "205": {
+      "id": 205,
+      "name": "Nils Olsen Store Sleire",
+      "life": "f. kring 1737, skifte 1810",
+      "status": "documented",
+      "place": "Store Sleire, Masfjorden i Lindås prestegjeld",
+      "work": "Bygselmann",
+      "notes": "Far til Ole Nielsen. Nils og Martha Johnsdatter gifta seg i 1768. I 1801 var han 64 år og sat som bygselmann på Store Sleire. Ved skiftet 31. august 1810 står den gifte sonen Ole på same gard fyrst i arvelista.",
+      "src": [
+        [
+          "Skiftet 31. august 1810, Nordhordland A 11b, fol. 812a, nr. 123",
+          "https://media.digitalarkivet.no/sk20081117640412"
+        ],
+        [
+          "Skifteregisteret for Nils Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000009740"
+        ],
+        [
+          "Niels Olsen og Martha Johnsdtr. Bircheland, vigsel 1768",
+          "https://www.digitalarkivet.no/view/327/pv00000000147648"
+        ],
+        [
+          "Dåpen til Ole i 1769",
+          "https://www.digitalarkivet.no/view/255/pd00000004283665"
+        ],
+        [
+          "Hushald 02 og 03 på Store Sleire i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002596"
+        ]
+      ],
+      "deep": true
+    },
+    "206": {
+      "id": 206,
+      "name": "Marthe Johnsdatter Byrkjeland",
+      "life": "levde 1768–1810",
+      "status": "documented",
+      "place": "Byrkjeland og Store Sleire, Lindås prestegjeld",
+      "work": "",
+      "notes": "Mor til Ole Nielsen. Ho er ført som Martha Johnsdtr. Bircheland ved vigsla i 1768 og som Marita Jonsdatter i 1801. Skiftet etter Nils Olsen i 1810 nemner enkja Marthe Johnsdatter og fører Ole som den eldste av dei felles sønene deira.",
+      "src": [
+        [
+          "Skiftet 31. august 1810, Nordhordland A 11b, fol. 812a, nr. 123",
+          "https://media.digitalarkivet.no/sk20081117640412"
+        ],
+        [
+          "Skifteregisteret for Nils Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000009740"
+        ],
+        [
+          "Niels Olsen og Martha Johnsdtr. Bircheland, vigsel 1768",
+          "https://www.digitalarkivet.no/view/327/pv00000000147648"
+        ],
+        [
+          "Dåpen til Ole i 1769",
+          "https://www.digitalarkivet.no/view/255/pd00000004283665"
+        ],
+        [
+          "Hushald 02 og 03 på Store Sleire i 1801",
+          "https://www.digitalarkivet.no/census/person/pf01058388002596"
+        ]
+      ],
+      "deep": true
+    },
+    "207": {
+      "id": 207,
+      "name": "Hans Olsen Store Sleire",
+      "life": "skifte 1783",
+      "status": "documented",
+      "place": "Hosteland og Store Sleire, Lindås prestegjeld",
+      "work": "",
+      "notes": "Far til Gunnilda Hansdatter. Hans er ført på Hosteland då han gifta seg med Ragnhilde Nielsdatter frå Sleire i 1748. I skiftet etter han på Store Sleire i 1783 står Gunilde som nummer fem i lista over borna.",
+      "src": [
+        [
+          "Skiftet etter Hans i 1783, Nordhordland A 7a, fol. 27a",
+          "https://media.digitalarkivet.no/sk20081114700515"
+        ],
+        [
+          "Skifteregisteret for Hans Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000005788"
+        ],
+        [
+          "Hans Olsen Hosteland og Ragnhilde Nielsdtr. Sleire, vigsel 1748",
+          "https://www.digitalarkivet.no/view/327/pv00000001179344"
+        ],
+        [
+          "Dåpen til Gunilde i 1761",
+          "https://www.digitalarkivet.no/view/255/pd00000004217374"
+        ],
+        [
+          "Vigsla til Jon og Gunnilde på Sleire i 1794",
+          "https://www.digitalarkivet.no/view/327/pv00000000610724"
+        ],
+        [
+          "Masfjordsoga, bruk 5",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-5/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ]
+      ],
+      "deep": true
+    },
+    "208": {
+      "id": 208,
+      "name": "Ragnhild Nilsdotter Store Sleire",
+      "life": "levde 1748–1783",
+      "status": "documented",
+      "place": "Store Sleire, Masfjorden i Lindås prestegjeld",
+      "work": "",
+      "notes": "Mor til Gunnilda Hansdatter. Ragnhild gifta seg med Hans Olsen 3. mars 1748. Dåpsavskrifta til Gunilde nemner berre faren. Skiftet på Store Sleire i 1783 nemner både enkja Ragnilde Nielsdatter og Gunilde blant dei felles borna til ekteparet.",
+      "src": [
+        [
+          "Skiftet etter Hans i 1783, Nordhordland A 7a, fol. 27a",
+          "https://media.digitalarkivet.no/sk20081114700515"
+        ],
+        [
+          "Skifteregisteret for Hans Olsen, Store Sleire",
+          "https://www.digitalarkivet.no/view/27/pa00000000005788"
+        ],
+        [
+          "Hans Olsen Hosteland og Ragnhilde Nielsdtr. Sleire, vigsel 1748",
+          "https://www.digitalarkivet.no/view/327/pv00000001179344"
+        ],
+        [
+          "Dåpen til Gunilde i 1761",
+          "https://www.digitalarkivet.no/view/255/pd00000004217374"
+        ],
+        [
+          "Vigsla til Jon og Gunnilde på Sleire i 1794",
+          "https://www.digitalarkivet.no/view/327/pv00000000610724"
+        ],
+        [
+          "Masfjordsoga, bruk 5",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-5/"
+        ],
+        [
+          "Masfjordsoga, Store Sleire, bruk 7",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-10/bruk-7/"
+        ]
+      ],
+      "deep": true
+    },
+    "209": {
+      "id": 209,
+      "name": "Hans Endresen Frøyset",
+      "life": "skifte 1783",
+      "status": "documented",
+      "place": "Frøyset, Masfjorden i Lindås prestegjeld",
+      "work": "",
+      "notes": "Far til Nils Hansen. Dåpen 1. februar 1752 nemner Hans på Frøyset. Skiftet etter Hans Endresen i 1783 fører Niels Hansen som son nummer to.\n\n## To søner med same namn\nIfølgje Masfjordsoga døydde den eldre Nils i 1751. Den yngre Nils tok over bruket. Hans var gift to gonger, og namnet på enkja åleine avgjer ikkje kven som var mor til Nils.",
+      "src": [
+        [
+          "Skiftet etter Hans Endresen i 1783, Nordhordland A 7a, fol. 39b",
+          "https://media.digitalarkivet.no/sk20081114700528"
+        ],
+        [
+          "Skifteregisteret for Hans Endresen, Frøyset",
+          "https://www.digitalarkivet.no/view/27/pa00000000005796"
+        ],
+        [
+          "Niels, son til Hans på Frøyset, dåp 1. februar 1752",
+          "https://www.digitalarkivet.no/view/255/pd00000004209471"
+        ],
+        [
+          "Nils Hansen og Sygnie Iversdatter, vigsel 6. juli 1783",
+          "https://www.digitalarkivet.no/view/327/pv00000000148468"
+        ],
+        [
+          "Masfjordsoga, Frøyset, gamalt bruk 1",
+          "https://www.masfjordsoga.no/gardsnummer-1-10/gardsnummer-7/gamalt-bruk-1/"
+        ]
+      ],
+      "deep": true
     }
   },
   "deepLinks": {
@@ -5492,7 +5916,11 @@
       "child": 52
     },
     "91": {
-      "child": 53
+      "child": 53,
+      "parents": [
+        205,
+        206
+      ]
     },
     "92": {
       "child": 34,
@@ -5611,13 +6039,20 @@
       "child": 43
     },
     "113": {
-      "child": 46
+      "child": 46,
+      "parents": [
+        176
+      ]
     },
     "114": {
       "child": 45
     },
     "115": {
-      "child": 46
+      "child": 46,
+      "parents": [
+        201,
+        202
+      ]
     },
     "116": {
       "child": 56,
@@ -5687,7 +6122,11 @@
       ]
     },
     "129": {
-      "child": 51
+      "child": 51,
+      "parents": [
+        203,
+        204
+      ]
     },
     "130": {
       "child": 36,
@@ -5764,10 +6203,17 @@
       ]
     },
     "152": {
-      "child": 54
+      "child": 54,
+      "parents": [
+        207,
+        208
+      ]
     },
     "153": {
-      "child": 55
+      "child": 55,
+      "parents": [
+        209
+      ]
     },
     "154": {
       "child": 55
@@ -5879,6 +6325,33 @@
     },
     "200": {
       "child": 61
+    },
+    "201": {
+      "child": 115
+    },
+    "202": {
+      "child": 115
+    },
+    "203": {
+      "child": 129
+    },
+    "204": {
+      "child": 129
+    },
+    "205": {
+      "child": 91
+    },
+    "206": {
+      "child": 91
+    },
+    "207": {
+      "child": 152
+    },
+    "208": {
+      "child": 152
+    },
+    "209": {
+      "child": 153
     }
   },
   "generation7": {
@@ -6119,6 +6592,21 @@
         195,
         196,
         197
+      ]
+    },
+    {
+      "num": 8,
+      "label": "8. ledd · Saltkjelen, Nygård, Store Sleire og Frøyset",
+      "ids": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
       ]
     }
   ],

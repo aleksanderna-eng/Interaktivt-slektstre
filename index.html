@@ -105,7 +105,7 @@
           <span class="legend-item"><i class="legend-open"></i>Ukjend / open</span>
         </div>
         <p class="slekt-note">Vifta viser ni ledd frå deg og bakover. Under «Rett line bakover» finn du òg eldre anar. Namna er normaliserte i overskriftene. I detaljane finn du historiske skrivemåtar.</p>
-    <footer class="slekt-footer">Versjon 41 · sist oppdatert 13. desember 2026</footer>
+    <footer class="slekt-footer">Versjon 42 · sist oppdatert 14. desember 2026</footer>
       </section>
 
       <aside class="slekt-detail" id="detail-panel" aria-label="Persondetaljar"></aside>
@@ -171,6 +171,7 @@
     function kinIds(id){
       const set=new Set([id]); if(!people[id]) return set;
       const r=relations(id);
+      if(id===selectedId && selectedSlot) r.child=slotPerson(Math.floor(selectedSlot/2))||r.child;
       (r.parents||[]).forEach(pp=>{ if(pp!=null&&people[pp]){ set.add(pp); (relations(pp).parents||[]).forEach(g=>{ if(g!=null&&people[g]) set.add(g); }); } });
       if(r.child!=null&&people[r.child]){ set.add(r.child); const gc=relations(r.child).child; if(gc!=null&&people[gc]) set.add(gc); }
       return set;
@@ -300,9 +301,13 @@
       }
       return {parents,child};
     }
+    // Same ane kan vere dokumentert i éi grein og berre sannsynleg i ei anna.
+    function statusAt(p,slot){
+      return p.statusBySlot?.[slot] ?? p.status;
+    }
     function relChip(id,role,slot){
       const p=people[id];
-      return `<button class="rel-chip ${p.status}" data-person="${id}" data-slot="${slot||0}"><i></i><span>${role}: ${p.name}</span></button>`;
+      return `<button class="rel-chip ${statusAt(p,slot)}" data-person="${id}" data-slot="${slot||0}"><i></i><span>${role}: ${p.name}</span></button>`;
     }
     function personEyebrow(id){
       const p=people[id];
@@ -312,7 +317,8 @@
           return places.map(slot=>{
             const ledd=1+Math.floor(Math.log2(slot));
             const side=slot<1.5*2**(ledd-1)?"farssida":"morssida";
-            return ledd+". ledd · "+side+" · nr. "+slot;
+            return ledd+". ledd · "+side+" · nr. "+slot+
+              (p.statusBySlot?" · "+statusLabel(statusAt(p,slot)):"");
           }).join("<br>");
         }
         if(deepAside[id]) return deepAside[id];
@@ -383,6 +389,7 @@
         const dp0=$("detail-panel"); dp0.classList.remove("detail-anim"); void dp0.offsetWidth; dp0.classList.add("detail-anim");
         return;
       }
+      const status=statusAt(p,selectedSlot);
       const {parents,child}=relations(selectedId);
       const childSlot=Math.floor(selectedSlot/2);
       const inLine=slotPerson(childSlot)||child;
@@ -393,7 +400,7 @@
       });
       const relHtml=relItems.length?`<div class="detail-row"><dt>Gå til</dt><dd><div class="rel-list">${relItems.join("")}</div></dd></div>`:"";
       const src=p.src.length?`<div class="source-list">${p.src.map(([label,url])=>`<a class="source-link" href="${url}" target="_blank" rel="noopener">${label} ↗</a>`).join("")}</div>`:"Ingen direkte nettkjelde knytt til denne plassen.";
-      $("detail-panel").innerHTML=`<div class="detail-eyebrow">${personEyebrow(selectedId)}</div><h2 class="detail-name">${p.name}</h2><div class="detail-life">${fmtLife(p.life)}</div><div class="detail-status ${p.status}"><i style="background:${p.status==='documented'?'var(--pine)':p.status==='family'?'var(--violet)':p.status==='probable'?'var(--gold)':'var(--open)'}"></i>${statusLabel(p.status)}</div>${galleryHtml(selectedId)}<dl class="detail-list"><div class="detail-row"><dt>Stad</dt><dd>${p.place||"Ikkje oppgjeve"}${(()=>{const g=gardForPerson(selectedId);return g?`<br><a class="gard-link" href="kart.html?gard=${encodeURIComponent(g.namn)}">${g.namn} på kartet →</a>`:"";})()}</dd></div>${p.work?`<div class="detail-row"><dt>Yrke / rolle</dt><dd>${p.work}</dd></div>`:""}<div class="detail-row"><dt>Merknad</dt><dd>${notesHtml(p.notes)}</dd></div><div class="detail-row"><dt>Kjelder</dt><dd>${src}</dd></div>${relHtml}</dl>`;
+      $("detail-panel").innerHTML=`<div class="detail-eyebrow">${personEyebrow(selectedId)}</div><h2 class="detail-name">${p.name}</h2><div class="detail-life">${fmtLife(p.life)}</div><div class="detail-status ${status}"><i style="background:${status==='documented'?'var(--pine)':status==='family'?'var(--violet)':status==='probable'?'var(--gold)':'var(--open)'}"></i>${statusLabel(status)}</div>${galleryHtml(selectedId)}<dl class="detail-list"><div class="detail-row"><dt>Stad</dt><dd>${p.place||"Ikkje oppgjeve"}${(()=>{const g=gardForPerson(selectedId);return g?`<br><a class="gard-link" href="kart.html?gard=${encodeURIComponent(g.namn)}">${g.namn} på kartet →</a>`:"";})()}</dd></div>${p.work?`<div class="detail-row"><dt>Yrke / rolle</dt><dd>${p.work}</dd></div>`:""}<div class="detail-row"><dt>Merknad</dt><dd>${notesHtml(p.notes)}</dd></div><div class="detail-row"><dt>Kjelder</dt><dd>${src}</dd></div>${relHtml}</dl>`;
       const dp=$("detail-panel"); dp.classList.remove("detail-anim"); void dp.offsetWidth; dp.classList.add("detail-anim");
     }
     function branchFor(id){
@@ -442,7 +449,7 @@
             const label=ringNames[g+1]+" ledd";
             const slot=count+i, personId=gen[slot], p=personId?people[personId]:null;
             if(p){
-              parts.push(`<path class="fan-seg ${p.status}${g===8?" outer":""}" data-person="${personId}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>${p.name} · ${label}, nr. ${slot}</title></path>`);
+              parts.push(`<path class="fan-seg ${statusAt(p,slot)}${g===8?" outer":""}" data-person="${personId}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>${p.name} · ${label}, nr. ${slot}</title></path>`);
             }else{
               parts.push(`<path class="fan-seg open fan-future${g===8?" outer":""}" data-ah="${slot}" d="${seg(r1,r2,a1,a2)}"><title>Open plass i ${label} · nr. ${slot}</title></path>`);
             }
@@ -503,11 +510,11 @@
       $("stat-open").textContent=64-Object.values(rings[7]).filter(id=>people[id]).length;
       $("stat-deep").textContent=new Set(ringIds).size;
       $("fan-counts").innerHTML=[7,8,9].map(n=>{
-        const ids=Object.values(rings[n]).filter(id=>people[id]);
-        const green=ids.filter(id=>people[id].status==="documented").length;
-        const yellow=ids.filter(id=>people[id].status==="probable").length;
+        const statuses=Object.entries(rings[n]).map(([slot,id])=>statusAt(people[id],slot));
+        const green=statuses.filter(s=>s==="documented").length;
+        const yellow=statuses.filter(s=>s==="probable").length;
         const colours=[green&&green+(green===1?" grøn":" grøne"),yellow&&yellow+(yellow===1?" gul":" gule")].filter(Boolean);
-        return "I "+ringNames[n]+" ring har <strong>"+ids.length+" av "+2**(n-1)+" plassar</strong> namn."+(colours.length?" "+colours.join(" og ").replace(/^(\d+)/,"$1 er")+".":"");
+        return "I "+ringNames[n]+" ring har <strong>"+statuses.length+" av "+2**(n-1)+" plassar</strong> namn."+(colours.length?" "+colours.join(" og ").replace(/^(\d+)/,"$1 er")+".":"");
       }).join(" ");
       const outer=Object.entries(rings[9]);
       $("ring-index-title").textContent="Niande ring · "+outer.length+" med namn, "+(256-outer.length)+" opne plassar";
@@ -600,12 +607,12 @@
     function boot(){
       computeDerived();
       computeTopNames();
-      const q=new URLSearchParams(location.search).get("person");
-      if(q && people[q]){ setSelection(Number(q)); currentBranch=branchFor(selectedId); }
+      const params=new URLSearchParams(location.search), q=params.get("person");
+      if(q && people[q]){ setSelection(Number(q),Number(params.get("slot"))); currentBranch=branchFor(selectedId); }
       renderStats();renderFan();renderChips();renderNameCloud();renderTree();renderDetail();
       if(q && people[q]) setTimeout(()=>{ const el=document.getElementById("detail-panel"); if(el&&el.scrollIntoView) el.scrollIntoView({behavior:"smooth",block:"center"}); },120);
     }
-    fetch("slektstre-data.json?v=41", {cache:"no-cache"})
+    fetch("slektstre-data.json?v=42", {cache:"no-cache"})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
       .then(d=>{ people=d.people; deepLinks=d.deepLinks; generation7=d.generation7; deepGroups=d.deepGroups; deepAside=d.deepAside; media=d.media||{}; gardar=d.gardar||[]; boot(); })
       .catch(err=>{ const el=document.getElementById("fan-holder")||document.body; el.innerHTML='<p style="padding:2rem;color:#a33">Klarte ikkje laste slektstre-data.json ('+err+'). Sida må opnast frå ein tenar (t.d. GitHub Pages), ikkje rett frå fila.</p>'; });
