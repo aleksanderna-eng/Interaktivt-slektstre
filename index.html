@@ -105,7 +105,7 @@
           <span class="legend-item"><i class="legend-open"></i>Ukjend / open</span>
         </div>
         <p class="slekt-note">Vifta viser ni ledd frå deg og bakover. Under «Rett line bakover» finn du òg eldre anar. Namna er normaliserte i overskriftene. I detaljane finn du historiske skrivemåtar.</p>
-    <footer class="slekt-footer">Versjon 45 · sist oppdatert 14. desember 2026</footer>
+    <footer class="slekt-footer">Versjon 46 · sist oppdatert 14. desember 2026</footer>
       </section>
 
       <aside class="slekt-detail" id="detail-panel" aria-label="Persondetaljar"></aside>
@@ -612,7 +612,7 @@
       renderStats();renderFan();renderChips();renderNameCloud();renderTree();renderDetail();
       if(q && people[q]) setTimeout(()=>{ const el=document.getElementById("detail-panel"); if(el&&el.scrollIntoView) el.scrollIntoView({behavior:"smooth",block:"center"}); },120);
     }
-    fetch("slektstre-data.json?v=45", {cache:"no-cache"})
+    fetch("slektstre-data.json?v=46", {cache:"no-cache"})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
       .then(d=>{ people=d.people; deepLinks=d.deepLinks; generation7=d.generation7; deepGroups=d.deepGroups; deepAside=d.deepAside; media=d.media||{}; gardar=d.gardar||[]; boot(); })
       .catch(err=>{ const el=document.getElementById("fan-holder")||document.body; el.innerHTML='<p style="padding:2rem;color:#a33">Klarte ikkje laste slektstre-data.json ('+err+'). Sida må opnast frå ein tenar (t.d. GitHub Pages), ikkje rett frå fila.</p>'; });

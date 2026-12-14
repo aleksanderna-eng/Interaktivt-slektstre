@@ -1,6 +1,6 @@
 {
   "meta": {
-    "versjon": 45,
+    "versjon": 46,
     "dato": "2026-12-14",
     "note": "Data skilt frå visning. media[personId] er ei liste med {type:\"image\"|\"video\", src, cap}. Legg til fleire objekt for fleire bilete; bruk type:\"video\" og ein videofil (t.d. video/…​.mp4) for film. Rediger denne fila for å endre innhald."
   },
@@ -846,7 +846,7 @@
       "status": "documented",
       "place": "Lille Damsgård, Askøy/Laksevåg; Genua i 1891; Damsgårdsgata 20",
       "work": "Reipslagar; sjøfarande skipstømmermann; snikkar; bygnings­tømmermann",
-      "notes": "I 1865 budde Martin, ti år gammal, på Lille-Damsgaard med foreldra Hans Hansen og Marthe Olsdatter og fire eldre sysken. Faren var tømmermann. Den søkbare avskrifta fører begge foreldra som ugifte, men samstundes som husfar og «hans kone»; sivilstandsfelta er difor internt motstridande. I 1875 var faren huseigar og tømmermann, medan Martinus sjølv var ugift reipslagar.\n\n## Til sjøs\nOriginalsetelen frå folketeljinga 1891 dokumenterer at Martin var tømmermann på eit norsk dampskip frå Bergen og mellombels fråverande i Genua. Skipsnamnet i handskrifta er ikkje sikkert lese og er difor ikkje teke inn som faktum. Han var såleis sjøfarande skipstømmermann, ikkje berre ein mogleg verftsarbeidar heime. Rakel og sonen Rasmus Martin stod i hushaldet på Askøy. Den avvikande konaforma «Rakel Hansen født Olsen» er ikkje støtta av vigsla eller teljinga 1900 og blir handsama som ei avskrifts-/registreringsfeil, ikkje som eit tidlegare slektsnamn.\n\n## Namnet Nygaard\nNygaard-namnet kom frå farssida. Faren Hans var fødd på navnegarden Nygård i Laksevåg i 1822, og både Hans og Marte hadde tilknyting dit ved vigsla i 1845. Martinus sjølv vart fødd og voks opp på Lille Damsgård. Han er ikkje dokumentert som eigar eller brukar av Nygård-garden; namnet vart gradvis teke i bruk som slektsnamn. Han står som Hansen i 1865, 1875 og 1891, som Martinus H. Nygård i 1900 og med varierande Hansen/Nygård-former seinare.\n\n## Damsgård\nI 1900 budde Martinus H. Nygård, Rakel og Rasmus på Lille Damsgård. Han var skipstømmermann; sonen var modellsnikkarlærling. I 1910 var Martinus enkemann og arbeidde som skipstømmermann og snikkar. Han budde på same bustad som sonen Rasmus, som var modellsnikkar ved skipsbyggjeri, og sonen sin familie. Rakel døydde såleis etter 3. desember 1900 og før 1. desember 1910; eksakt dato er ikkje funnen.\n\nI 1920 stod han som enkemann og bygnings­tømmermann i Damsgårdsgata 20. Sonen Rasmus og familien hadde ein eigen hushald på same adresse. Dødsregisteret fører Marthinus Olai Nygård som enkemann på Damsgårdsgata 20, død 1. juni 1937.\n\n## Yrkesrekkja\nDokumentert yrkesrekkje: reipslagar (1875), sjøfarande skipstømmermann (1891), skipstømmermann (1900), skipstømmermann og snikkar (1910), bygnings­tømmermann (1920). Ei konkret tilknyting til eit verft på Laksevåg er framleis ikkje dokumentert. Teljingane 1891 og 1900 viser berre eitt barn, Rasmus Martin; dette dokumenterer ikkje at paret aldri fekk born som døydde mellom teljingane.",
+      "notes": "I 1865 budde Martin, ti år gammal, på Lille-Damsgaard med foreldra Hans Hansen og Marthe Olsdatter og fire eldre sysken. Faren var tømmermann. Den søkbare avskrifta fører begge foreldra som ugifte, men samstundes som husfar og «hans kone»; sivilstandsfelta er difor internt motstridande. I 1875 var faren huseigar og tømmermann, medan Martinus sjølv var ugift reipslagar.\n\n## Til sjøs\nOriginalsetelen frå folketeljinga 1891 dokumenterer at Martin var tømmermann på eit norsk dampskip frå Bergen og mellombels fråverande i Genua. Skipsnamnet i handskrifta er ikkje sikkert lese og er difor ikkje teke inn som faktum. Han var såleis sjøfarande skipstømmermann, ikkje berre ein mogleg verftsarbeidar heime. Rakel og sonen Rasmus Martin stod i hushaldet på Askøy. Den avvikande konaforma «Rakel Hansen født Olsen» er ikkje støtta av vigsla eller teljinga 1900 og blir handsama som ei avskrifts-/registreringsfeil, ikkje som eit tidlegare slektsnamn.\n\nPå 80-årsdagen 12. mai 1936 kalla Dagen Martinus «en gammel sjømann fra “de gode gamle seilskutenes dager”».\n\n## Namnet Nygaard\nNygaard-namnet kom frå farssida. Faren Hans var fødd på navnegarden Nygård i Laksevåg i 1822, og både Hans og Marte hadde tilknyting dit ved vigsla i 1845. Martinus sjølv vart fødd og voks opp på Lille Damsgård. Han er ikkje dokumentert som eigar eller brukar av Nygård-garden; namnet vart gradvis teke i bruk som slektsnamn. Han står som Hansen i 1865, 1875 og 1891, som Martinus H. Nygård i 1900 og med varierande Hansen/Nygård-former seinare.\n\n## Damsgård\nI 1900 budde Martinus H. Nygård, Rakel og Rasmus på Lille Damsgård. Han var skipstømmermann; sonen var modellsnikkarlærling. Rakel døydde 21. april 1904. I 1910 var Martinus enkemann og arbeidde som skipstømmermann og snikkar. Han budde på same bustad som sonen Rasmus, som var modellsnikkar ved skipsbyggjeri, og sonen sin familie.\n\nI 1920 stod han som enkemann og bygnings­tømmermann i Damsgårdsgata 20. Sonen Rasmus og familien hadde ein eigen hushald på same adresse. Dødsregisteret fører Marthinus Olai Nygård som enkemann på Damsgårdsgata 20, død 1. juni 1937.\n\n## Kommunale verv i Askøy\nArbeidet 31. oktober 1906 omtalte Martinus sitt verv i komiteen for Arbeiderbruk- og boligbanken i Askøy herredsstyre. Han er òg oppgjeven som varamann i takstkomiteen i 1914 og suppleant for takstmennene til Småbruk- og boligbanken i 1918.\n\n## Dødsannonsen\nBergens Tidende 3. juni 1937 melde at «byggmester Martinus Nygaard» døydde 1. juni, 81 år gammal. Dorthea Nygaard f. Olsen og Rasmus Nygaard skreiv under saman med barneborna Ragna, Martin, Olav og Ingeborg. Gravferda gjekk frå heimen i Damsgårdsgata 20.\n\n## Yrkesrekkja\nDokumentert yrkesrekkje: reipslagar (1875), sjøfarande skipstømmermann (1891), skipstømmermann (1900), skipstømmermann og snikkar (1910), bygnings­tømmermann (1920). Ei konkret tilknyting til eit verft på Laksevåg er framleis ikkje dokumentert. Teljingane 1891 og 1900 viser berre eitt barn, Rasmus Martin; dette dokumenterer ikkje at paret aldri fekk born som døydde mellom teljingane.",
       "src": [
         [
           "Dåp 1856: Martinus Olai, son av Hans Hansen og Marthe Olsdatter",
@@ -907,6 +907,18 @@
         [
           "Bergen byleksikon: Nygård var ein eigen navnegard i Laksevåg, no gnr. 149",
           "https://www.bergenbyarkiv.no/bergenbyleksikon/arkiv/14357440"
+        ],
+        [
+          "Dagen 12.5.1936: 80 år, «gammel sjømann»",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_dagenbergen_null_null_19360512_18_110_1?searchText=%22Marthinus%20Nyg%C3%A5rd%22"
+        ],
+        [
+          "Bergens Tidende 3.6.1937: dødsannonse, byggmeister",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergenstidende_null_null_19370603_70_125_1?searchText=Nygaard"
+        ],
+        [
+          "Arbeidet 31.10.1906: Askøy herredsstyre, komité for Arbeiderbruk- og boligbanken",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_arbeidet_null_null_19061031_14_253_1?searchText=%22Marthinus%20Nygaard%22"
         ]
       ]
     },
@@ -938,6 +950,10 @@
         [
           "Gravferd 1904: Rakel Hansen Nygaard",
           "https://www.digitalarkivet.no/view/267/pg00000001765144"
+        ],
+        [
+          "Bergens Tidende 22.4.1904: dødsannonse, død «igaar», 48 år, Lille Damsgaard",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergenstidende_null_null_19040422_37_113_1?searchText=%22Martinus%20Hansen%20Nygaard%22"
         ]
       ]
     },
@@ -1717,8 +1733,8 @@
       "life": "f. 01.03.1822 – d. 24.06.1897",
       "status": "documented",
       "place": "Fødd på Nygård i Laksevåg; seinare Lille Damsgård",
-      "work": "Tømmermann, tømmermeister med lærlingar (1875), skipstømmermann (1897), huseigar",
-      "notes": "Far til Martinus Olai. Dåpen fører foreldra Hans Andreasen og Marthe Olsdatter på Nygård. Ved vigsla 15. juni 1845 var Hans tømmermann og oppgitt som fødd på Nygård. Nygård var ein eigen navnegard i Laksevåg, no gnr. 149. Dette er opphavet til slektsnamnet Nygaard i etterkomarlinja; det er ikkje belegg for at sonen Martinus eigde eller dreiv Nygård-garden.\n\n## Familien på Lille Damsgård\nI 1865 var Lille Damsgård ført under Fjell prestegjeld. Hans var 44 år og tømmermann. Marthe var 54 år. Dei budde saman med borna Ingeborg M. (18), Oline H. (16), Hans (15), Inger (12) og Martin O. (10). To tømmermenn losjerte hjå dei.\n\nI 1875 var Hans huseigar og tømmermann på Lille Damsgård. Tre tømmermannslærlingar losjerte hjå han. Sonen Hans Martin og kona Malene Olsen budde i same hus. I 1891 budde Hans saman med Marthe og dottera Oline Hansine.\n\n## Born\nHans Olai vart døypt 16. august 1846 og gravlagd 4. oktober same året. Ingeborg M. var fødd kring 1847. Dåpen hennar er ikkje funnen. Oline Hansine vart døypt 21. juli 1850, Hans Martin 8. januar 1852, Inger 9. april 1854 og Marthinus Olai 1. juni 1856.\n\n## Død og gravferd\nHans døydde 24. juni 1897 og vart gravlagd 30. juni i Laksevåg. Han er ført som «Gift Skibstømmermand Hans Hansen Nygaard», fødd i 1822 på Nygaard og busett på Lille Damsgård.",
+      "work": "Tømmermann ved Laxevaags Skibsbyggeri i over 50 år; huseigar",
+      "notes": "Far til Martinus Olai. Dåpen fører foreldra Hans Andreasen og Marthe Olsdatter på Nygård. Ved vigsla 15. juni 1845 var Hans tømmermann og oppgitt som fødd på Nygård. Nygård var ein eigen navnegard i Laksevåg, no gnr. 149. Dette er opphavet til slektsnamnet Nygaard i etterkomarlinja; det er ikkje belegg for at sonen Martinus eigde eller dreiv Nygård-garden.\n\n## Familien på Lille Damsgård\nI 1865 var Lille Damsgård ført under Fjell prestegjeld. Hans var 44 år og tømmermann. Marthe var 54 år. Dei budde saman med borna Ingeborg M. (18), Oline H. (16), Hans (15), Inger (12) og Martin O. (10). To tømmermenn losjerte hjå dei.\n\nI 1875 var Hans huseigar og tømmermann på Lille Damsgård. Tre tømmermannslærlingar losjerte hjå han. Sonen Hans Martin og kona Malene Olsen budde i same hus. I 1891 budde Hans saman med Marthe og dottera Oline Hansine.\n\n## Born\nHans Olai vart døypt 16. august 1846 og gravlagd 4. oktober same året. Ingeborg M. var fødd kring 1847. Dåpen hennar er ikkje funnen. Oline Hansine vart døypt 21. juli 1850, Hans Martin 8. januar 1852, Inger 9. april 1854 og Marthinus Olai 1. juni 1856.\n\n## Gullbryllaup og verftsarbeid\nDen 14. juni 1895 melde Bergens Annonce Tidende at Hans og Marthe skulle feire gullbryllaup dagen etter, 15. juni. Hans var 73 år, hadde «arbeidet ved Laxevaags Skibsbyggeri i over 50 Aar» og var «fremdeles arbeidsdygtig». Marthe var 83 år og hadde vore sjukleg dei siste ti åra. Dei hadde fått seks born. Fire av dei levde, og ekteparet hadde ti barneborn.\n\nLaxevaags Værk vart grunnlagt i 1855. Dei vel femti åra avisa nemner, omfattar truleg også arbeid ved verft på Laksevåg før 1855.\n\n## Død og gravferd\nHans døydde 24. juni 1897 og vart gravlagd 30. juni i Laksevåg. Han er ført som «Gift Skibstømmermand Hans Hansen Nygaard», fødd i 1822 på Nygaard og busett på Lille Damsgård.\n\nI dødsannonsen i Bergens Annonce Tidende 26. juni 1897 står det at «Tømmermand Hans Hansen Nygaard døde af Hjerteslag den 24de ds.» Marthe skreiv under som «Martha Hansen, født Olsen». Gravferda gjekk frå sorgarhuset 30. juni.",
       "src": [
         [
           "Dåp 1822: Hans, son av Hans Andreasen og Marthe Olsdatter på Nygaard",
@@ -1771,17 +1787,25 @@
         [
           "Dåp 1854: Inger",
           "https://www.digitalarkivet.no/view/255/pd00000001067055"
+        ],
+        [
+          "Bergens Annonce Tidende 14.6.1895: gullbryllaup, over 50 år ved Laxevaags Skibsbyggeri",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergensannoncetidende_null_null_18950614_12_134_1?searchText=%22Hans%20Hansen%20Nygaard%22"
+        ],
+        [
+          "Bergens Annonce Tidende 26.6.1897: dødsannonse, død av hjarteslag 24.6.",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergensannoncetidende_null_null_18970626_14_144_1?searchText=%22Hans%20Hansen%20Nygaard%22"
         ]
       ]
     },
     "49": {
       "id": 49,
       "name": "Marthe Olsdatter",
-      "life": "f. ca. 1812; levde 1891",
+      "life": "f. ca. 1811–1812; d. mellom 26.6.1897 og 3.6.1902",
       "status": "documented",
       "place": "Fødd på Øvre Fyllingen i Fana; Nygård ved vigsla; seinare Lille Damsgård",
       "work": "",
-      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård. I folketeljinga i 1891 er ho ført som 81 år gammal, fødd i 1810 i Fana. Dødsdatoen er ikkje funnen.",
+      "notes": "Mor til Martinus Olai. Ved vigsla med Hans Hansen i 1845 var ho oppgitt som fødd på Øvre Fyllingen og busett på Nygård. I 1875 var ho gift husmor i huseigarhushaldet på Lille Damsgård. I folketeljinga i 1891 er ho ført som 81 år gammal, fødd i 1810 i Fana.\n\nDå Marthe og Hans feira gullbryllaup 15. juni 1895, var ho ifølgje Bergens Annonce Tidende 83 år og hadde vore sjukleg i ti år. Ho skreiv under dødsannonsen for Hans 26. juni 1897 som «Martha Hansen, født Olsen». Den nøyaktige dødsdatoen hennar er ikkje funnen.",
       "src": [
         [
           "Vigsel 1845: Hans Hansen frå Nygaard og Marte Olsdatter frå Øvre Fyllingen",
@@ -1798,6 +1822,14 @@
         [
           "Folketeljinga 1891: Hans Hansen Nygaard og Marte Olsdatter",
           "https://www.digitalarkivet.no/census/rural-residence/bf01052982000052"
+        ],
+        [
+          "Bergens Annonce Tidende 14.6.1895: gullbryllaup, over 50 år ved Laxevaags Skibsbyggeri",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergensannoncetidende_null_null_18950614_12_134_1?searchText=%22Hans%20Hansen%20Nygaard%22"
+        ],
+        [
+          "Bergens Annonce Tidende 26.6.1897: dødsannonse, død av hjarteslag 24.6.",
+          "https://www.nb.no/items/URN:NBN:no-nb_digavis_bergensannoncetidende_null_null_18970626_14_144_1?searchText=%22Hans%20Hansen%20Nygaard%22"
         ]
       ]
     },
